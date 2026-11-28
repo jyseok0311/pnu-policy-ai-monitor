@@ -4,17 +4,17 @@
     "label": "2026.12.04 (Week 49)",
     "date": "2026-12-04",
     "range": "2026.11.27~2026.12.04",
-    "tier": 1,
-    "tierName": "관심",
-    "state": "Normal",
+    "tier": 3,
+    "tierName": "경계",
+    "state": "Warning",
     "complete": false,
     "live": true,
     "partial": true,
-    "sourceNote": "진행 중 — 2026.11.27부터 2026.11.28까지 2일치 수집 · 관련 기사 211건 (주차 마감 후 본문 생성)",
+    "sourceNote": "진행 중 — 2026.11.27부터 2026.11.28까지 2일치 수집 · 관련 기사 260건 (주차 마감 후 본문 생성)",
     "signal": {
-      "crisis": 0.9,
-      "warning": 1.9,
-      "total": 211,
+      "crisis": 0.8,
+      "warning": 6.2,
+      "total": 260,
       "trend": "rising"
     }
   },
@@ -2265,9 +2265,9 @@
       },
       {
         "name": "수집 기사(비교기준)",
-        "value": "1,319",
+        "value": "1,322",
         "unit": "건",
-        "change": "+255건",
+        "change": "+258건",
         "dir": "up"
       },
       {
@@ -2279,9 +2279,9 @@
       },
       {
         "name": "증강인재교육 기사",
-        "value": "413",
+        "value": "415",
         "unit": "건",
-        "change": "+88건",
+        "change": "+90건",
         "dir": "up"
       },
       {
@@ -2855,7 +2855,7 @@
       "feedNote": "교육부 10건 · 과학기술정보통신부 10건 · 산업통상부 10건 · 행정안전부 10건 · 국가인공지능전략위원회 4건 · 소프트웨어정책연구소 1건 (최근 14일)"
     },
     "comparable": {
-      "total": 1319,
+      "total": 1322,
       "crisis": 0.8,
       "warning": 1.2,
       "risk": 2
