@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T21:20:08.038Z",
+  "collectedAt": "2026-12-04T10:55:25.883Z",
   "date": "2026-12-04",
   "window": {
     "law": 120,
@@ -8,10 +8,9 @@
   },
   "sources": {
     "law": {
-      "status": "carried",
+      "status": "ok",
       "label": "법령",
-      "error": "fetch failed",
-      "carriedFrom": "2026-12-03",
+      "fetched": 0,
       "kept": 0
     },
     "admrul": {
@@ -21,10 +20,9 @@
       "kept": 0
     },
     "ordin": {
-      "status": "carried",
+      "status": "ok",
       "label": "자치법규",
-      "error": "fetch failed",
-      "carriedFrom": "2026-12-03",
+      "fetched": 0,
       "kept": 0
     },
     "notice": {

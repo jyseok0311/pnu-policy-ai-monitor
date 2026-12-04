@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T21:20:07.993Z",
+  "collectedAt": "2026-12-04T10:55:25.839Z",
   "window": "최근 14일",
   "policy": "기관 공식 홈페이지 게시판만 수집. 개인 SNS·블로그는 수집하지 않는다.",
   "sources": [
@@ -53,12 +53,13 @@
       "list": "https://www.aikorea.go.kr/web/board/newsList.do?menu_cd=000012&screenTp=USER"
     }
   ],
-  "total": 40,
+  "total": 41,
   "byOrg": {
     "교육부": 10,
     "과학기술정보통신부": 10,
     "산업통상부": 10,
-    "행정안전부": 10
+    "행정안전부": 10,
+    "교육정책네트워크": 1
   },
   "feeds": [
     {
@@ -100,7 +101,7 @@
       "기관": "교육정책네트워크",
       "게시판": "국내교육동향",
       "수신": 10,
-      "최근14일": 0,
+      "최근14일": 1,
       "상태": "ok"
     },
     {
@@ -116,8 +117,134 @@
       "org": "교육부",
       "orgId": "moe",
       "channel": "보도자료",
+      "title": "학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107991&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
       "title": "국립특수교육원-네이버 커넥트재단, ‘모두를 위한 인공지능’ 특수교육 발표회(세미나) 개최",
       "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107982&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "한계도전 연구개발, 내년도 신규 혁신·도전적 연구 추진을 위한 연구주제 공개",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188051",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188049",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "자율형 인공지능 생태계 조성, 국민이 체감하는 서비스로",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188043",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "초·중등학교에서 대학까지, 과기정통부·교육부가 인공지능 인재양성을 뒷받침합니다",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188050",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "정부와 10대 그룹, 청년의 더 큰 내일을 위해 힘 모은다",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172501/view?mno=&pageIndex=1",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "산업부, 플랜트 업계와 새로운 수주 기회 모색한다",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172500/view?mno=&pageIndex=1",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "미래의 식량 배양육에 도전한 7년 성과, 이제부터 시장으로",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172499/view?mno=&pageIndex=1",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "수출 호조 잇는 K-전력기기, 세계시장서 더 큰 도약 준비한다",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172498/view?mno=&pageIndex=1",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "제63회 무역의 날 행사",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172497/view?mno=&pageIndex=1",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "(참고자료)수출 1조 달러 시대, ‘제품 수출’을 넘어 ‘함께 성장’하는 무역으로",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172496/view?mno=&pageIndex=1",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "행안부, 2027년 업무 계획에 청년 아이디어 담는 ‘2030청년자문단 워크숍’ 개최",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131475",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "행안부, 자원봉사주간 맞아 연말연시 나눔 활성화에 박차",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131476",
+      "date": "2026-12-04",
+      "summary": ""
+    },
+    {
+      "org": "교육정책네트워크",
+      "orgId": "edpolicy",
+      "channel": "국내교육동향",
+      "title": "2026년 12월 교육소식",
+      "link": "https://edpolicy.kedi.re.kr/edpolicy/board/226/845488",
       "date": "2026-12-04",
       "summary": ""
     },
@@ -194,15 +321,6 @@
       "summary": ""
     },
     {
-      "org": "과학기술정보통신부",
-      "orgId": "msit",
-      "channel": "보도자료",
-      "title": "국민의 안정적 디지털 일상을 위한 통신재난 관리 강화",
-      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188037",
-      "date": "2026-12-03",
-      "summary": ""
-    },
-    {
       "org": "산업통상부",
       "orgId": "motir",
       "channel": "보도자료",
@@ -235,51 +353,6 @@
       "channel": "보도자료",
       "title": "한-몽골 유통물류 정책협력 첫발, K-유통·소비재 몽골 진출 길 넓힌다",
       "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172491/view?mno=&pageIndex=1",
-      "date": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "org": "산업통상부",
-      "orgId": "motir",
-      "channel": "보도자료",
-      "title": "美 수입상담회 통해 한미간 호혜적 교역관계 추진",
-      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172490/view?mno=&pageIndex=1",
-      "date": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "org": "산업통상부",
-      "orgId": "motir",
-      "channel": "보도자료",
-      "title": "AI 로봇 ‘데이터 병목’ 뚫는다...상생형 데이터 팩토리 개소· 全주기 로봇데이터 전략 시동",
-      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view?mno=&pageIndex=1",
-      "date": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "org": "산업통상부",
-      "orgId": "motir",
-      "channel": "보도자료",
-      "title": "(참고자료)2027년 산업부 예산 역대 최대 규모 13조 4,281억원 확정",
-      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172488/view?mno=&pageIndex=1",
-      "date": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "org": "산업통상부",
-      "orgId": "motir",
-      "channel": "보도자료",
-      "title": "무역구제 및 국내 산업피해 대응에 앞장선 유공자 포상",
-      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172487/view?mno=&pageIndex=1",
-      "date": "2026-12-03",
-      "summary": ""
-    },
-    {
-      "org": "산업통상부",
-      "orgId": "motir",
-      "channel": "보도자료",
-      "title": "지역이 발굴한 5극3특 성장엔진, 국제공동연구로 세계 최고에 도전한다",
-      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172486/view?mno=&pageIndex=1",
       "date": "2026-12-03",
       "summary": ""
     },
@@ -347,42 +420,6 @@
       "summary": ""
     },
     {
-      "org": "과학기술정보통신부",
-      "orgId": "msit",
-      "channel": "보도자료",
-      "title": "주민이 체감하는 지역의 문제, 과학기술로 해결하는 지역주민 밀착형 연구개발 도입",
-      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188041",
-      "date": "2026-12-02",
-      "summary": ""
-    },
-    {
-      "org": "과학기술정보통신부",
-      "orgId": "msit",
-      "channel": "보도자료",
-      "title": "고속열차 예매, 한국철도와 「모두의 인공지능」이 손잡는다",
-      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188031",
-      "date": "2026-12-02",
-      "summary": ""
-    },
-    {
-      "org": "과학기술정보통신부",
-      "orgId": "msit",
-      "channel": "보도자료",
-      "title": "[관계부처 합동] 차단해도 다시 살아나는 불법사이트, 인공지능으로 끝까지 찾아낸다",
-      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188038",
-      "date": "2026-12-02",
-      "summary": ""
-    },
-    {
-      "org": "산업통상부",
-      "orgId": "motir",
-      "channel": "보도자료",
-      "title": "장인의 기술에서 AI 혁신까지, K-패션의 미래를 열다!",
-      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172485/view?mno=&pageIndex=1",
-      "date": "2026-12-02",
-      "summary": ""
-    },
-    {
       "org": "행정안전부",
       "orgId": "mois",
       "channel": "보도자료",
@@ -428,15 +465,6 @@
       "summary": ""
     },
     {
-      "org": "교육부",
-      "orgId": "moe",
-      "channel": "보도자료",
-      "title": "교육의 변화를 이끌 2030청년을 모집합니다!",
-      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107918&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
-      "date": "2026-12-01",
-      "summary": ""
-    },
-    {
       "org": "행정안전부",
       "orgId": "mois",
       "channel": "보도자료",
@@ -451,24 +479,6 @@
       "channel": "보도자료",
       "title": "1,146조원 공유재산, 중앙-지방이 함께 지역경제 성장 동력으로 키운다",
       "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131374",
-      "date": "2026-12-01",
-      "summary": ""
-    },
-    {
-      "org": "행정안전부",
-      "orgId": "mois",
-      "channel": "보도자료",
-      "title": "2027년 지방소멸대응기금 기초지원계정, 주민 체감도 높이고 성과에 따라 지원",
-      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131373",
-      "date": "2026-12-01",
-      "summary": ""
-    },
-    {
-      "org": "행정안전부",
-      "orgId": "mois",
-      "channel": "보도자료",
-      "title": "행안부, 민관 협력으로 일상 속에서 ‘복지위기 도움 정보’ 알린다",
-      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131371",
       "date": "2026-12-01",
       "summary": ""
     }
