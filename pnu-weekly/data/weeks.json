@@ -10,12 +10,12 @@
     "complete": false,
     "live": true,
     "partial": true,
-    "sourceNote": "진행 중 — 2026.12.04부터 2026.12.04까지 1일치 수집 · 관련 기사 177건 (주차 마감 후 본문 생성)",
+    "sourceNote": "진행 중 — 2026.12.04부터 2026.12.05까지 2일치 수집 · 관련 기사 186건 (주차 마감 후 본문 생성)",
     "signal": {
-      "crisis": 3.4,
-      "warning": 0.6,
-      "total": 177,
-      "trend": "stable"
+      "crisis": 4.3,
+      "warning": 0.5,
+      "total": 186,
+      "trend": "rising"
     }
   },
   {
@@ -2254,30 +2254,30 @@
       },
       {
         "name": "수집 기사(비교기준)",
-        "value": "1,311",
+        "value": "1,315",
+        "unit": "건",
+        "change": "-11건",
+        "dir": "down"
+      },
+      {
+        "name": "정책/철학 기사",
+        "value": "345",
+        "unit": "건",
+        "change": "-3건",
+        "dir": "down"
+      },
+      {
+        "name": "증강인재교육 기사",
+        "value": "400",
         "unit": "건",
         "change": "-15건",
         "dir": "down"
       },
       {
-        "name": "정책/철학 기사",
-        "value": "343",
-        "unit": "건",
-        "change": "-5건",
-        "dir": "down"
-      },
-      {
-        "name": "증강인재교육 기사",
-        "value": "399",
-        "unit": "건",
-        "change": "-16건",
-        "dir": "down"
-      },
-      {
         "name": "산업 기사",
-        "value": "99",
+        "value": "100",
         "unit": "건",
-        "change": "-42건",
+        "change": "-41건",
         "dir": "down"
       },
       {
@@ -2296,7 +2296,7 @@
       },
       {
         "name": "해외 기사 (참고)",
-        "value": "381",
+        "value": "382",
         "unit": "건",
         "change": "신호·지표 미반영 · 별도 항목",
         "dir": "flat"
@@ -2861,7 +2861,7 @@
       "feedNote": "교육부 10건 · 과학기술정보통신부 10건 · 산업통상부 10건 · 행정안전부 10건 · 교육정책네트워크 1건 (최근 14일)"
     },
     "comparable": {
-      "total": 1311,
+      "total": 1315,
       "crisis": 0.8,
       "warning": 3.5,
       "risk": 4.3
