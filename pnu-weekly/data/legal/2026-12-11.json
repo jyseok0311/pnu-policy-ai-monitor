@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T11:23:30.018Z",
+  "collectedAt": "2026-12-11T11:55:06.204Z",
   "date": "2026-12-11",
   "window": {
     "law": 120,
@@ -8,10 +8,9 @@
   },
   "sources": {
     "law": {
-      "status": "carried",
+      "status": "ok",
       "label": "법령",
-      "error": "fetch failed",
-      "carriedFrom": "2026-12-10",
+      "fetched": 0,
       "kept": 0
     },
     "admrul": {
