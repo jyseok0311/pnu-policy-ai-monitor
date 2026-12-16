@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T16:09:30.311Z",
+  "collectedAt": "2026-12-16T09:42:56.822Z",
   "date": "2026-12-16",
   "window": {
     "law": 120,
@@ -8,27 +8,31 @@
   },
   "sources": {
     "law": {
-      "status": "ok",
+      "status": "carried",
       "label": "법령",
-      "fetched": 0,
+      "error": "fetch failed",
+      "carriedFrom": "2026-12-14",
       "kept": 0
     },
     "admrul": {
-      "status": "ok",
+      "status": "carried",
       "label": "행정규칙",
-      "fetched": 0,
+      "error": "fetch failed",
+      "carriedFrom": "2026-12-14",
       "kept": 0
     },
     "ordin": {
-      "status": "ok",
+      "status": "carried",
       "label": "자치법규",
-      "fetched": 0,
+      "error": "fetch failed",
+      "carriedFrom": "2026-12-14",
       "kept": 0
     },
     "notice": {
-      "status": "ok",
+      "status": "carried",
       "label": "입법예고",
-      "fetched": 0,
+      "error": "fetch failed",
+      "carriedFrom": "2026-12-14",
       "kept": 17
     }
   },
