@@ -1,5 +1,24 @@
 [
   {
+    "id": "w52",
+    "label": "2026.12.25 (Week 52)",
+    "date": "2026-12-25",
+    "range": "2026.12.18~2026.12.25",
+    "tier": 1,
+    "tierName": "관심",
+    "state": "Normal",
+    "complete": false,
+    "live": true,
+    "partial": true,
+    "sourceNote": "진행 중 — 2026.12.18부터 2026.12.18까지 0일치 수집 · 관련 기사 0건 (주차 마감 후 본문 생성)",
+    "signal": {
+      "crisis": 0,
+      "warning": 0,
+      "total": 0,
+      "trend": "falling"
+    }
+  },
+  {
     "id": "w51",
     "label": "2026.12.18 (Week 51)",
     "date": "2026-12-18",
@@ -9,12 +28,12 @@
     "state": "Normal",
     "complete": false,
     "live": true,
-    "partial": true,
-    "sourceNote": "진행 중 — 2026.12.11부터 2026.12.17까지 7일치 수집 · 관련 기사 1375건 (주차 마감 후 본문 생성)",
+    "partial": false,
+    "sourceNote": "구글 뉴스 소급 수집 · 관련 기사 1416건",
     "signal": {
       "crisis": 1,
-      "warning": 2.2,
-      "total": 1375,
+      "warning": 2.1,
+      "total": 1416,
       "trend": "falling"
     }
   },
