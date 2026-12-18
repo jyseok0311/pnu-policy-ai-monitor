@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T01:13:09.967Z",
+  "collectedAt": "2026-12-18T01:53:46.016Z",
   "window": "최근 14일",
   "policy": "기관 공식 홈페이지 게시판만 수집. 개인 SNS·블로그는 수집하지 않는다.",
   "sources": [
@@ -53,13 +53,13 @@
       "list": "https://www.aikorea.go.kr/web/board/newsList.do?menu_cd=000012&screenTp=USER"
     }
   ],
-  "total": 42,
+  "total": 43,
   "byOrg": {
     "과학기술정보통신부": 10,
     "산업통상부": 10,
     "행정안전부": 10,
-    "교육부": 10,
-    "소프트웨어정책연구소": 2
+    "소프트웨어정책연구소": 3,
+    "교육부": 10
   },
   "feeds": [
     {
@@ -94,7 +94,7 @@
       "기관": "소프트웨어정책연구소",
       "게시판": "연구자료",
       "수신": 12,
-      "최근14일": 2,
+      "최근14일": 3,
       "상태": "ok"
     },
     {
@@ -117,8 +117,17 @@
       "org": "과학기술정보통신부",
       "orgId": "msit",
       "channel": "보도자료",
-      "title": "인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+      "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
       "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188118",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188119",
       "date": "2026-12-18",
       "summary": ""
     },
@@ -164,6 +173,15 @@
       "channel": "보도자료",
       "title": "12월 가뭄 예·경보 발표",
       "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131857",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "소프트웨어정책연구소",
+      "orgId": "spri",
+      "channel": "연구자료",
+      "title": "AI 에이전트 상호운용 표준의 확산과SW 비즈니스 모델의 재편",
+      "link": "https://spri.kr/posts/view/24052?code=issue_reports&study_type=&board_type=&flg=0",
       "date": "2026-12-18",
       "summary": ""
     },
@@ -416,15 +434,6 @@
       "channel": "보도자료",
       "title": "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다",
       "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188108",
-      "date": "2026-12-16",
-      "summary": ""
-    },
-    {
-      "org": "과학기술정보통신부",
-      "orgId": "msit",
-      "channel": "보도자료",
-      "title": "인공지능 시대 핵심 자산 ‘데이터’, 가치 입증과 품질 신뢰로 기업 성장 견인",
-      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188106",
       "date": "2026-12-16",
       "summary": ""
     },

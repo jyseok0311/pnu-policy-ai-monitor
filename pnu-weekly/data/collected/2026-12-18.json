@@ -1,30 +1,30 @@
 {
-  "collectedAt": "2026-12-18T01:12:52.678Z",
+  "collectedAt": "2026-12-18T01:53:28.307Z",
   "window": "2026-12-18 ~ (진행 중)",
   "from": "2026-12-18",
   "to": null,
-  "total": 27,
+  "total": 94,
   "signal": {
-    "crisis": 3.7,
-    "warning": 0,
-    "watch": 7.4
+    "crisis": 1.1,
+    "warning": 1.1,
+    "watch": 3.2
   },
   "byField": {
-    "정책/철학": 4,
-    "융합연구": 3,
-    "증강인재교육": 12,
+    "정책/철학": 11,
+    "융합연구": 31,
+    "증강인재교육": 35,
     "적응형행정": 0,
-    "기타": 7
+    "기타": 15
   },
   "byRegion": {
-    "국내": 18,
-    "해외": 9
+    "국내": 84,
+    "해외": 10
   },
   "byUniv": {
-    "부산대": 0,
+    "부산대": 5,
     "경북대": 0,
     "전남대": 1,
-    "전북대": 0,
+    "전북대": 4,
     "충남대": 0,
     "충북대": 0,
     "강원대": 0,
@@ -53,8 +53,8 @@
     },
     {
       "feed": "구글뉴스:RISE 지역혁신중심 대학지원",
-      "수신": 21,
-      "신규": 20,
+      "수신": 20,
+      "신규": 19,
       "상태": "ok"
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "feed": "구글뉴스:대학 생성형 AI",
-      "수신": 59,
-      "신규": 59,
+      "수신": 56,
+      "신규": 56,
       "상태": "ok"
     },
     {
@@ -83,14 +83,14 @@
     },
     {
       "feed": "구글뉴스:부산대학교",
-      "수신": 83,
-      "신규": 79,
+      "수신": 84,
+      "신규": 81,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 행정 AI",
-      "수신": 69,
-      "신규": 68,
+      "수신": 72,
+      "신규": 69,
       "상태": "ok"
     },
     {
@@ -101,43 +101,43 @@
     },
     {
       "feed": "구글뉴스:공공부문 생성형 AI",
-      "수신": 48,
-      "신규": 45,
+      "수신": 50,
+      "신규": 47,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:공공기관 AI 행정혁신",
-      "수신": 56,
-      "신규": 51,
+      "수신": 57,
+      "신규": 52,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:생성형 AI 업무 도입",
-      "수신": 55,
-      "신규": 51,
+      "수신": 53,
+      "신규": 48,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:AI중심대학",
       "수신": 66,
-      "신규": 53,
+      "신규": 52,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:AX대학원",
-      "수신": 11,
+      "수신": 10,
       "신규": 8,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:AI대학원 선정",
-      "수신": 57,
-      "신규": 34,
+      "수신": 58,
+      "신규": 36,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:SW중심대학",
-      "수신": 36,
+      "수신": 37,
       "신규": 23,
       "상태": "ok"
     },
@@ -179,14 +179,14 @@
     },
     {
       "feed": "해외:generative AI university policy",
-      "수신": 58,
-      "신규": 57,
+      "수신": 59,
+      "신규": 58,
       "상태": "ok"
     },
     {
       "feed": "해외:declining student enrollment university",
-      "수신": 54,
-      "신규": 53,
+      "수신": 53,
+      "신규": 52,
       "상태": "ok"
     },
     {
@@ -197,14 +197,14 @@
     },
     {
       "feed": "해외:university world rankings policy",
-      "수신": 26,
-      "신규": 22,
+      "수신": 25,
+      "신규": 21,
       "상태": "ok"
     },
     {
       "feed": "한국대학신문",
       "수신": 50,
-      "신규": 48,
+      "신규": 49,
       "상태": "ok"
     },
     {
@@ -216,22 +216,22 @@
     {
       "feed": "베리타스알파",
       "수신": 50,
-      "신규": 47,
+      "신규": 50,
       "상태": "ok"
     },
     {
       "feed": "대학지(유니프레스)",
-      "수신": 31,
-      "신규": 21,
+      "수신": 32,
+      "신규": 22,
       "상태": "ok (RSS 실패 → 구글 뉴스 site:unipress.co.kr 우회: fetch failed)"
     }
   ],
   "items": [
     {
+      "region": "domestic",
       "title": "화성시인재육성재단, 부모교육 토크콘서트 통해 2027학년도 정시모집 정보 제공",
       "media": "경인신문",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42bk16TGFjR2pzQ3lOUmI5VlNNV1dsSWdXaC0yWWlYVFNUWTUtYnE0RVZCbFVxZlo5WVBGenVfUTI0NUd0MVd4U2ZpWnNTLWxwaV9OQjdGaUxzeW1OT2twM1NrNktPd0E?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -243,10 +243,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "전진숙 의원, 민주당 국정감사 우수의원 3년 연속 선정…지역의료·통합돌봄 격차 해소 제안",
       "media": "월드장애인사랑뉴스",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vSXBnSGRvTkpfMHM4NTJFRTFreDhfdURaZjUtSF9VR0xheHBaSjZ3WXNwak9BVHFqWVVKYnBCQ241VC03WVdrZkJGOWF1OXpUOFd1WXV6d3hjZVY1WloyamRSektIbTZrVEcwV21vSQ?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "정책/철학",
       "group": "교육",
@@ -258,10 +258,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "전남대, AI 시대 대학 교육·평가 새 방향 모색…'제3회 CNU AI 포럼' 개최",
       "media": "전자신문",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MSVN5RlBvTUpQdVBYOGFaWW9yVjd1cllsNHo0Uzk2ZDhtb0ZBaVI2TkNveWdoWlYtRDcyY3U3dk9ralNiU1FJcVQ3aWVFdw?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "정책/철학",
       "group": "교육",
@@ -275,10 +275,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "계명대 김학윤 교수, 한국대학출판협회 이사장 선출",
       "media": "뉴스프리존",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3M1lHbW9FcTBtQi1NUml5dHN0VkhqMHA0bTBVLVlZQk5xXzdUWTRXYWo1akE1dnhzUXBhYTFtUlJPS1RGbUMwaGlhZlFkXzE4QUgtbFNqQndaVXJBeVl2SzVnTkNGR1ZYdktEUHVDb2NjeknSAXdBVV95cUxNSmx3MVJxaHJMLXhyNFhKNUxfcW1YUzdicG5RT3NBMUxIWndRRE5jd2tMZ25yYkVac3BrM0RtNEw3VkxfamJQQjJDOHI2UEwwQ0xTRXBNXzc0d1l5MkFJY0stR0FXemtoUVVvNW1EdUNMNnJCLTZyQQ?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -290,10 +290,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "[특별기획] AI 충격, 한국 교육의 5년 ③ AI가 풀어준 문제, 아이들은 무엇을 배웠나",
       "media": "더에듀",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FUm02MDFTcDBSb3A5cVE3bVFKdXpTWDFGZWFNTEEyckNMTmdGTjRWX3lZRUtHek1fQnJiSFRvNkNWeXAyQnEtRWhtdGFLek5ybG8tRUFoelRwOWs?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -305,10 +305,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "AI가 창업 시대 열었다? “스타트업은 안할 것” [나인O'Clock]",
       "media": "세계일보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1S0FpNW41bXlKS2FXYTVweVh1VXVzMTctTkVDTjZLVVRqWWhlUkp3eDhpUVZFTVRSejFKWVN5a3dTalhtME1rX0pZMGJFd3ZkTlR1LThIU0s?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "융합연구",
       "group": "교육",
@@ -320,10 +320,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "새싹공방' 키워 나라장터 납품…조달청 AI 게임·콘텐츠 공모전에 1,217편 몰려",
       "media": "조달경제신문",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rci1YOFFadVZ5LUwwVmxKYU4tX1FEeUdzWVBTT2s5M3ZtVURHYzZNRngwSkdELVYtQjI1dGc4Y2QtLW1KN0EteXc0bkZDbW9XakdMVXBDV1VIN1gxUmxtdUxncTh2MUwxS2g0SWt3?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "정책/철학",
       "group": "교육",
@@ -335,10 +335,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "울릉군 장애인 고용률 1.47%…전국 지자체 최저",
       "media": "경북매일",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQV2UteTNPbzVJWU0tNjRaUGR2a0x2SFZXU1BmQTVkVFduSmJ6X0J3RTJoTFBITnI0b0h4YWdTeVgtTmpZX0ZrTjBZcDBkcmZsLTdUVzl0ZHVOUQ?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -350,10 +350,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "경북소방본부, 직원이 AI로 만든 도우미로 4,500여 명 전보점수 자동 계산",
       "media": "누리일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vVmhnXzMtaHkzb3FvYTBqTGhMaktoVGRXR2tTbGRMeUdEZDB6V0lJempTYU1EVVhjNElBSVF1SEN0aW5aZnBISEZNUVlQMkpudE9mY2JBX3ItVGM?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -365,10 +365,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "선문대 SW중심대학사업단, 4개 기업과 제조AI·소프트웨어 산학협력 확대",
       "media": "한국대학신문",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVZWptZTZCWGRORm9EcmxjajdwVTBsaWZWZ0hLdWg1SXBpQmEySENMX3ZwbUFjVUNxVFEyV0RrREh0VF9LajVuWmpBUC1TQm1NeDVQT2RISmRUZGhHdU9tdVVvLU1Cdw?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "융합연구",
       "group": "교육",
@@ -381,10 +381,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "SW중심대학사업단, ‘2026 인턴 리턴(Intern Return)’ 2차 세미나 개최",
       "media": "세종대학교 뉴스룸",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWG93T0FJcG4xM2V2cjg4M3dDUDcxTGxtc2dMWmdUUm9WbU9wc3pRV0J2WVJ6UGNFOWhQVVRuLVhPb1VVWk12MVY5aUhBbXUwRVFqXzRUTVRHNDAxR0FWdnRWQ1AyWmxYNWpVOGxKcmhrMjZCNDF0U3JwVmZ6UE5OXy1ndw?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -397,10 +397,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "경기대-국군지휘통신사령부, ‘국방 AI 성과공유회’ 2년 연속 최우수상 수상",
       "media": "한국대학신문",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vb3Nzdzc4b1FodE1TdTlJS3p6ZUx5ajBJcFpPdnVNdTVCdzVOWHFjQ2huRk1zcFVNQTJUQVlrVGJ1RXh2SkRaNWY5NGE5bXRrUXFnVFdLRnY2YmFCNUtqR3V1S1VFUQ?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -413,10 +413,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "사이버한국외국어대학교, 유승재 페르소나AI 대표 아테나 교양학부 특임교수로 위촉",
       "media": "뉴스미터",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wckplMDh1cWJUQmZQU0tVbFNNbXYxcWpWQzN2YTdUQkRGbEpyeUpTUlNyOXRCTjcwdFZLQS0xM05vMEV3Y0N2ZXZxZ0Q4M2JL?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -428,10 +428,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "인하대, 인천 이차전지 기업 40여 곳과 인재 양성·기술 지원 논의",
       "media": "기계신문",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VWkgzTHpLZU1ZSnRfLThmZThQSmRpZldueXdSN3ZacVNMUWRubDdFWXpUMlRQRXZlS2wwRzBQLWp0WDhTQzNFNmhfZEJJNjBZb1AwcDlmVU5GRF81SDdXaVdENGtzUQ?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -444,10 +444,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "인하대, 이차전지 산학협력포럼 열고 산업 경쟁력 강화 모색",
       "media": "인천in 시민의 손으로 만드는 인터넷신문",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40RVZFNFIzNkMwYTBJM2RjOUxnLXRoY1NFTkJORnlWck1HdGVucnpYU0k4M0hjMDEteWxnRjVZS1d0cXprNG9FaW1QbWQxbEpVb3lNR0RvMVYtSVV2T09UX2ZVRndLZF9lZUJDbg?oc=5",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "융합연구",
       "group": "교육",
@@ -459,10 +459,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "How SOAS rejected cuts and grew its way out of financial crisis",
       "media": "Times Higher Education",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2xVQk9QNU50d3NKRkxXNWEwVE1PNnhCNFBpWG5hanE5dUdtWE9IVkxGdjFJMXBqYlQ3LTB6YUIyRHVMeWJkVzlTM0hMQndfUmtob0NobTZmTWw4TEFHMWdrcHVMQ0RVWEdmMmxvSEQydS14OU5nZFdFUDJaTGU0bmdPVnZkZXBMMkNDMUFCaENIbFRlU0xvV0lVSDhJclJ3QU5wUw?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "정책/철학",
       "group": "교육",
@@ -475,10 +475,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Nam Heeseok’s daughter wins offers from Seoul National University and Ewha",
       "media": "Chosunbiz",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1ljbjd2Rjl1RjVQcVplQ3JPZk9WZGxKdVlsVnhacG51amtxUEpIWEZtYTNyc3hNZnlOWXcxRF9VSGdscmNidjNQaHBhMDRiSEwxWnZPemFib2E2eEJqc3R5SW9LakFjY1ZzOVc1MmFtRXNKb2pldVdMSy1NREliT3lQSmJGMVRf0gGcAUFVX3lxTE9SQkhGb1hZTDRrN3c5TzhMZFN0ZFJvMllNM05ZTlhTWTMzTXE2aDVzQ1pYbFlpWEs4OEFqQWNhLTRITkFUVVhTNGFhanFaSU5ycmkzOEpFZmZnTV9ZdnVlel8wVVZlY0lmZEQ5alR1ODdtanp3LTExdHlQMVR1bkt0emh5X1AxR0N0Z2Y1Zkg3RUhKX2RLQzc4eGFiNg?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -490,10 +490,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "25 toast droppers in student-uni contracts",
       "media": "Wonkhe",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PejJTS1VWeW5lWmdlU2tTOTVNM2swQTFBQ0h3RmRrWVFVQ0V3LUVZZ1BSN0tjVkZmM3JrUXlZcHIxdDhFdHEzemkyT0RCalVKa3JSSHdOcHYzbVBZbm1SVjE4WTlaVTNNNFVaWG44enBGM2RTNnc?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -505,10 +505,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Radboud University sets AI rules for student assessment | ETIH EdTech News",
       "media": "EdTech Innovation Hub",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNEtIM0JWeDQ4aElPdjRGeXI3b3VuU0VVMDJDUFhTSUhVUEVVeUdZUERSOGppT2tFTmJMRTBSV05PSlNGTjEwTXFaRVRhLVM5S1BibXpXYWxHbGMtR0lqTzE4WU5GWnd4TS1mVm1iTkxMRU92ZzB1R3RZVnN4WmlZTi12VUVhTnNSN1ZPUGZKT01iamtZOGpxMlhhNHlaa0FnV3ViNm1ZUmtLYzFaWXlRV2FR?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -520,10 +520,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "'Eyes Wide Open': Planning for a Future With Fewer Students",
       "media": "GovTech",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXVBM3NmWVUzVk5INUJUMDByTzdDN0pxUUF3NkRFODQ0b1JPajJxR0tsVzdQX29xQ0dad3ZhbnB0RTZSNHE0SDZ6WVBFek45Zlk0dFdhVExwSlVaR3M4LXlMU2Z3aWdtOG1pbTUtMkxrRUtBVUpWdVVhblRjUFBNLTJYVGZLZ29EZWIxRTY4ZGE2aGozemVERFBkRQ?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -535,10 +535,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Federal policies may have caused irreversible damage to KU’s international enrollment, Girod says",
       "media": "Lawrence Journal-World",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUGF4Q1ByaVNqN2czRUJMeHJPaUhKaF90TWFwRjRlOG5TNWRTOHpoMkhwTjE0aWVaZ09DWkxmSWtzRV9FS0lsQ1lyQ2VFMURldGNweXBZckRnTnZUNndOb3VTZW42RjZ1SVNNTXBCMy1xeHM5NWZWNjEtWnVDV21RTWx4TnRCNnJpb1RFTi05bFQxa0JsdkI4QWYzcWxDb1NZc3hWeDJoaDIyeHVGZzZaZGNaeUdhbUxnSWs4am5GSURlSnNVbUFxUTM2X1JhR3RBVVQwcjRzckU?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -550,10 +550,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "UG aspirants lead India's US enrollment calls",
       "media": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeThoa1llODlFdlJZSXBSTkdKM3dSdHhXYURIb3lWZnF4NGtYdDlrWHRWbVhWRTNiU2tmcHZtTDhhWUt0V2F2Ql9CdkwtNGpDelppeWltNTYxQkx4NEpXSVpSckcxeEdnX3JfV0xwVHczWFAxTWt2Ymx3UmplSk1iZEtNTXRuZzYwbENPXy1oNEJKLUhYM01FY2JNb0RhcjhINDV4Sm5GV0kxR05V0gGyAUFVX3lxTE5uZUhrd3JiSUc0Q0hhcFE4V1owYWI0QVJjTnljR2pBOU4wWWt6RG0yYU9pSUdVdDZDTk80MVhuYTRkQ2F4QVV4RnBXX1RFeXFERFhZQXBNQVBvYl9xcTlBeTdOd0ROa1VRUldzX3o1T3ZVVnpqZV9YaE05TTVVQTR1UW1ZcVZHS3d5NnJQc21pS1J5eHhqbVh1cmJvRW5GSmdmb01lOEcxcnpGTjUtSU1Sb1E?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -565,10 +565,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "This Texas university puts Tarrant County high school students on college track",
       "media": "Fort Worth Report",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0xsQ2xJc3dkZ0Juak1HaTVMa3BKVXQtYUpaaEtiR25ySUFtYjVVLUpmbnN2aGZUaVpTWU1iTHZVUHNIS1pnbzNxRHdRMXZxcm9DdjBlaWVCZDUwc3IzMFJLUnNYejNLbW1IUVRidksyTFpjRVZfeWIwTnFHdDZ5c1l4QTV1WDJpZEx0S0xFTURqM09sMHYwb1ZvT2tHQ0kwaW82TE5GT2M0QUp5dXNUR2JsX0ZtNUExRjNV?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -580,10 +580,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "India-Canada relations thaw but visas remain a sticking point",
       "media": "Times Higher Education",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEEybmZlRVFLelVBNllIU2l2bTlDck1uOFNCMFEwbUdMY01NTWtvM3R6LXFTaU9mOFcwRjRMWU94VnlLa3d6Sl9tMUV6MGxTM0FMd0ZkdGE2UTdWY01GYnYydWN1TFdSVW9hbHpTdUU5UlVwN0UtUmNTN3BpRUxMTE1wUWZzU0wyd2RkbHAyRFhaY1NnSjFxazFVS2hXQQ?oc=5",
-      "region": "overseas",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -595,10 +595,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "김포대, 일본 효고대와 해외 공동교육과정 개발 추진",
       "media": "교수신문",
       "link": "https://www.kyosu.net/news/articleView.html?idxno=213983",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "증강인재교육",
       "group": "교육",
@@ -611,10 +611,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "“코딩·수학 다음은 물리학”…AI가 바꿀 2027년, 관건은 ‘검증’",
       "media": "교수신문",
       "link": "https://www.kyosu.net/news/articleView.html?idxno=213978",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "기타",
       "group": "기타",
@@ -626,10 +626,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "인공지능이라는 말(馬), 우리는 기수인가 짐인가",
       "media": "교수신문",
       "link": "https://www.kyosu.net/news/articleView.html?idxno=213808",
-      "region": "domestic",
       "date": "2026-12-18",
       "field": "AX 기술 동향",
       "group": "산업",
@@ -638,6 +638,1040 @@
       "summary": "사회적 파문을 일으켰다. 그렇다고 인공지능을 우리 삶에서 몰아낼 수도 없다. 이미 떼려야 뗄 수 없는 일상이 되었기 때문이다. 대학 강단에 서는 사람으로서 이 현실을 마주할 때마다 묻게 된다. 지금은 디지털 혁명 이후 또 하나의 ‘뉴노멀’이 열리는 전환의 시대가 아닌가. 짧게는 3년, 길게는 10년 사이에 우리 삶의 상당 부분이 달라질 것이다.이번 학기 내",
       "feeds": [
         "교수신문"
+      ]
+    },
+    {
+      "title": "국립순천대, 글로컬대학 자문위 개최... 성과 입증 중심 전환",
+      "media": "뉴스워커",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vLXczbk5jSjJzVlNPcW9iWDBwS0VuYUpmVUZhQkNfWjZfV3I4alRvQ2ZoQ3NiWmJTUGRibmlmNTc0aWRWSFFrSjJMRXljR2dZc1ZpM21Sd2pIV3NnZWZfWGdqcFVHMXdnalluMVJBYWbSAXRBVV95cUxPMDRCNWJ4aXNXcTJzTERBZWsxTkVONnlIaWVwVVhMZi0xdHYwbEhFQVVITFZZRTRLSTNCdmt0SXdXbHpWS3UyUE1TZEFrMlR6ZHo4cTdXelhLMlBDZG1fVTc5U09pamNSTU41R3lqUE1PWXpmLQ?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9vLXczbk5jSjJzVlNPcW9iWDBwS0VuYUpmVUZhQkNfWjZfV3I4alRvQ2ZoQ3NiWmJTUGRibmlmNTc0aWRWSFFrSjJMRXljR2dZc1ZpM21Sd2pIV3NnZWZfWGdqcFVHMXdnalluMVJBYW",
+      "feeds": [
+        "구글뉴스:글로컬대학"
+      ]
+    },
+    {
+      "title": "건양대 '바이오헬스 임상 인공지능 실전 챌린지'서 대상·최우수상",
+      "media": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZTJjZzdfXy1FN0VlUlFqZ1NkTFRBU0xKckpweUpoNHNpNDFLUlI0NmpqZF9TMDlWbVJiMUNOcWpNV0dxYjZNVWpKd2N3eUo4SFF4WWwyNU83bFJhWDdMbQ?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZTJjZzdfXy1FN0VlUlFqZ1NkTFRBU0xKckpweUpoNHNpNDFLUlI0NmpqZF9TMDlWbVJiMUNOcWpNV0dxYjZNVWpKd2N3eUo4SFF4WWwyNU83bFJhWDdMbQ?oc=5\" target=\"_blan",
+      "feeds": [
+        "구글뉴스:RISE 지역혁신중심 대학지원"
+      ]
+    },
+    {
+      "title": "국립군산대, 교원 100명 대상 ‘AI 교수 역량 강화 캠프’ 운영",
+      "media": "투데이안",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uWmxQeGF4OEdZV0lUajRVUi12RFVYZHlEbzRraGVEMTZzWS03dFFScTJONEU1ckRzVVhNNm10TDQwQWR4WjVYY0RKRmU3ZFZTY2gzZFJCTWt4QnpnY2Vhc2VmOFBKU2hP?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uWmxQeGF4OEdZV0lUajRVUi12RFVYZHlEbzRraGVEMTZzWS03dFFScTJONEU1ckRzVVhNNm10TDQwQWR4WjVYY0RKRmU3ZFZTY2gzZFJCTWt4QnpnY2Vhc2VmOFBKU2hP?oc=5\" tar",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "[부산소식]부산대, 이차전지 연구인재 양성 산학협력 등",
+      "media": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4SzBEdXY1eTNtdWV3MHd1R3REMTFHNU1OVzJFd2JESWFzaEp4aGNNU1UyMnhoZVdsTExQYmx5Ni01aWdrZFg0UWluZENkUi1mX1k4ZkJzZnRBNzdncDFSadIBeEFVX3lxTFBOOThqUGt1T1JQZ3dJbFREaTk4SC1sVGVCcVVTMC1sSXRFNmRaTXJBS2ltdFZURVMzR05sSWtkWWw4RkcxaTZfNnotaFVNZjhOT0dZMU1CVVhabFFaUl9pTWJLMnhMODJqdWZxV3FLYmtkRFQzaDRaNg?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4SzBEdXY1eTNtdWV3MHd1R3REMTFHNU1OVzJFd2JESWFzaEp4aGNNU1UyMnhoZVdsTExQYmx5Ni01aWdrZFg0UWluZENkUi1mX1k4ZkJzZnRBNzdncDFSadIBeEFVX3lxTFBOOThqUG",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "부산대 기술지주, ‘2026 PNU Biz Partners Day’ 10주년 행사 개최",
+      "media": "브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZnFfQlU1UkVHVkNuT1Mxa1pqNmN4RzBDRi1ReEl3LWNEU29EUGRxRGJpd0Y3RXg1MnBJdjgyWlI3a21jRGhVZUMtZy1ZMkhLQU53aEMwcVN6Zw?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZnFfQlU1UkVHVkNuT1Mxa1pqNmN4RzBDRi1ReEl3LWNEU29EUGRxRGJpd0Y3RXg1MnBJdjgyWlI3a21jRGhVZUMtZy1ZMkhLQU53aEMwcVN6Zw?oc=5\" target=\"_blank\">부산대 기",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "부산대, ‘2026 이차전지 연구인재 양성 산학협력데이’ 개최… 산학연 협력 방안 논의",
+      "media": "스포트라이트유",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNZ21CN2ZQR1Y1MVg2SWUyRERlLTV3eGZXZXlLY2x5OTE5MVJ0elVYQzJtUTZnNDRPSDVDMkFMOG9LamhXdkhvWGVPdVgwRGlyMjhqa3RwXzBqR05uQ2o2VGczdE5kb3hCZy1vN3VrQ3VVaVppeHpueEFJWldjemkzZlZ1aDdBM1VqaWxmVC1NYUZQT3dDVng2Ty0taUFaR0FpMjViQnEzNFY3aXZ6R3Fab0ZHXzhuOE5LZlhjaXJDSTJDVk5KRkJzWmFnREVKaVV6akZ6dHBlajVZcnF2M3pjRC13UlF0S3BrMFhCSVhzWWU4UjZFNkdoMUJ3MEF3NWFMR083b3NCbTJmd281T1FGTXl0bWRfZURGbTBkVnBGT21oMUVIYUxzckFxT2ctbVFzcGZYSWxsdnQ2THg0azNISzh1Zw?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "watch",
+      "why": "논의",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwJBVV95cUxNZ21CN2ZQR1Y1MVg2SWUyRERlLTV3eGZXZXlLY2x5OTE5MVJ0elVYQzJtUTZnNDRPSDVDMkFMOG9LamhXdkhvWGVPdVgwRGlyMjhqa3RwXzBqR05uQ2o2VGczdE5kb3hCZy1vN3VrQ3",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "오세현 시장, 청년 취업·창업 아산 정착 제안",
+      "media": "투데이충남",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5URGRIU1E1bTN0bU9zemdvZTJIUUZ6RnFEdFhPMWhjSXB0alhydkNWLUlqTkdBM3BMOTQ3Y3dTblZ1aWhhMXZxMHBrRy15XzVqd3lkY1ZVVzVHeUJUb3ZaRkJpdHF2Tkp2WjdfNTVfRU9VZw?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5URGRIU1E1bTN0bU9zemdvZTJIUUZ6RnFEdFhPMWhjSXB0alhydkNWLUlqTkdBM3BMOTQ3Y3dTblZ1aWhhMXZxMHBrRy15XzVqd3lkY1ZVVzVHeUJUb3ZaRkJpdHF2Tkp2WjdfNTVfRU",
+      "feeds": [
+        "구글뉴스:대학 행정 AI"
+      ]
+    },
+    {
+      "title": "AI 비서가 보험 서비스 연결…라이나생명, 피클과 협력",
+      "media": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aV1hXblU2LTU0NlRfa2VWbFVXeU9BY0RTNTVEUlVsaGppUFZBd0c2MmY5YkFPZHA3djFIa0FvRm9GakozU05CelJ0R3dLMVNGa05yMUx1a3dwNFp2TzFkYdIBeEFVX3lxTFBBU1dLNDd2VkwtLUphak1hM1hZR0JzR3dFTkFiRlBycnJEQzlHV0lUUGtEUUJLOTFZRGF1MnkyS1BCN1habkh2UnZKXzMzbk1oMF9lMFR2cWpIb016ZkRvXzJHNmdaNE9LVkdKZjdadXR3OWZNY1BxcQ?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aV1hXblU2LTU0NlRfa2VWbFVXeU9BY0RTNTVEUlVsaGppUFZBd0c2MmY5YkFPZHA3djFIa0FvRm9GakozU05CelJ0R3dLMVNGa05yMUx1a3dwNFp2TzFkYdIBeEFVX3lxTFBBU1dLND",
+      "feeds": [
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "투라인클라우드, '하이퍼덱스' GS인증 1등급 획득…보안형 DaaS 시장 공략",
+      "media": "지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xNnRnbkpURUhtbnBPWGh6MDRHbURuNUk4aEpRckJuRkRhaUVTZHRTY3pjSERrNXV1NzNoSVRXUXc3dGVLQW5fSGpQMGdZY2ctUmU0amFB?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xNnRnbkpURUhtbnBPWGh6MDRHbURuNUk4aEpRckJuRkRhaUVTZHRTY3pjSERrNXV1NzNoSVRXUXc3dGVLQW5fSGpQMGdZY2ctUmU0amFB?oc=5\" target=\"_blank\">투라인클라우드, '하",
+      "feeds": [
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "SW중심대학사업단, ‘2026 세종 창업 네트워킹 데이’ 개최",
+      "media": "세종대학교 뉴스룸",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSV8wRFB6ZzB3ZlZhOE5ZeFBaY0F5NzNnNVYxUkZRYVo5X1JudDRlRXlCQjZfaEFNVmM5ZzlrdHNpaEltc09saW41YzFySWI4V2xaU1ZNMGdsal9xam9VczdibGZzclVGYUdsSGhEWTM5YlJ0OGZULXZzVXJkakd0VnZNYw?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQSV8wRFB6ZzB3ZlZhOE5ZeFBaY0F5NzNnNVYxUkZRYVo5X1JudDRlRXlCQjZfaEFNVmM5ZzlrdHNpaEltc09saW41YzFySWI4V2xaU1ZNMGdsal9xam9VczdibGZzclVGYUdsSGhEWT",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "선문대, 자동차부품·반도체 등 4개 기업과 제조AI·SW 산학협력 업무협약",
+      "media": "뉴스파고",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAtaEVvWWlKQTR2VWZTM3NMYm1oSU9lRzZGR3k2SGJNZnlEN0pUYXNPV0g0Y3J2ZnR2Z3ZISkk1OFlXWlZG?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTFAtaEVvWWlKQTR2VWZTM3NMYm1oSU9lRzZGR3k2SGJNZnlEN0pUYXNPV0g0Y3J2ZnR2Z3ZISkk1OFlXWlZG?oc=5\" target=\"_blank\">선문대, 자동차부품·반도체 등 4개 기업과 제조AI·SW 산학협",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "전북대, 창업중심대학 최종 성과평가 전국 단독 1위",
+      "media": "투데이안",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdmhYcnpCUWE1VzJiYkdnMmh1dWEwNUdsUElrNi1QNEpWMDdWV19ZbElkM1pfZWdkWVNISHpmcW8yTjZRdldxc3hRLU5LRzFkcVdCX1N0Uk52ak1tcmhIamFXYlJGY21f?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "전북대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdmhYcnpCUWE1VzJiYkdnMmh1dWEwNUdsUElrNi1QNEpWMDdWV19ZbElkM1pfZWdkWVNISHpmcW8yTjZRdldxc3hRLU5LRzFkcVdCX1N0Uk52ak1tcmhIamFXYlJGY21f?oc=5\" tar",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "우송정보대학, ‘2026년 2학기 AI 활용 학습에세이 공모전’ 개최",
+      "media": "뉴스미터",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5McWJOcVpjbjZtX0FKTnlVMHAzMWtpelgwMmg1T2xsNm00SVRDMkFhS18yNzU4aloxQmphVUpPanFfRmdrQjVfSjkxcWNBdkdD?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5McWJOcVpjbjZtX0FKTnlVMHAzMWtpelgwMmg1T2xsNm00SVRDMkFhS18yNzU4aloxQmphVUpPanFfRmdrQjVfSjkxcWNBdkdD?oc=5\" target=\"_blank\">우송정보대학, ‘2026년 2학기 ",
+      "feeds": [
+        "구글뉴스:AI대학원 선정"
+      ]
+    },
+    {
+      "title": "학술정보원, 제16회 학정포럼 성료",
+      "media": "세종대학교 뉴스룸",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEttcE9UbGRRYlpBWE9vdFJiXzk0ZTJGbzlza2czLS1GeFJPWUl6YlF0QXgtNTluR0JOY2s3WGlEbExndHVzTG04Tk02Vi0taUVCUDhaZS1US0V2VXJSRzRCZHg1OUFDSEh3OXRLZk5fYVVicDYxVTRoZHZrNElTWVExbw?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEttcE9UbGRRYlpBWE9vdFJiXzk0ZTJGbzlza2czLS1GeFJPWUl6YlF0QXgtNTluR0JOY2s3WGlEbExndHVzTG04Tk02Vi0taUVCUDhaZS1US0V2VXJSRzRCZHg1OUFDSEh3OXRLZk",
+      "feeds": [
+        "구글뉴스:SW중심대학"
+      ]
+    },
+    {
+      "title": "연암대, 2026학년도 2학기 유송바이오 장학생 3명에 장학금 전달",
+      "media": "한국대학신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zb2xycUpzUkpRc1kzOEswdVRjTWxIRUlDU2dxSXhhNWwxUHZDenlITUdZNU40Vjc5NUZwNFpxZ0hBWll3THlNcmV0VVNQdERBcGc0WlZoR201ekpkWHliWGctU1AwUQ?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zb2xycUpzUkpRc1kzOEswdVRjTWxIRUlDU2dxSXhhNWwxUHZDenlITUdZNU40Vjc5NUZwNFpxZ0hBWll3THlNcmV0VVNQdERBcGc0WlZoR201ekpkWHliWGctU1AwUQ?oc=5\" targe",
+      "feeds": [
+        "구글뉴스:첨단분야 혁신융합대학"
+      ]
+    },
+    {
+      "title": "Paradox AI Mandatory for Staff: Reported vs Confirmed",
+      "media": "explainx.ai",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjdXZU5BNFppcGFBR0ZETkRTSGxwTk9qM0lpN3hsVWlsRUFKSlUzUzFkRG1jOXp2Rm4tN2J6dkJPbGFYQWlUNWN0LW1DT05VcUM4XzdfZmtuNGwzWnlXRkM5c2J5ZThnVGZkd0VLLWdHMEFaMFNIeWlQd21fcmZ4eXBJVW5nWGdCX0I5SEIxaFZWbmU1QW83UUxqZ2RkZWFqZ3RGbHppaEd4WVpRZGdTaTQ0Ykc1SXFESjNuaFY1TUZJcmVuTVE?oc=5",
+      "region": "overseas",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjdXZU5BNFppcGFBR0ZETkRTSGxwTk9qM0lpN3hsVWlsRUFKSlUzUzFkRG1jOXp2Rm4tN2J6dkJPbGFYQWlUNWN0LW1DT05VcUM4XzdfZmtuNGwzWnlXRkM5c2J5ZThnVGZkd0VLLW",
+      "feeds": [
+        "해외:generative AI university policy"
+      ]
+    },
+    {
+      "title": "상명대 유재필 교수 '2026 전국 진로교육 성과공유회' 교육부장관상 수상.. 늘봄/방과후 대학 연계교육 인정",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643939",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 상명대는 경영공학과 유재필 교수(초중고미리배움연구소장)가 17일 일산 킨텍스에서 열린 '2026년 전국 진로교육 성과공유회'에서 교육부장관상을 받았다고 밝혔다. 유 교수는 충남교육청과 지역 교육지원청, 학교 등과 손잡고 늘봄학교와 방과후 교육을 운영하며 대학 연계 교육을 넓혀 온 공로를 인정받았다.유 교수가 이끄는 연구소는 20",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "한남대 건축공학과 대한건축학회 대전/세종/충남지회 학술발표대회 공동 주관.. 최우수상 2개 분야 수상",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643938",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 한남대 건축공학과가 10일 서의필기념관에서 열린 '대한건축학회 대전/세종/충남지회 2026년도 학술발표대회'를 마쳤다. 대한건축학회 대전/세종/충남지회가 주최하고 건축공학과가 공동 주관한 행사로, 논문 150편 안팎과 포스터 100편이 발표됐다.대회는 대전/세종/충남 지역 대학 학부 졸업생의 졸업논문과 작품 등 연구 성과를 나누",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "국립창원대 음악과 교수추천 음악회 '2026 BEST OF CWNU' 21일 개최.. 교수진이 선정한 연주자 5명 무대",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643937",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 국립창원대 예술대학 음악과가 21일 오후 7시 예술대학(61호관) 율림홀에서 교수추천 음악회 '2026 BEST OF CWNU'를 연다.이 공연은 2026년 한 해 동안 음악과 학부와 석사/박사 전 과정에서 뛰어난 음악적 역량과 완성도를 보인 학생을 7명의 교수진이 전공별로 직접 뽑아 꾸미는 특별 기획 무대다. 학생들의 성장과 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "국립부경대 글로벌지역학연구소 한겨레경제사회연구원과 협약.. '디지털/AI 시대 해양 기반 균형발전 공동연구'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643936",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 국립부경대 글로벌지역학연구소(소장 박상현 국제지역학부 교수)가 한겨레경제사회연구원(원장 조현경)과 손을 잡고 디지털/AI 시대의 지역 연계성과 해양 중심 균형발전을 함께 연구한다. 두 기관은 14일 인문사회/경영관 커뮤니티홀에서 업무협약을 맺었다.협약은 디지털 전환과 인공지능(AI) 확산으로 달라지는 지역 간 연계성, 글로벌 사",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "대구보건대 군위고와 디자인씽킹 성과발표회 개최.. 지역사회 문제해결 프로젝트 결과 공유",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643935",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 글로컬대학 대구보건대가 군위고와 함께 진행한 지역사회 문제해결 프로젝트의 성과를 공유했다. 대구보건대는 16일 군위고 시청각실에서 '학교/지자체/대학이 함께하는 디자인씽킹 성과발표회'를 열었으며, 양교 관계자와 학부모 대표, 군위고 2학년 학생 등 109명이 참석했다.이 프로젝트는 전문대학 혁신지원사업의 하나로, 지역사회와 연계",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "김천대 산학협력단 '경북 청년예비창업가 육성사업' 최종실적발표회 개최..4개 팀 사업화 성과 공유",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643934",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "warning",
+      "why": "적발",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 김천대 산학협력단이 16일 로제니아호텔에서 '2026년 경북청년 예비창업가 육성사업' 최종실적발표회를 열었다.발표회는 1부 창업팀 성과 발표, 2부 축사 및 시상식으로 이어졌다. 한국도로공사와 한국전력기술이 후원했고 지역 유관기관 관계자들도 참석해 청년 창업가들을 격려했다. 이 사업은 김천시가 주최하고 김천대 산학협력단 청년CE",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "경기대 SW중심대학사업단 국방 AI 최우수상(국방부장관상) 수상.. '국군지휘통신사령부와 폐쇄망 특화 AI 공동 개발'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643932",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 경기대 SW중심대학사업단이 국군지휘통신사령부와 함께 '2026년 국방 AI 교육/연구 우수부대 시상 및 성과공유회'에서 임무특화 프로젝트 부문 최우수상(국방부장관상)을 받았다. 시상식은 17일 서울 백범김구기념관에서 열렸다. 두 기관은 2024년 우수상과 2025년 최우수상에 이어 올해 최우수상까지 3년 연속 수상하며 군/학 협",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "국립순천대 글로컬대학 자문위원회 개최.. '제도 구축 넘어 성과 입증으로'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643933",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 국립순천대가 글로컬대학사업의 성과를 점검하고 앞으로의 관리 방향을 모색하기 위해 자문위원회를 열었다. 17일 웨스팀조선서울 로즈홀에서 진행된 '2026년 국립순천대 글로컬대학 자문위원회'다.자리에는 정철영 서울대 명예교수(위원장)와 박성열 건국대 교수(부위원장) 등 자문위원 9명이 함께했다. 대학에서는 이병운 총장과 대학원장, ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "부산부전로타리클럽 동의대 학생 3명에 장학금 전달.. 장애학생 등 100만원씩",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643931",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 국제로타리 3661지구 부산부전로타리클럽(회장 김익우)이 동의대 학생 3명에게 장학금을 전달했다. 클럽은 16일 부산진구 이리스뷔페에서 열린 송년모임에서 학생 1인당 100만원씩을 건넸다.이날 모임에는 김익우 회장과 조길제 장학위원장 등 클럽 회원, 동의대 게임공학과 김치용 교수, 학부모 등 50여 명이 자리했다.장학금은 동의대",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "국립군산대 교원 100명 참여 'AI 교수 역량 강화 캠프' 운영.. 수업 설계부터 저작권까지",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643930",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 국립군산대가 교원의 생성형 AI 수업 활용 역량을 높이기 위한 'AI 교수 역량 강화 캠프'를 열었다. 교육혁신처는 17일부터 이틀간 전북 익산 웨스턴라이프호텔에서 '2026학년도 AI 교수 역량 강화 캠프'를 진행했다. 김강주 총장과 부총장, 주요 보직자 등 교원 100명이 참여했다.캠프는 국립대학육성사업 중 'AI 활용 활성",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "동의과학대 기계부품기술사관사업단 참여관계자 연수 개최.. '재학생 AI 프로젝트 사례 공유'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643927",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 동의과학대 기술사관 육성사업단(기계공학과)이 3~4일 이틀간 부산 기장 아난티 앳 코브에서 '2026년 기계부품기술사관사업단 참여관계자 연수'를 열었다고 18일 밝혔다. 사업 운영 성과를 공유하고 다음 해 추진계획을 세우는 자리다. 산업체/대학/고등학교 간 인재양성 협력체계를 다지려는 목적도 있다. AI 활용 사례 발표와 전문가",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "상명대 의사소통능력개발센터 '제2회 비교과 프로그램 우수 사례 성과공유회' 개최.. 수상 25팀 시상",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643929",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 상명대 계당교양교육원 의사소통능력개발센터가 17일 서울캠퍼스 미래백년관에서 '2026학년도 제2회 비교과 프로그램 우수 사례 성과공유회'를 열었다.행사는 2026학년도 2학기에 운영한 '국어/영어 프레젠테이션 대회' 'SM Writing Contest' 'SW 아이디어 Learning Fair' 등 비교과 프로그램의 우수 성과를",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "대구한의대 일본 가케가와시에 글로벌캠퍼스 조성..K-MEDI 국제협력 거점 구축",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643928",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 대구한의대가 일본 시즈오카현 가케가와시에 글로벌캠퍼스를 세우고 K-MEDI Silkroad를 토대로 한/일 국제협력을 넓힌다.대구한의대는 15일 가케가와시청에서 가케가와시(시장 쿠보타 다카시)와 글로벌캠퍼스 조성을 위한 업무협약을 맺었다. 협약식에는 쿠보타 다카시 시장과 시의회 의장/의원, 야마모토 유조 국회의원, 교육장 등 일",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "영산대 조리예술학부 K-Food 조리전공 반송 주민에 수제 간식 200인분 선물.. '공유공간 먹거리나눔' 동참",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643926",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 영산대 조리예술학부 K-Food 조리전공의 최영호 교수와 재학생들이 반송 지역 주민을 위해 직접 만든 간식을 내놨다. 10일과 12일 이틀 동안 마늘빵과 달걀샐러드로 구성한 200인분을 준비해 건넸다.활동은 해운대문화의집과 반송종합사회복지관이 기획한 '공유공간 먹거리나눔 행사'에 힘을 보태는 방식으로 진행됐다. 나눔을 실천하면서",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "전북대 학술림 호남 최초 산림경영(FM)인증 획득.. '전국 대학 중 두 번째'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643924",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "전북대"
+      ],
+      "summary": "[베리타스알파=김하연 기자] 전북대 농업생명과학대학 학술림이 산림경영(FM)인증을 받았다고 18일 밝혔다. 호남지역에서는 처음, 전국 대학 가운데서는 두 번째다. 산림자원을 지속가능하게 이용/보전하고 체계적으로 경영해 온 노력을 인정받았다.인증 대상은 전주 덕진학술림(건지산 일원)으로 면적은 모두 123.1ha다. 인증 유효기간은 2026년 12월3일부터 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "영산대 미용예술대학원 한국미용학회 학술대회서 논문상 13편 수상.. '생성형 AI부터 전통예술까지'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643925",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 영산대 미용예술대학원이 한국미용학회 학술대회에서 논문상을 휩쓸었다. 12일 대전컨벤션센터(DCC)에서 열린 '제66회 한국미용학회 동계학술대회'에서 최우수상 1편, 우수상 12편 등 모두 13편이 상을 받았다.한국미용학회는 1992년 출범해 30여 년 동안 미용학 정립과 학술연구를 이끌어 온 국내 대표 학술단체다. 올 동계학술대",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "영산대 부산앵커사업단 유엔관광기구 아태 네트워킹 참가..관광환대교육동맹 협력 넓혔다",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643923",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 영산대 부산앵커사업단이 유엔관광기구(UN Tourism)가 국내에서 15년 만에 연 공식 행사에 초청돼, 아시아/태평양 관광 기관과 글로벌 기업을 상대로 협력망을 넓혔다. 영산대는 유엔관광기구 Affiliate Member(협력 회원) 가입 신청서도 제출했다.사업단 관계자들은 15일 강릉컨벤션센터에서 진행된 '유엔관광기구 아시아",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "호서대 '제5회 대한민국 ESG경영대상' 조직위원장상 수상.. 대학 운영 전반에 ESG 도입",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643922",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 호서대가 고려대에서 17일 개최된 '제5회 대한민국 ESG경영대상' 시상식에서 ESG경영대상조직위원장상의 영예를 안았다. 호서대는 교육/연구/산학협력은 물론 대학 운영 전반에 ESG 경영체계를 접목하고, 보유한 인적/물적 자원으로 지역사회와 산업계의 지속가능한 성장에 힘쓴 점을 인정받았다.대한민국 ESG경영대상은 아름다운학교운동",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "세종대 학술정보원 제16회 학정포럼 개최.. '홍성욱 교수 데이터 연결로 본 AI 시대 연구법'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643919",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 세종대 학술정보원이 12월3일 학술정보원 2층 커뮤니티라운지에서 '제16회 학정포럼'을 열었다. 이번 포럼에서는 환경융합공학과 홍성욱 교수가 '낯선 둘을 잇기: (X, Y) → Y=F(X)까지'를 주제로 강연했다. 홍 교수는 창의적으로 문제를 해결하는 사고법과 자신의 연구 경험을 나눴다.홍 교수는 관계없어 보이는 두 대상(X, ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "건양대 의료IT공학과 '2026 바이오헬스 임상 AI 실전 챌린지' 대상/최우수상 석권",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643921",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 건양대 의료IT공학과 학생팀 2곳이 '2026 바이오헬스 임상 AI 실전 챌린지 경진대회'에서 대상과 최우수상을 나란히 차지했다. 건양대 앵커사업단은 이 대회가 14일 대전 선샤인 호텔에서 열렸다고 18일 밝혔다.대회는 대전광역시 지역성장인재양성체계(ANCHOR) 사업의 하나로 마련됐다. 건양대와 우송대, 을지대, 한국폴리텍Ⅳ대",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "김포대 운유고와 맞춤형 진로교육 협약.. '고교 수업과 대학 전공 체험 연계'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643920",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 김포대가 운유고와 지역 인재 양성 및 학생 맞춤형 진로교육을 위한 업무협약(MOU)을 맺었다. 협약식은 3일 김포대 글로벌캠퍼스에서 열렸다.두 기관은 고교 수업과 동아리 활동을 대학 전공 교육과 연결해, 학생들이 관심 분야를 직접 체험하며 진로를 구체화하도록 돕기로 했다. 협력 분야는 교과/동아리 활동 및 진로/진학과 연계한 특",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "포스텍 전자전기공학과 이정효 대학원생 'IEEE AP-S Fellowship' 선정.. 안테나 분야 국제 장학 프로그램",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643918",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 포스텍 전자전기공학과 통합과정에 재학 중인 이정효 씨(지도교수 홍원빈)가 국제전기전자공학회(IEEE) 안테나/전파학회(AP-S)의 '2026 IEEE AP-S Fellowship' 수혜자로 뽑혔다.이 장학 프로그램은 안테나와 전자파 연구에서 역량과 성장 가능성을 인정받은 세계 각국의 대학원생과 박사후연구원 중 소수만 선발한다. ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "전북대 창업중심대학 최종 성과평가 전국 단독 1위.. '1기 6개 대학 중 유일 최우수 등급'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643917",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "전북대"
+      ],
+      "summary": "[베리타스알파=김하연 기자] 전북대가 창업진흥원의 '2022년 선정 창업중심대학 최종 성과평가'에서 최우수(S) 등급을 받아 전국 단독 1위에 올랐다. 2022년 1기로 선정된 전국 6개 창업중심대학 가운데 최우수 등급을 받은 곳은 전북대뿐이다. 전북대는 5년 동안 호남권 창업 거점 대학으로서 지역 창업 생태계를 활성화하고 창업기업 성장을 지원한 성과를 인",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "광주여대 교수학습지원센터 전공 융복합 프로젝트 '스터디 콜라보' 운영.. '8개 학과 19명 사회문제 해법 모색'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643916",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 광주여대 교수학습지원센터가 '2026학년도 3학기 스터디 콜라보' 프로그램을 운영했다고 18일 밝혔다. 재학생들이 전공 지식을 바탕으로 여러 전공이 함께 사회문제를 해결하는 활동을 하도록 지원하는 프로그램이다.이번 프로그램에는 물리치료학과, 사회복지학과, 간호학과, 미용과학부, 항공서비스학과, AI미디어콘텐츠학과, 상담심리학과,",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "전북대 전북인문사회연구원 한국유교문화진흥원과 공동연구 협약.. '지역 인문사회 연구 활성화'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643915",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "전북대"
+      ],
+      "summary": "[베리타스알파=김하연 기자] 전북대 전북인문사회연구원이 한국유교문화진흥원과 인문사회 분야 학술교류와 연구협력을 늘리기 위한 업무협약을 맺었다고 18일 밝혔다. 두 기관이 가진 학술 역량과 연구 기반을 살려 인문사회 분야 공동연구를 활성화하고 꾸준한 학술교류와 협력 관계를 만들기 위해 마련한 협약이다.협약에 따라 두 기관은 인문사회 분야 학술교류와 협력, 소",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "삼육대 편입학 경쟁률 16.08대1 2년 연속 역대 최고.. '약학과 일반편입 168.25대1'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643914",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 삼육대 편입학 경쟁률이 2년 연속 역대 최고치를 새로 썼다. 17일 마감한 2027학년도 편입학 원서접수에서 181명 모집에 2911명이 지원해 전체 경쟁률 16.08대1을 기록했다. 지난해 세운 역대 최고 기록 13.95대1을 크게 웃돈 수치다. 일반편입 약학과 경쟁률은 168.25대1에 달했다.삼육대 편입학 경쟁률은 2025",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "광주여대 재학생 4명 하나장학생 선발.. '하나금융나눔재단 생활비 장학금 지원'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643913",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 광주여대 재학생 4명이 하나금융나눔재단의 '하나장학생'으로 뽑혀 장학금을 받았다고 18일 광주여대가 밝혔다. 선발된 학생은 반려동물보건학과 정○온, 미용과학부 박○별, 자유전공학부 주○민, 상담심리학과 정○우 등 4명이다.하나장학생은 경제적 사정 등으로 생활과 학업에 어려움을 겪으면서도 좋은 성적을 거두고 바른 인성과 품행으로 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "인하대 박민영 교수 대통령 표창.. '수출기업 물류 애로 해소 공로'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643912",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 인하대 아태물류학부/물류전문대학원 박민영 교수가 대통령 표창을 받았다. 수출기업의 물류 애로를 해소하고 국가 물류/무역 경쟁력을 높이는 데 기여한 공로다. 인하대는 박 교수가 최근 서울 강남구 코엑스에서 열린 '제63회 무역의 날 기념식'에서 표창을 받았다고 18일 밝혔다.박 교수는 물류 분야 연구와 정책 자문으로 수출기업이 현",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "세종사이버대 컴퓨터/AI공학과 SQLD 자격증 특강 개최.. '1월5일 메타버스 캠퍼스서 무료 진행'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643911",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 세종사이버대 컴퓨터/AI공학과가 1월5일 오후 9시 메타버스 캠퍼스에서 국가공인 SQL개발자(SQLD) 자격증 특강을 온라인으로 연다. 2027년 신년 특별 기획으로 마련한 특강이다. 학과에서 '데이터베이스와SQL' 과목을 맡고 있는 김윤수 교수가 '최신 기출문제 동향과 유형 풀이'를 주제로 강의한다.학과 지원자와 재학생은 물론",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "서울사이버대 피아노과 2027 겨울방학 특강시리즈 개최.. '1월10일부터 7회차 진행'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643909",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 서울사이버대 피아노과가 2027년 겨울방학을 맞아 모두 7회차의 특강시리즈를 연다. 특강은 1월10일부터 2월14일까지 매주 토요일 오후 2시와 일요일 오후 3시에 진행한다. 장소는 서울사이버대 차이콥스키홀과 B동 802호이며 오프라인으로 열린다. 피아노과 재학생뿐 아니라 예비 입학생도 청강할 수 있다. 자세한 내용은 서울사이버",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "연세대 양자사업단, 기업의 양자컴퓨팅 활용 지원 플랫폼 'Q-Bridge' 공개",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643908",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 연세대(총장 윤동섭)는 12월 17일 서울 중구 프레지던트호텔에서 'Q-Bridge Innovation Day 2026'을 개최해 국내 기업의 양자컴퓨팅 활용을 지원하는 소프트웨어 플랫폼 'Q-Bridge(큐브리지)'를 공개했다.Q-Bridge는 연세대 양자사업단이 산업통상부의 '산업혁신기반구축사업'(과제책임자 이학배 연세대 양",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "가톨릭관동대 '2027 겨울 가족 스키캠프' 운영.. '1월7일부터 매주 목요일 6차례 진행'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643906",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 가톨릭관동대가 2027년 1~2월 강원 평창 모나용평 스키장에서 '2027 가톨릭관동대 가족 스키캠프'를 연다. 대학 연계 프로그램으로 진행하는 당일형 체험 캠프다. 겨울방학을 맞아 재학생과 교직원, 동문 등 가톨릭관동대 가족이면 누구나 부담 없이 스키를 배우고 겨울 추억을 쌓을 수 있도록 마련했다.캠프는 2027년 1월7일 1",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "서강대 한국표준협회와 AI 표준화 전문가 공동 양성.. 'AI 교육/표준화 협약 체결'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643905",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 서강대가 한국표준협회와 AI 교육 및 표준화 분야 업무협약을 맺었다. 협약식은 16일 서울 강남구 한국표준협회 DT센터에서 열렸다. 서강대 이규태 연구처장과 한국표준협회 이동석 전무이사가 각 기관을 대표해 서명했다.이번 협약은 국내에서 개발한 AI를 교육 현장과 산업에 더 폭넓게 확산하는 것을 목표로 한다. 두 기관은 교육과정을",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "인서울 35개 대학 절반 가까이 정시 규모의 30% 이상 편입 선발",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643734",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=박원석 기자] 2027학년 대학 입시에서 서울/경기권 35개 대학 중 절반에 가까운 16개 대학이 신입학 정시모집 인원의 30% 이상을 편입학으로 선발하는 것으로 나타났다. 메가스터디교육그룹 편입 대표브랜드 아이비김영의 김영편입이 이들 35개 대학의 2025~2027학년 정시/편입 모집인원을 분석한 결과, 2027학년 기준 정시 대비 편입 비",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "UNIST 1만원짜리 특식을 4,500원에… '기말고사 수고했상!'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643904",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 기말고사를 마친 UNIST 학생들의 식탁에 훈제오리 채소볶음과 실곤약 비빔냉면이 올랐다. 한 끼에 1만원 상당의 식사지만 학생들이 낸 밥값은 평소와 같은 4,500원이었다.UNIST(총장 박종래)는 18일 캠퍼스 기숙사 식당에서 한 학기 동안 학업과 연구에 매진한 학부생과 대학원생을 격려하기 위해 '기말고사 수고했상!' 특식을 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "UNIST 해군/해병대 맞춤형 AI 연구 첫해 성과 공개",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643903",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] UNIST가 18일 해군/해병대의 인공지능 전환(AX)을 위한 국방 AI 연구 과제 3건의 첫해 성과를 공개했다. 군수품 관리와 군사 문서 활용, 의사결정 지원 등 군 실무에 AI를 도입하는 연구다.UNIST(총장 박종래)는 이날 부산 파라다이스호텔에서 '해군/해병대 AX 거점 성과발표회 및 군/산/학 협력 포럼'을 열었다. 해",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "\"양자컴퓨터는 어떻게 계산할까\" UNIST, 청소년 체험 캠프 열었다",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643902",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 울산 고교생 80여 명이 18일 UNIST에서 양자컴퓨터가 정보를 처리하는 원리를 배웠다. 양자과학 전문가들의 강연을 듣고 조를 이뤄 양자컴퓨팅과 양자소자, 양자간섭을 주제로 한 세 가지 과제에 도전했다.UNIST(총장 박종래) 양자대학원은 이날 108동 자연과학관에서 '유니큐 퀀텀 탤런트(Uni'Q' Quantum Talent",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "2028학년도 수능-EBS 연계교재 목록 및 발행 일정 발표",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643900",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 교육부와 EBS는 2028학년도 대학수학능력시험(이하 수능) 개편에 따라 수험생들이 변화된 수능 체제에 체계적으로 대비할 수 있도록 '2028학년도 수능-EBS 연계교재 목록 및 발행 일정'을 발표했다. 이번 발표는 2022 개정 교육과정과 통합형 수능 체제가 처음 적용되는 2028학년도 수능을 앞두고, 수험생과 학부모에게 연계",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "성신여대 케이컬처/엔터테인먼트전공 석사과정 2차 모집.. 'K-컬처 실무형 전문가 양성'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643898",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 성신여대 융합산업대학원 문화산업예술학과 케이컬처/엔터테인먼트전공(석사과정)이 22일부터 30일까지 2027학년도 봄학기 신입생을 2차 모집한다고 18일 밝혔다. 내국인과 외국인 모두 지원할 수 있다. K-컬처가 세계로 퍼지고 팬덤 경제가 커지는 흐름에 맞춰 현장에 바로 투입할 수 있는 실무형 전문 인재를 기르는 것이 목표다.전공",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "인하대 이차전지 산학협력포럼 개최.. '인천 기업 40여 곳과 산업 경쟁력 강화 모색'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643883",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 인하대가 인천지역 이차전지 관련 기업 40여 곳과 함께 전문 인재 양성과 기술 지원으로 지역 이차전지 산업의 경쟁력을 높일 방안을 논의했다. 인하대는 최근 '이차전지 산업 지/산/학/연/관 산학협력포럼'을 열었다고 18일 밝혔다. 이 자리에서 인천시와 지역 기업, 유관기관 관계자들과 인천을 국내 이차전지 산업의 핵심 거점으로 키",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "KAIST 이상엽 특훈교수 아시아합성생물학회 '탁월 연구업적상' 초대 수상.. 시스템대사공학 32년 업적 인정",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643897",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] KAIST는 생명화학공학과 이상엽 특훈교수가 아시아합성생물학회(ASBA)가 제정한 '아시아 합성생물학 탁월 연구업적상'의 첫 수상자로 선정됐다고 18일 밝혔다. 이 교수는 미생물을 '세포공장'으로 활용해 석유 대신 재생 가능한 원료로 플라스틱과 의약품 원료 등을 만드는 기술을 개척해 왔으며, 32년간의 연구 성과를 국제적으로 인",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "경인여대 반려동물보건학과 동물보건사 양성기관 '3년 완전인증' 재획득.. 인천 지역 유일",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643896",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 경인여대 반려동물보건학과가 농림축산식품부의 '2026년 동물보건사 양성기관 평가인증'에서 최고 등급인 '3년 완전인증'을 다시 받았다. 이로써 경인여대는 2029년 12월까지 동물보건사 양성기관 자격을 유지한다. 인천 지역에서 인증을 받은 학과는 이곳이 유일하다.동물보건사는 동물병원에서 수의사의 지도를 받아 동물 간호와 진료 보",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "가톨릭대 '천원의 아침밥' 우수 운영 대학 선정..전국 220개교 중 10곳 '농림수산식품교육문화정보원장상'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643895",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 가톨릭대가 '천원의 아침밥' 사업 운영 성과를 인정받아 우수상에 해당하는 농림수산식품교육문화정보원장상을 받았다. 14일 대전 롯데시티호텔에서 열린 '2026년 천원의 아침밥 우수사례 성과공유대회'에서다.이번 공모는 천원의 아침밥을 운영하는 전국 220개 대학이 대상이었다. 사업 목표 달성도와 주요 운영 성과 참여도 대학의 노력 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "영남이공대 지역사회봉사센터 봉사단 해단식.. 간호학과 2학년 226명 30시간 봉사 마무리",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643894",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 영남이공대가 17일 오후 1시 나이팅게일하우스 시청각실에서 '2026학년도 지역사회봉사센터 봉사단 해단식'을 열고 간호학과 학생들의 한 학기 봉사활동을 마무리했다.해단식은 2026학년도 2학기 사회봉사 교과목을 수강한 간호학과 2학년 226명의 봉사 성과를 공유하고 학생들을 격려하기 위해 마련됐다. 학생 전원이 30시간 봉사를 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "유원대 남부3군 인지건강관리센터 '왕초보도 바로 쓰는 생성형 AI 입문' 운영.. 보은군 재직자 대상 야간 무료과정",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643893",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "AX 기술 동향",
+      "group": "산업",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 유원대 남부3군 인지건강관리센터가 보은군 재직자를 위한 생성형 AI 초급과정 '왕초보도 바로 쓰는 생성형 AI 입문'을 16일부터 18일까지 사흘간 보은군 평생학습관 전산실에서 진행했다.이 과정은 지역 재직자의 현장 수요를 토대로 마련됐다. 센터는 11월 충북 남부3군(영동/보은/옥천) 재직자 대상으로 '생성형 AI 스마트워크 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "숙명여대-헤럴드 협약.. 실무형 인재 양성/청년 취업 활성화 '맞손'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643892",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] 숙명여대가 글로벌 미디어 그룹 ㈜헤럴드와 손잡고 미디어/콘텐츠 분야 미래 여성 인재 양성과 청년 취업 활성화에 나선다.숙명여대 경력개발처(대학일자리플러스센터)는 17일 교내에서 ㈜헤럴드 혁신전략사업국과 청년 취업 활성화 및 미래 여성 리더 양성을 위한 업무협약을 맺었다. 협약식에는 손서희 숙명여대 경력개발처장과 김지현 ㈜헤럴드 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "부산대 첨단배터리기술센터 '2026 이차전지 연구인재 양성 산학협력데이' 개최.. 산학연 협력 네트워크 확대",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643891",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "[베리타스알파=김하연 기자] 부산대 첨단배터리기술센터(센터장 박민준/미래에너지전공 교수)가 17일과 18일 이틀간 시그니엘 부산에서 '2026 이차전지 연구인재 양성 산학협력데이'를 열었다.행사는 첨단배터리기술센터가 주관하고 부산대 앵커사업단과 글로컬랩사업단, 이차전지 혁신융합사업단이 공동 주최했다. 참석자들은 이차전지 분야 산학연 협력체계 고도화와 지역 ",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "부산대 기술지주 'PNU Biz Partners Day' 개최.. 지역 기술사업화 혁신거점 도약 준비",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643890",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "[베리타스알파=김하연 기자] 부산대 기술지주가 지난 10년간 쌓은 기술사업화 역량과 협력 네트워크를 바탕으로 지역 기술사업화 혁신거점 도약에 나선다. 부산대 기술지주는 17일 부산 파라다이스호텔 그랜드볼룸에서 파트너들과 동반성장 방향을 공유하는 '2026 PNU Biz Partners Day'를 열었다고 18일 밝혔다.행사 10주년을 맞아 열린 이번 자리에",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "DGIST 학술정보관서 '런치캐롤' 개최.. 지역민 350여 명과 재즈로 연말 나눠",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643889",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] DGIST가 17일 달성문화재단 달성문화도시센터와 함께 학술정보관 1층 로비에서 '2026년 비슬사계 겨울에디션 런치캐롤: 정오의 크리스마스'를 열었다. 지역민과 인근 유관기관 임직원, DGIST 구성원 등 350여 명이 참석했다.비슬사계(琵瑟四季)는 비슬산 자락에 있는 DGIST가 계절별 특색을 살린 문화 프로그램으로 지역민,",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "KAIST 박용근 교수 美 국립발명학술원 펠로우 선출.. '염색 없이 세포 속 3차원 관찰 기술 상용화'",
+      "media": "베리타스알파",
+      "link": "https://www.veritas-a.com/news/articleView.html?idxno=643888",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[베리타스알파=김하연 기자] KAIST 물리학과 박용근 교수가 미국 국립발명학술원(NAI)의 2026년 펠로우로 선출됐다. KAIST는 18일 박 교수가 살아 있는 세포 내부를 염색하지 않고 3차원으로 관찰하는 '홀로토모그래피(Holotomography)' 기술을 개발하고 상용화한 공로를 인정받았다고 밝혔다.NAI 펠로우는 학술원이 발명가에게 주는 최고 영",
+      "feeds": [
+        "베리타스알파"
+      ]
+    },
+    {
+      "title": "국립창원대 이희두 교수, Springer Nature ‘2026 우수 편집위원상’ 수상",
+      "media": "대학지(유니프레스)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yTmhRQ0NJMnZoWVNqTTlxVHptcTljcnF2N3Y2ZU5QcmpCTXZyWWgtcXIxR2RtNWJ5blBUTFBBQUk1dWF6MEU5TkZYZTU2ZzJVMjIxSmw1dzQ2dGlibmtvR0dwNWk3bUhFNVpCYg?oc=5",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "field": "기타",
+      "group": "기타",
+      "local": true,
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5yTmhRQ0NJMnZoWVNqTTlxVHptcTljcnF2N3Y2ZU5QcmpCTXZyWWgtcXIxR2RtNWJ5blBUTFBBQUk1dWF6MEU5TkZYZTU2ZzJVMjIxSmw1dzQ2dGlibmtvR0dwNWk3bUhFNVpCYg?oc=",
+      "feeds": [
+        "대학지(유니프레스)"
       ]
     }
   ]

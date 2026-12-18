@@ -10,11 +10,11 @@
     "complete": false,
     "live": true,
     "partial": true,
-    "sourceNote": "진행 중 — 2026.12.18부터 2026.12.18까지 1일치 수집 · 관련 기사 10건 (주차 마감 후 본문 생성)",
+    "sourceNote": "진행 중 — 2026.12.18부터 2026.12.18까지 1일치 수집 · 관련 기사 21건 (주차 마감 후 본문 생성)",
     "signal": {
       "crisis": 0,
       "warning": 0,
-      "total": 10,
+      "total": 21,
       "trend": "falling"
     }
   },
@@ -26,15 +26,2789 @@
     "tier": 1,
     "tierName": "관심",
     "state": "Normal",
-    "complete": false,
+    "complete": true,
     "live": true,
-    "partial": false,
-    "sourceNote": "구글 뉴스 소급 수집 · 관련 기사 1444건",
+    "narrativeHash": "5c86f9d950b3",
+    "narrMode": "digest",
+    "sourceNote": "무료·공개 소스 수집 4339건 → 관련성 필터 후 국내 2291건 (해외 348건은 참고 항목으로 별도) · 수집일 2026-12-11",
     "signal": {
+      "crisis": 0.7,
+      "warning": 1.7,
+      "total": 2291,
+      "trend": "falling"
+    },
+    "map": {
+      "levels": {
+        "snu": 3,
+        "knu": 2,
+        "cbnu": 1,
+        "cnu": 2,
+        "knu2": 3,
+        "jbnu": 2,
+        "jnu": 2,
+        "gnu": 3,
+        "pnu": 4,
+        "jeju": 2
+      },
+      "uni": {
+        "snu": {
+          "name": "서울대",
+          "rank": {
+            "qs": "38",
+            "the": "=58",
+            "city": "서울",
+            "ja": {
+              "year": "2025",
+              "rank": 1,
+              "series": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1
+              }
+            }
+          },
+          "accredit": {
+            "from": "2022.02.01",
+            "to": "2027.07.31",
+            "type": "국립대법인",
+            "region": "서울",
+            "daysLeft": 225
+          },
+          "mentions": 65,
+          "risky": 5,
+          "riskRate": 7.7,
+          "riskLevel": 1,
+          "keywords": [
+            [
+              "경북",
+              9
+            ],
+            [
+              "만들기",
+              9
+            ],
+            [
+              "선정",
+              8
+            ],
+            [
+              "남서울대",
+              8
+            ],
+            [
+              "총장",
+              8
+            ]
+          ],
+          "lead": {
+            "title": "[단독] 2027서울대 수시 일반고 51.8% ‘6년 만에 최고’.. 영재학교 17.5% ‘7년 만에 하락’",
+            "media": "베리타스알파",
+            "level": "warning"
+          }
+        },
+        "knu": {
+          "name": "강원대",
+          "rank": {
+            "qs": "1001-1200",
+            "the": "1201–1500",
+            "city": "춘천",
+            "ja": {
+              "year": "2022",
+              "rank": 33,
+              "series": {
+                "2021": 36,
+                "2022": 33,
+                "2023": null,
+                "2024": null,
+                "2025": null
+              }
+            }
+          },
+          "accredit": {
+            "from": "2023.01.01",
+            "to": "2030.12.31",
+            "type": "국립",
+            "region": "강원",
+            "daysLeft": 1474
+          },
+          "mentions": 23,
+          "risky": 0,
+          "riskRate": 0,
+          "riskLevel": 0,
+          "keywords": [
+            [
+              "AI",
+              4
+            ],
+            [
+              "미래",
+              3
+            ],
+            [
+              "교수회",
+              3
+            ],
+            [
+              "통합",
+              3
+            ],
+            [
+              "수상",
+              2
+            ]
+          ],
+          "lead": {
+            "title": "서정대 아뚜뚜, 의료 통역 앱으로 전문대학혁신지원사업발전협의회장상 수상",
+            "media": "한국대학신문",
+            "level": "normal"
+          }
+        },
+        "cbnu": {
+          "name": "충북대",
+          "rank": {
+            "qs": "951-1000",
+            "the": "1001–1200",
+            "city": "청주",
+            "ja": {
+              "year": "2022",
+              "rank": 31,
+              "series": {
+                "2021": 29,
+                "2022": 31,
+                "2023": null,
+                "2024": null,
+                "2025": null
+              }
+            }
+          },
+          "accredit": {
+            "from": "2023.01.01",
+            "to": "2027.12.31",
+            "type": "국립",
+            "region": "충북",
+            "daysLeft": 378
+          },
+          "mentions": 16,
+          "risky": 0,
+          "riskRate": 0,
+          "riskLevel": 0,
+          "keywords": [
+            [
+              "AI",
+              4
+            ],
+            [
+              "시대",
+              3
+            ],
+            [
+              "동계학술대회",
+              3
+            ],
+            [
+              "동문",
+              3
+            ],
+            [
+              "만원",
+              3
+            ]
+          ],
+          "lead": {
+            "title": "충북대 간호대학, AI 시대 간호연구 동계학술대회 개최",
+            "media": "국제뉴스",
+            "level": "normal"
+          }
+        },
+        "cnu": {
+          "name": "충남대",
+          "rank": {
+            "qs": "801-850",
+            "the": "1001–1200",
+            "city": "대전",
+            "ja": {
+              "year": "2025",
+              "rank": 28,
+              "series": {
+                "2021": 26,
+                "2022": 26,
+                "2023": null,
+                "2024": null,
+                "2025": 28
+              }
+            }
+          },
+          "accredit": {
+            "from": "2022.02.01",
+            "to": "2027.07.31",
+            "type": "국립",
+            "region": "대전",
+            "daysLeft": 225
+          },
+          "mentions": 27,
+          "risky": 5,
+          "riskRate": 18.5,
+          "riskLevel": 2,
+          "keywords": [
+            [
+              "AI",
+              13
+            ],
+            [
+              "충청권",
+              6
+            ],
+            [
+              "공주대",
+              6
+            ],
+            [
+              "통합",
+              6
+            ],
+            [
+              "교육혁신",
+              4
+            ]
+          ],
+          "lead": {
+            "title": "공주시의회, 충남대·공주대 통합 재추진 반발…\"철회하라\"",
+            "media": "뉴시스",
+            "level": "crisis"
+          }
+        },
+        "knu2": {
+          "name": "경북대",
+          "rank": {
+            "qs": "=481",
+            "the": "501–600",
+            "city": "대구",
+            "ja": {
+              "year": "2025",
+              "rank": 21,
+              "series": {
+                "2021": 19,
+                "2022": 20,
+                "2023": null,
+                "2024": 20,
+                "2025": 21
+              }
+            }
+          },
+          "accredit": {
+            "from": "2023.01.01",
+            "to": "2027.12.31",
+            "type": "국립",
+            "region": "대구",
+            "daysLeft": 378
+          },
+          "mentions": 97,
+          "risky": 1,
+          "riskRate": 1,
+          "riskLevel": 1,
+          "keywords": [
+            [
+              "경북",
+              64
+            ],
+            [
+              "만들기",
+              62
+            ],
+            [
+              "선정",
+              55
+            ],
+            [
+              "추가",
+              52
+            ],
+            [
+              "대구시",
+              43
+            ]
+          ],
+          "lead": {
+            "title": "'서울대 10개 만들기' 경북대 탈락에 대구시·경북도 공동 대응",
+            "media": "더팩트",
+            "level": "crisis"
+          }
+        },
+        "jbnu": {
+          "name": "전북대",
+          "rank": {
+            "qs": "=677",
+            "the": "801–1000",
+            "city": "전주",
+            "ja": {
+              "year": "2025",
+              "rank": 26,
+              "series": {
+                "2021": 20,
+                "2022": 24,
+                "2023": 19,
+                "2024": null,
+                "2025": 26
+              }
+            }
+          },
+          "accredit": {
+            "from": "2026.07.01",
+            "to": "2032.02.29",
+            "type": "국립",
+            "region": "전북",
+            "daysLeft": 1899
+          },
+          "mentions": 47,
+          "risky": 1,
+          "riskRate": 2.1,
+          "riskLevel": 1,
+          "keywords": [
+            [
+              "만들기",
+              11
+            ],
+            [
+              "추가",
+              10
+            ],
+            [
+              "선정",
+              10
+            ],
+            [
+              "조국혁신당",
+              7
+            ],
+            [
+              "AI",
+              7
+            ]
+          ],
+          "lead": {
+            "title": "거국련, 전북대 ‘S10’ 반발 전폭 지지···\"정책 전면 수정을\"",
+            "media": "전라일보",
+            "level": "crisis"
+          }
+        },
+        "jnu": {
+          "name": "전남대",
+          "rank": {
+            "qs": "781-790",
+            "the": "801–1000",
+            "city": "광주",
+            "ja": {
+              "year": "2025",
+              "rank": 30,
+              "series": {
+                "2021": 21,
+                "2022": 25,
+                "2023": null,
+                "2024": null,
+                "2025": 30
+              }
+            }
+          },
+          "accredit": {
+            "from": "2022.02.01",
+            "to": "2027.07.31",
+            "type": "국립",
+            "region": "광주",
+            "daysLeft": 225
+          },
+          "mentions": 21,
+          "risky": 0,
+          "riskRate": 0,
+          "riskLevel": 0,
+          "keywords": [
+            [
+              "AI",
+              4
+            ],
+            [
+              "교육문제연구소",
+              4
+            ],
+            [
+              "공동",
+              3
+            ],
+            [
+              "담은",
+              2
+            ],
+            [
+              "일까지",
+              2
+            ]
+          ],
+          "lead": {
+            "title": "전남대학교 지역개발연구소, 부산대 경제통상연구원과 공동 학술세미나 개최",
+            "media": "문화매일신문",
+            "level": "normal"
+          }
+        },
+        "gnu": {
+          "name": "경상국립대",
+          "rank": {
+            "qs": "1001-1200",
+            "the": "1201–1500",
+            "city": "진주",
+            "ja": {
+              "year": "2022",
+              "rank": 38,
+              "series": {
+                "2021": 38,
+                "2022": 38,
+                "2023": null,
+                "2024": null,
+                "2025": null
+              }
+            }
+          },
+          "accredit": {
+            "from": "2022.02.01",
+            "to": "2027.07.31",
+            "type": "국립",
+            "region": "경남",
+            "daysLeft": 225
+          },
+          "mentions": 60,
+          "risky": 0,
+          "riskRate": 0,
+          "riskLevel": 0,
+          "keywords": [
+            [
+              "수상",
+              7
+            ],
+            [
+              "개발",
+              6
+            ],
+            [
+              "지원",
+              6
+            ],
+            [
+              "함께하",
+              5
+            ],
+            [
+              "연속",
+              5
+            ]
+          ],
+          "lead": {
+            "title": "경상국립대학교, 어르신·간호대학생 함께하는 세대통합 돌봄교육 운영",
+            "media": "한국강사신문",
+            "level": "normal"
+          }
+        },
+        "pnu": {
+          "name": "부산대",
+          "rank": {
+            "qs": "=449",
+            "the": "501–600",
+            "city": "부산",
+            "ja": {
+              "year": "2025",
+              "rank": 21,
+              "series": {
+                "2021": 15,
+                "2022": 21,
+                "2023": null,
+                "2024": null,
+                "2025": 21
+              }
+            }
+          },
+          "accredit": {
+            "from": "2024.01.01",
+            "to": "2028.12.31",
+            "type": "국립",
+            "region": "부산",
+            "daysLeft": 744
+          },
+          "mentions": 195,
+          "risky": 2,
+          "riskRate": 1,
+          "riskLevel": 1,
+          "keywords": [
+            [
+              "AI",
+              46
+            ],
+            [
+              "HJ중공업",
+              17
+            ],
+            [
+              "개발",
+              16
+            ],
+            [
+              "모색",
+              15
+            ],
+            [
+              "부산",
+              13
+            ]
+          ],
+          "lead": {
+            "title": "부산대서 ‘조희대 탄핵 찬성’ 시국선언 열려… 맞은편선 ‘탄핵 반대’ 1인 시위도",
+            "media": "조선일보",
+            "level": "warning"
+          }
+        },
+        "jeju": {
+          "name": "제주대",
+          "rank": {
+            "qs": "1201-1400",
+            "the": "1201–1500",
+            "city": "제주",
+            "ja": {
+              "year": "2022",
+              "rank": 34,
+              "series": {
+                "2021": 29,
+                "2022": 34,
+                "2023": null,
+                "2024": null,
+                "2025": null
+              }
+            }
+          },
+          "accredit": {
+            "from": "2022.02.01",
+            "to": "2027.07.31",
+            "type": "국립",
+            "region": "제주",
+            "daysLeft": 225
+          },
+          "mentions": 21,
+          "risky": 0,
+          "riskRate": 0,
+          "riskLevel": 0,
+          "keywords": [
+            [
+              "AI",
+              9
+            ],
+            [
+              "부정행위",
+              8
+            ],
+            [
+              "차단",
+              5
+            ],
+            [
+              "국립경국대",
+              4
+            ],
+            [
+              "초광역",
+              4
+            ]
+          ],
+          "lead": {
+            "title": "국립경국대, 경북 넘어 제주로… 제주대와 ‘초광역 글로컬 혁신 협력’ 모색",
+            "media": "이뉴스투데이",
+            "level": "normal"
+          }
+        }
+      },
+      "flows": [
+        {
+          "to": "pnu",
+          "style": "solid",
+          "color": "#3b7dd8",
+          "label": "정책 전달 경로"
+        }
+      ],
+      "legend": {
+        "primary": "대구시·경북도·경북대 서울대 10개 만들기 추가 선정 공동 …",
+        "secondary": "—",
+        "disturb": "자동 취합본에서는 구분하지 않음",
+        "buffer": "자동 취합본에서는 구분하지 않음"
+      }
+    },
+    "network": {
+      "basis": 2291,
+      "minCount": 19,
+      "minEdge": 4,
+      "nodes": [
+        {
+          "key": "인공지능",
+          "n": 520,
+          "risk": 1.2,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "[이슈in] 학생은 AI 시대, 강의실은 과거… 대학 교육의 엇박자",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fc1VoQmdVSTUyUGlOZ1EySGFfdlByd1l3azAxa0xaLWIxeXJhdGwwSUlsaTI4SE95dEg5UkdHNnhNVzBvWC1pU3Z5YURLMXhRcV90RklMaFc0MG96LWRqcHdqbkVQZGhBR2c?oc=5",
+            "media": "천지일보"
+          }
+        },
+        {
+          "key": "부산대",
+          "n": 193,
+          "risk": 1,
+          "field": "융합연구",
+          "sample": {
+            "title": "부산대·두산에너빌리티, 차세대 초내열합금 개발 협력",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xVFBYU0x5dVkwOHdzOGhoYnZ0ZmtVeHNJODB3WFNrVXRjNzdUMUI2VFhWX25pWW1yV3Q3TUtDWG15bW5neVdZWTZKQ3FVWEVRVjZnRllaTWh1LW9QVmF4LWRfZkJrR0xCc2c?oc=5",
+            "media": "철강금속신문"
+          }
+        },
+        {
+          "key": "대구",
+          "n": 154,
+          "risk": 1.9,
+          "field": "정책/철학",
+          "sample": {
+            "title": "'서울대 10개 만들기' 경북대 탈락에 대구시·경북도 공동 대응",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiT09NMjJnMHg3U0tpZlVoZ0J1NHliY2xPc1d5YXZoQ3dZMW9oS3R0SWtxdF9mVDRkZGNVOThNWVAxNW5VbWt0LUpMQVp5NFo1WnR4VmVTVXRucknSAVZBVV95cUxOY05TSXpLMnVXSU5scWtWUjBHTlpRTktOXzBFTTF1RGFsT05MVGVzU2w3ZWdFTFlxVzVQYWdsV1dnb0R2LVlYdTBIVnVmaWF4c0laUnk2Zw?oc=5",
+            "media": "더팩트"
+          }
+        },
+        {
+          "key": "선정",
+          "n": 145,
+          "risk": 0.7,
+          "field": "정책/철학",
+          "sample": {
+            "title": "서울대 10개 만든다더니 내년에도 4곳만…선정 대학 교수회 반발",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MUkd0Wi0tU1ZhUEJlSXBIN0Q4UjdEVUNUWFJneGpnb1ljbzJQZVNOS1dpSk42LW5JTUI1ZUpNNUxQUk9HWHFDWmIwRS16U091aW1KWmdENWZIYkE?oc=5",
+            "media": "더에듀"
+          }
+        },
+        {
+          "key": "정시",
+          "n": 140,
+          "risk": 1.4,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "[2027학년도 4년제 정시특집] 대구한의대, `K-MEDI 실크로드`로 지역과 세계 잇는다",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02TVFzZTZwdmY5c2FuRlBkZ3hWUVFDdXFud1JxUWg0d3h5MWJScThDVlg4NkFGb3JvcE0tQzBfRUdsRnR1TW5TR20weXNpWlVuYjlHendUWjNPMHdxeEhVTjdB?oc=5",
+            "media": "매일신문"
+          }
+        },
+        {
+          "key": "경북",
+          "n": 116,
+          "risk": 1.7,
+          "field": "정책/철학",
+          "sample": {
+            "title": "'서울대 10개 만들기' 경북대 탈락에 대구시·경북도 공동 대응",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiT09NMjJnMHg3U0tpZlVoZ0J1NHliY2xPc1d5YXZoQ3dZMW9oS3R0SWtxdF9mVDRkZGNVOThNWVAxNW5VbWt0LUpMQVp5NFo1WnR4VmVTVXRucknSAVZBVV95cUxOY05TSXpLMnVXSU5scWtWUjBHTlpRTktOXzBFTTF1RGFsT05MVGVzU2w3ZWdFTFlxVzVQYWdsV1dnb0R2LVlYdTBIVnVmaWF4c0laUnk2Zw?oc=5",
+            "media": "더팩트"
+          }
+        },
+        {
+          "key": "미래",
+          "n": 115,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "장학금으로 꿈을 응원하고, 산학협력으로 미래를 열다···한경국립대 · 포스코휴먼스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jRjZSVTI1Zk9rNmVRY2ZiamFLV2NObU01SFp3SFR4LW9HbG1STXVfYXdJOWxvV1hPWHRvOTRSVVJMQVVTblQxTDFUeERhT3dBdngwUVp5NWhlRzlhNVh0cW5ZR1UwNU0?oc=5",
+            "media": "경인신문"
+          }
+        },
+        {
+          "key": "대상",
+          "n": 112,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "부산진해경자청·부산대, 입주기업 재직자 대상 ‘생성형 AI 실무 교육’ 돌입",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLUTFlS1VGSmw3UWNfZ09PcnI2OFlic0hNaWRpQncwVXlpWXhSUUdUUG1fcjcxaDN1WXRJMG1Xb1MwRFZYaUhzdHJ0YXlWbzU0cWfSAVNBVV95cUxOWmRCcklMMXNTOV80U3dGX0NCN3d1S3hSRjVzQ1B2b3RmUVBUU1BBTGpTYzJrUHdsbzRBM1YtdF9GRkdoV2VmbHFpanNsS2Nia1N5aw?oc=5",
+            "media": "서울경제"
+          }
+        },
+        {
+          "key": "서울대 10개 만들기",
+          "n": 107,
+          "risk": 8.4,
+          "field": "정책/철학",
+          "sample": {
+            "title": "“우린 왜 탈락? 사립대는?”… 역풍 맞은 ‘서울대 10개 만들기’",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdU90M0ZES2p5c2dPOWphajd5aGdwSC1VMUdLLVV5T2ZPWUdEYy1ybGkwb204TGFLSVpRR0o2czZvWjlXcmw0NWtDT24tWHcxQzBSVEtPTDYzV0lhVi1seFRKTV90QXFrc1VSMlMxVnhieGx3RmdnZzhnWWcwN1BZOVVPQnQtTzhyOU5Pc1lEMzNMTFdwcm9Qb3VR?oc=5",
+            "media": "서울Eye"
+          }
+        },
+        {
+          "key": "혁신",
+          "n": 97,
+          "risk": 0,
+          "field": "정책/철학",
+          "sample": {
+            "title": "단국대학교 차세대디스플레이 혁신융합대학사업단 ‘2026 CO-SHOW’ 공동 홍보관 성료, 재학생팀 교육부장관상 등 수상 쾌거",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyRUpfb1ZKWW8xRGtfNENrcFNzSVFKZW9SWUc1Z3R2ekEtMGZGTUhuQzF0eEhHY1p6bjdmYlBKVDB2RE13bEJSZ05nWG9NZnpLeTUzWkV1WXNhY3Zfa2dHbHpiZWJjdm9MZVhRRThuRQ?oc=5",
+            "media": "단국대학교"
+          }
+        },
+        {
+          "key": "경북대",
+          "n": 95,
+          "risk": 1.1,
+          "field": "정책/철학",
+          "sample": {
+            "title": "'서울대 10개 만들기' 경북대 탈락에 대구시·경북도 공동 대응",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiT09NMjJnMHg3U0tpZlVoZ0J1NHliY2xPc1d5YXZoQ3dZMW9oS3R0SWtxdF9mVDRkZGNVOThNWVAxNW5VbWt0LUpMQVp5NFo1WnR4VmVTVXRucknSAVZBVV95cUxOY05TSXpLMnVXSU5scWtWUjBHTlpRTktOXzBFTTF1RGFsT05MVGVzU2w3ZWdFTFlxVzVQYWdsV1dnb0R2LVlYdTBIVnVmaWF4c0laUnk2Zw?oc=5",
+            "media": "더팩트"
+          }
+        },
+        {
+          "key": "양성",
+          "n": 93,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "숙명여대, 주한외국기업연합회와 글로벌 여성 인재 양성 맞손",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602734",
+            "media": "한국대학신문"
+          }
+        },
+        {
+          "key": "현장",
+          "n": 87,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "[현장] 바이오헬스 미래인재 16명·21팀 시상…복지부 “인재양성 지원 강화”",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50ZjRrOGRsZ3pLclhmaW1KdFpvYjgwejZZOFpLVXBYRDFIUE9DaE5VRkRyTm00dEJTLVR1ZmNYcHZad3JYbmJvQlZnTl9oR3ptTlVuUXc0UjVxX1M0SlY5V0hSLWV4UQ?oc=5",
+            "media": "마이데일리"
+          }
+        },
+        {
+          "key": "인재",
+          "n": 86,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "숙명여대, 주한외국기업연합회와 글로벌 여성 인재 양성 맞손",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602734",
+            "media": "한국대학신문"
+          }
+        },
+        {
+          "key": "기술",
+          "n": 80,
+          "risk": 0,
+          "field": "융합연구",
+          "sample": {
+            "title": "한국공학대, 기술지주회사 자회사 총매출 219억 원으로 전국 13위…16곳 성과",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602729",
+            "media": "한국대학신문"
+          }
+        },
+        {
+          "key": "박람회",
+          "n": 77,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "대구한의대 앵커사업단, 태국 반려동물산업 박람회 기업 해외진출 지원",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lY2g0aU4zTDBsZ1BPRm44S0MwdUhfNzgtX01hZmRzc0FLVEJzT3Y0YVQxWWhDd2RTa0RYMnAzY2FBZjJlNFFUbTV4a3oyb1JLY1lHa3RBWVJZM0FNb2lScS1IQUtjY0pVMFBleUVZNjI?oc=5",
+            "media": "세명일보"
+          }
+        },
+        {
+          "key": "우수",
+          "n": 72,
+          "risk": 0,
+          "field": "융합연구",
+          "sample": {
+            "title": "서강대 조봉순 교수 연구팀, 지역사회 공헌 연구로 한국윤리경영학회 우수논문상 수상",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602743",
+            "media": "한국대학신문"
+          }
+        },
+        {
+          "key": "국립",
+          "n": 70,
+          "risk": 2.9,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "국립경국대, 경북 넘어 제주로… 제주대와 ‘초광역 글로컬 혁신 협력’ 모색",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3N3V2eE1kVnV5WW1uR2hqVmRSdGx3Yk1LMzE1REJ1eDdTdXRMc2JBWFBmdno3a0RQT2NhQzNlMVB0eG5yaFRrcUlVVGpodjN0aG9DbDctX0NjUTJsenJ4Z1F4LV9qNFAySUl6SWg1YmPSAXRBVV95cUxQTkdMYVdOcFdDT3dKT3BPd2xaWWZ3d0tJaWtZNGZza1A2a25DNEdjUGdoWjkyem9kWTZZR1R3bDNXYnQtaThtQmx3OVBVbUFzSFVNRFd0N0pSMFg3Um5VS2c4M2tiMzdRS0tXN2RJMDJEajVRdw?oc=5",
+            "media": "이뉴스투데이"
+          }
+        },
+        {
+          "key": "서울",
+          "n": 69,
+          "risk": 2.9,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "서울과기대 해킹에 996명 주민번호·계좌·학점 유출…일주일 새 두 번",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MOHlXbkloVmtISDlvSVVVY3F0Q2NHVUVtZVo3RGlxNjR3Qm4ycFhyRmhiSEZjTzRDRTFOTVJFc1R5b1Y5b0NzaDgxUlYtNk44WWFfaFVHYUg1WnM2ZGllcHVXMFVkUWtJTlE?oc=5",
+            "media": "콕스뉴스"
+          }
+        },
+        {
+          "key": "시대",
+          "n": 68,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "[이슈in] 학생은 AI 시대, 강의실은 과거… 대학 교육의 엇박자",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fc1VoQmdVSTUyUGlOZ1EySGFfdlByd1l3azAxa0xaLWIxeXJhdGwwSUlsaTI4SE95dEg5UkdHNnhNVzBvWC1pU3Z5YURLMXhRcV90RklMaFc0MG96LWRqcHdqbkVQZGhBR2c?oc=5",
+            "media": "천지일보"
+          }
+        },
+        {
+          "key": "취업",
+          "n": 62,
+          "risk": 0,
+          "field": "증강인재교육",
+          "sample": {
+            "title": "해외연수에서 美 취업까지… 삼육대의 글로벌 커리어 로드맵",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602758",
+            "media": "한국대학신문"
+          }
+        },
+        {
+          "key": "경상국립대",
+          "n": 60,
+          "risk": 0,
+          "field": "융합연구",
+          "sample": {
+            "title": "경상국립대학교, 어르신·간호대학생 함께하는 세대통합 돌봄교육 운영",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYllhSWVqOVZsWDZjT3hqajhXU21CcFlYbU5JTTZuRFFzT25uam5pYkFHTm42RDh5NEtTR3JGOVBsbkNYOEFSLWF3MEI5S243MVhocjFHdjdmNEFfNUNaUUhwMjNtM3pMeVNuWE9ObE8?oc=5",
+            "media": "한국강사신문"
+          }
+        },
+        {
+          "key": "전환",
+          "n": 48,
+          "risk": 6.3,
+          "field": "적응형행정",
+          "sample": {
+            "title": "한국직업교육학회·한국직업능력연구원, AX 시대 직업교육 대전환 논의",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602737",
+            "media": "한국대학신문"
+          }
+        },
+        {
+          "key": "생성형 AI",
+          "n": 42,
+          "risk": 0,
+          "field": "적응형행정",
+          "sample": {
+            "title": "부산진해경자청·부산대, 입주기업 재직자 대상 ‘생성형 AI 실무 교육’ 돌입",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLUTFlS1VGSmw3UWNfZ09PcnI2OFlic0hNaWRpQncwVXlpWXhSUUdUUG1fcjcxaDN1WXRJMG1Xb1MwRFZYaUhzdHJ0YXlWbzU0cWfSAVNBVV95cUxOWmRCcklMMXNTOV80U3dGX0NCN3d1S3hSRjVzQ1B2b3RmUVBUU1BBTGpTYzJrUHdsbzRBM1YtdF9GRkdoV2VmbHFpanNsS2Nia1N5aw?oc=5",
+            "media": "서울경제"
+          }
+        },
+        {
+          "key": "AI 행정",
+          "n": 42,
+          "risk": 0,
+          "field": "적응형행정",
+          "sample": {
+            "title": "‘대한민국 AI 행정 선도도시’ 화성특례시, 「2026 지방정부 AI 혁신대상」 특별상 수상",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qdHhoeGRNVFNYVFdyME5DdGlSbTc4NWpDT2hnbmFTN2NUYW9JaWdEMDladXUyOHJUTlBaYS1zUDhrX0EtOG1Hcjd5SDFqYmpIQXp0VDBkOXF4R21h?oc=5",
+            "media": "더코리아저널"
+          }
+        },
+        {
+          "key": "모델",
+          "n": 22,
+          "risk": 0,
+          "field": "AX 기술 동향",
+          "sample": {
+            "title": "태국 한국어 학생 4만6000명 겨냥…한동대 ‘입학~취업’ 유학 모델",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LeUJMamt6UU1DcGcwbXV3X3h3WkEwX1Y0NWNuU0M3eEZUaVVXSURreUxVMkEwNlRmMm5YRXo0aElrYkNZbko1NjU4cE96dC1zQ3RLVEJELVZJdw?oc=5",
+            "media": "경북매일"
+          }
+        }
+      ],
+      "links": [
+        {
+          "s": 5,
+          "t": 2,
+          "n": 80
+        },
+        {
+          "s": 10,
+          "t": 2,
+          "n": 78
+        },
+        {
+          "s": 15,
+          "t": 4,
+          "n": 74
+        },
+        {
+          "s": 2,
+          "t": 8,
+          "n": 72
+        },
+        {
+          "s": 5,
+          "t": 10,
+          "n": 70
+        },
+        {
+          "s": 10,
+          "t": 8,
+          "n": 67
+        },
+        {
+          "s": 10,
+          "t": 3,
+          "n": 64
+        },
+        {
+          "s": 8,
+          "t": 3,
+          "n": 64
+        },
+        {
+          "s": 5,
+          "t": 8,
+          "n": 60
+        },
+        {
+          "s": 2,
+          "t": 3,
+          "n": 57
+        },
+        {
+          "s": 11,
+          "t": 13,
+          "n": 57
+        },
+        {
+          "s": 19,
+          "t": 0,
+          "n": 52
+        },
+        {
+          "s": 5,
+          "t": 3,
+          "n": 48
+        },
+        {
+          "s": 1,
+          "t": 0,
+          "n": 42
+        },
+        {
+          "s": 4,
+          "t": 12,
+          "n": 42
+        },
+        {
+          "s": 15,
+          "t": 12,
+          "n": 41
+        },
+        {
+          "s": 7,
+          "t": 0,
+          "n": 39
+        },
+        {
+          "s": 0,
+          "t": 9,
+          "n": 32
+        },
+        {
+          "s": 6,
+          "t": 0,
+          "n": 28
+        },
+        {
+          "s": 0,
+          "t": 13,
+          "n": 27
+        },
+        {
+          "s": 0,
+          "t": 22,
+          "n": 25
+        },
+        {
+          "s": 0,
+          "t": 4,
+          "n": 23
+        },
+        {
+          "s": 14,
+          "t": 0,
+          "n": 22
+        },
+        {
+          "s": 6,
+          "t": 13,
+          "n": 18
+        },
+        {
+          "s": 3,
+          "t": 0,
+          "n": 18
+        },
+        {
+          "s": 3,
+          "t": 16,
+          "n": 18
+        },
+        {
+          "s": 11,
+          "t": 0,
+          "n": 18
+        },
+        {
+          "s": 24,
+          "t": 9,
+          "n": 17
+        },
+        {
+          "s": 6,
+          "t": 1,
+          "n": 17
+        },
+        {
+          "s": 14,
+          "t": 1,
+          "n": 14
+        },
+        {
+          "s": 17,
+          "t": 4,
+          "n": 14
+        },
+        {
+          "s": 6,
+          "t": 11,
+          "n": 13
+        },
+        {
+          "s": 18,
+          "t": 0,
+          "n": 12
+        },
+        {
+          "s": 14,
+          "t": 6,
+          "n": 12
+        },
+        {
+          "s": 1,
+          "t": 3,
+          "n": 11
+        },
+        {
+          "s": 3,
+          "t": 9,
+          "n": 11
+        },
+        {
+          "s": 24,
+          "t": 0,
+          "n": 11
+        },
+        {
+          "s": 6,
+          "t": 4,
+          "n": 11
+        },
+        {
+          "s": 5,
+          "t": 0,
+          "n": 10
+        },
+        {
+          "s": 16,
+          "t": 0,
+          "n": 9
+        },
+        {
+          "s": 0,
+          "t": 12,
+          "n": 9
+        },
+        {
+          "s": 6,
+          "t": 9,
+          "n": 9
+        },
+        {
+          "s": 5,
+          "t": 11,
+          "n": 9
+        },
+        {
+          "s": 5,
+          "t": 13,
+          "n": 9
+        },
+        {
+          "s": 18,
+          "t": 3,
+          "n": 8
+        },
+        {
+          "s": 8,
+          "t": 9,
+          "n": 8
+        },
+        {
+          "s": 6,
+          "t": 20,
+          "n": 8
+        },
+        {
+          "s": 24,
+          "t": 22,
+          "n": 8
+        },
+        {
+          "s": 7,
+          "t": 23,
+          "n": 7
+        },
+        {
+          "s": 6,
+          "t": 19,
+          "n": 7
+        },
+        {
+          "s": 21,
+          "t": 14,
+          "n": 7
+        },
+        {
+          "s": 11,
+          "t": 20,
+          "n": 7
+        },
+        {
+          "s": 23,
+          "t": 0,
+          "n": 7
+        },
+        {
+          "s": 4,
+          "t": 9,
+          "n": 7
+        },
+        {
+          "s": 7,
+          "t": 6,
+          "n": 7
+        },
+        {
+          "s": 7,
+          "t": 16,
+          "n": 6
+        },
+        {
+          "s": 13,
+          "t": 9,
+          "n": 6
+        },
+        {
+          "s": 1,
+          "t": 22,
+          "n": 6
+        },
+        {
+          "s": 2,
+          "t": 0,
+          "n": 6
+        },
+        {
+          "s": 7,
+          "t": 9,
+          "n": 6
+        },
+        {
+          "s": 11,
+          "t": 4,
+          "n": 6
+        },
+        {
+          "s": 13,
+          "t": 4,
+          "n": 6
+        },
+        {
+          "s": 0,
+          "t": 20,
+          "n": 6
+        },
+        {
+          "s": 21,
+          "t": 16,
+          "n": 6
+        },
+        {
+          "s": 5,
+          "t": 9,
+          "n": 6
+        },
+        {
+          "s": 21,
+          "t": 0,
+          "n": 5
+        },
+        {
+          "s": 13,
+          "t": 12,
+          "n": 5
+        },
+        {
+          "s": 24,
+          "t": 7,
+          "n": 5
+        },
+        {
+          "s": 17,
+          "t": 9,
+          "n": 5
+        },
+        {
+          "s": 18,
+          "t": 20,
+          "n": 5
+        },
+        {
+          "s": 22,
+          "t": 9,
+          "n": 5
+        },
+        {
+          "s": 1,
+          "t": 13,
+          "n": 5
+        },
+        {
+          "s": 1,
+          "t": 11,
+          "n": 5
+        },
+        {
+          "s": 14,
+          "t": 11,
+          "n": 5
+        },
+        {
+          "s": 13,
+          "t": 20,
+          "n": 5
+        },
+        {
+          "s": 15,
+          "t": 20,
+          "n": 5
+        },
+        {
+          "s": 17,
+          "t": 15,
+          "n": 5
+        },
+        {
+          "s": 6,
+          "t": 12,
+          "n": 4
+        },
+        {
+          "s": 2,
+          "t": 4,
+          "n": 4
+        },
+        {
+          "s": 11,
+          "t": 12,
+          "n": 4
+        },
+        {
+          "s": 14,
+          "t": 4,
+          "n": 4
+        },
+        {
+          "s": 4,
+          "t": 20,
+          "n": 4
+        },
+        {
+          "s": 20,
+          "t": 12,
+          "n": 4
+        },
+        {
+          "s": 21,
+          "t": 11,
+          "n": 4
+        },
+        {
+          "s": 2,
+          "t": 9,
+          "n": 4
+        },
+        {
+          "s": 18,
+          "t": 4,
+          "n": 4
+        },
+        {
+          "s": 14,
+          "t": 13,
+          "n": 4
+        },
+        {
+          "s": 14,
+          "t": 12,
+          "n": 4
+        },
+        {
+          "s": 14,
+          "t": 18,
+          "n": 4
+        },
+        {
+          "s": 15,
+          "t": 0,
+          "n": 4
+        }
+      ]
+    },
+    "summary": [
+      {
+        "h": "위기·경고로 분류된 사건",
+        "items": [
+          {
+            "t": "<b>대구시·경북도·경북대 '서울대 10개 만들기' 추가 선정 공동 대응</b> — 82개 매체가 보도했다. [위기 · 분류 낱말 ‘탈락’]",
+            "refs": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "h": "이번 주 크게 다뤄진 사건",
+        "items": [
+          {
+            "t": "<b>[사진뉴스] 순천향대, AI 산업체 연합 출범</b> — 13개 매체가 보도했다.",
+            "refs": [
+              2
+            ]
+          },
+          {
+            "t": "<b>부산대-HJ중공업, 캠퍼스에 ‘기업연구소’ 설립</b> — 12개 매체가 보도했다.",
+            "refs": [
+              3
+            ]
+          },
+          {
+            "t": "<b>국립경국대, 2027학년도 정시모집 내년 1월 4~7일 원서접수… 신입생 등록금 전액 지원</b> — 10개 매체가 보도했다.",
+            "refs": [
+              4
+            ]
+          },
+          {
+            "t": "<b>경북도, 내년 대학인재양성 국비 2941억 확보…역대 최대</b> — 12개 매체가 보도했다.",
+            "refs": [
+              5
+            ]
+          },
+          {
+            "t": "<b>대구보건대, 인도네시아 8개 대학과 보건의료 교육협력 협약</b> — 10개 매체가 보도했다.",
+            "refs": [
+              6
+            ]
+          },
+          {
+            "t": "<b>부산대, 두산에너빌리티와 차세대 고온 소재 개발 협력</b> — 7개 매체가 보도했다.",
+            "refs": [
+              7
+            ]
+          },
+          {
+            "t": "<b>서울과기대, 기후부 ‘지식기반 환경서비스 특성화대학원’ 선정</b> — 5개 매체가 보도했다.",
+            "refs": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "h": "정부 AI·AX 인재양성 사업 소식",
+        "items": [
+          {
+            "t": "<b>AI중심대학</b>(과기정통부) 소식이 이어졌다 — 순천향대·서강대·가천대·한신대·금오공대·건양대 관련 31건이 보도됐다. 대표 기사: <b>[사진뉴스] 순천향대, AI 산업체 연합 출범</b>",
+            "refs": [
+              2
+            ]
+          },
+          {
+            "t": "<b>SW중심대학</b>(과기정통부) 소식이 이어졌다 — 인하대·호서대·영남대·대구대·경기대·순천대·우송대·경남대 등 관련 21건이 보도됐다. 대표 기사: <b>인하대, AI 창업 도전 학생 6개 팀에 3100만 원 지원</b>",
+            "refs": [
+              9
+            ]
+          },
+          {
+            "t": "<b>첨단산업 특성화대학(원)</b>(산업부 등) 소식이 이어졌다 — 서울과기대 관련 5건이 보도됐다. 대표 기사: <b>서울과기대, 기후부 ‘지식기반 환경서비스 특성화대학원’ 선정</b>",
+            "refs": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "h": "부산대 관련 기사",
+        "items": [
+          {
+            "t": "<b>교육부 ‘2026 학술연구지원사업 우수성과 50선’ 선정</b> — 6개 매체가 보도했다.",
+            "refs": [
+              10
+            ]
+          },
+          {
+            "t": "<b>부산대 학생들이 선정한 ‘가장 일하고 싶은 지역기업 TOP10’은?</b> — 5개 매체가 보도했다.",
+            "refs": [
+              11
+            ]
+          },
+          {
+            "t": "<b>부산대-부산진해경제자유구역청, 입주기업 재직자 ‘AI 전환 교육’ 실시</b> — 5개 매체가 보도했다.",
+            "refs": [
+              12
+            ]
+          },
+          {
+            "t": "<b>부산대 예술대학, 학생 제작 굿즈 오륙도 해파랑 관광안내소 판매</b> — 5개 매체가 보도했다.",
+            "refs": [
+              13
+            ]
+          },
+          {
+            "t": "<b>부산대 제21대 교수회장에 정일경 교수</b> — 5개 매체가 보도했다.",
+            "refs": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "h": "부울경 지역",
+        "items": [
+          {
+            "t": "<b>한동대-부산대, '미래 전략산업 메가프로젝트 얼라이언스' 구축 협약</b> — 4개 매체가 보도했다.",
+            "refs": [
+              15
+            ]
+          },
+          {
+            "t": "<b>부산대, 160억원 규모 전력반도체 국산화 사업 선정</b> — 3개 매체가 보도했다.",
+            "refs": [
+              16
+            ]
+          },
+          {
+            "t": "<b>부산대, 160억 규모 과기부 ‘4극3특 과학기술혁신 지원사업’ 선정</b> — 3개 매체가 보도했다.",
+            "refs": [
+              17
+            ]
+          },
+          {
+            "t": "<b>동아-동서 글로컬 연합대학,지역 상생 문화 프로그램 ‘B-헤리티지 이음’ 성료</b> — 5개 매체가 보도했다.",
+            "refs": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "h": "산업 — 적응형행정 · AX 기술 동향",
+        "items": [
+          {
+            "t": "<b>전남광주통합특별시, 공무원 주도 AI행정혁신 본격 추진</b> — 4개 매체가 보도했다.",
+            "refs": [
+              19
+            ]
+          },
+          {
+            "t": "<b>부산대, 아고다·도보 트래블·컵넛과 부산 도시관광 새 협력 모델 모색</b> — 3개 매체가 보도했다.",
+            "refs": [
+              20
+            ]
+          },
+          {
+            "t": "<b>부산대, AI 데이터센터용 차세대 전력반도체 국산화 추진</b> — 2개 매체가 보도했다.",
+            "refs": [
+              21
+            ]
+          },
+          {
+            "t": "<b>춘해보건대, 지역주민 대상 생성형 AI 활용 교육 실시</b> — 4개 매체가 보도했다.",
+            "refs": [
+              22
+            ]
+          }
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "day": "12/11(금)",
+        "count": 407,
+        "open": false,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 199,
+            "items": [
+              "대구대 비정년트랙 교원 차별 철폐 기자회견 및 손해배상 소송 검토",
+              "서울 학부모 85.2% 사교육비 부담…지출 줄이겠다는 응답 4.6%",
+              "2027학년도 수능 만점자 총 4명…“수험생 부담 고려해 소속 지역·학교는 비공개”"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 74,
+            "items": [
+              "'서울대 10개' 1곳 증액에 거점국립대 '반발'",
+              "공주대, 통합신청서 심의 촉구…360억 원 삭감 우려",
+              "거점국립대 교수들 \"'서울대 10개' 대학 갈등 키워…고등교육 정책 전환해야\""
+            ]
+          },
+          {
+            "name": "융합연구",
+            "count": 58,
+            "items": [
+              "숙명여대 여성건강연구원, 베트남 대학과 공동연구 추진",
+              "국립창원대 '2027년도 심기일전 주요업무보고회' 개최.. 첨단산업 인재 양성 및 산학연 공동연구 강화 논의",
+              "한양사이버대·DSRV, 신규 AX 과제 발굴하고 공동 연구·프로젝트 추진"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 51,
+            "items": [
+              "동서대 디자인대학, 첫 AI영상제 ‘스텔라 AI영상제 2026’ 성료",
+              "[부산ㆍ경남 대학 브리핑 모음(12월11일)] 동서대·부산 게임기업 12곳 협업…인디게임 2종 글로벌 시장 진출 등",
+              "동서대-부산대 공동 개발 인디게임 2종 스팀 출시"
+            ]
+          }
+        ]
+      },
+      {
+        "day": "12/12(토)",
+        "count": 82,
+        "open": false,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 48,
+            "items": [
+              "2년 전 계엄 반대했던 청년층, 이번엔 조희대 탄핵 규탄",
+              "[패트롤]경북도-안동농협-한국수목원정원관리원",
+              "포항 동지고 정지훈 군, 한국에너지공과대 수시 최초합격… 4년간 '우수장학금' 수혜"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 17,
+            "items": [
+              "\"수능 만점도 서울대 탈락\"…강성태가 분노한 이유",
+              "日 정부는 왜 최고 명문 도쿄대를 탈락시켰나",
+              "사람 대신 알고리즘이 심사한다—미국 교육부 인권 민원 AI 도입이 한국 교육행정에 주는 경고"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 11,
+            "items": [
+              "부산대도 대법원장 탄핵 시국선언…\"헌법·삼권분립 수호\"",
+              "신안군, 1004섬농업대학 수료식…전문 농업인 41명 배출",
+              "AI 시대 공공성의 기준으로 ‘응답가능성’ 제시...문성진 인하대 교수, ‘포스트휴먼 공공성’ 펴내"
+            ]
+          },
+          {
+            "name": "적응형행정",
+            "count": 4,
+            "items": [
+              "용인특례시, '제1회 대한민국 공공인공지능진단' 인프라 부문 대상…전 직원 생성형 AI 업무환경 구축",
+              "생성형 AI 도입 후 번아웃이 찾아오는 이유",
+              "속초시, AI 행정 전환 속도"
+            ]
+          }
+        ]
+      },
+      {
+        "day": "12/13(일)",
+        "count": 102,
+        "open": false,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 31,
+            "items": [
+              "[김성근 칼럼] 청년들이 깨어났다! 대학가에서 고교까지 번지는 조희대 대법원장 탄핵 반대 움직임",
+              "수원특례시, 학교 실내공기질 개선 '스마트 수직정원 리빙랩' 완료… 이산화탄소 농도 감축 효과",
+              "수원특례시, 학교 실내공기질 개선 `스마트 수직정원 리빙랩` 완료… 이산화탄소 농도 감축 효과"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 26,
+            "items": [
+              "거국련, 전북대 ‘S10’ 반발 전폭 지지···\"정책 전면 수정을\"",
+              "한동대 '글로컬대학30 플랫폼 대학·교육혁신 컨퍼런스'",
+              "국가장학금 신청 자격과 절차…어떤 기준으로 지원받나"
+            ]
+          },
+          {
+            "name": "융합연구",
+            "count": 21,
+            "items": [
+              "이근배 전남대 총장 “반도체·에너지 학부 300명 추진… 건물 키우기보다 사람 키우는 대학”[파워인터뷰]",
+              "학생이 로봇에 AI 가르친다…'기계 제자' 키우는 폴리텍대학",
+              "한동대·부산대, 미래 전략산업 육성 위해 손잡아"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 14,
+            "items": [
+              "대법원장 탄핵 규탄...부산 대학가 시국선언 확산",
+              "내국인 2.95%, 외국인 7%…이화여대의 두 얼굴",
+              "전지적 참견 시점 윤후 대학 어디일까? 나이와 여자친구·미국 유학 근황 확인하세요 > 뉴스"
+            ]
+          }
+        ]
+      },
+      {
+        "day": "12/14(월)",
+        "count": 500,
+        "open": false,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 162,
+            "items": [
+              "지방대 위기 속 경남은 달랐다…신입생 충원율 97.8%로 상승",
+              "대학의 경계를 넘어 AI 교육을 함께… 충남대, 충청권 23개 대학과 상생협력 추진",
+              "서울여대 학부대학 제10회 교양교육세미나 개최.. 'AX 시대 교양교육의 역할과 방향 논의'"
+            ]
+          },
+          {
+            "name": "융합연구",
+            "count": 141,
+            "items": [
+              "부산대 SCSC 연구센터, ‘북극해운 AX 전략 포럼’ 개최… 북극항로 데이터·AI 활용 논의",
+              "세종시, 예산 없이 AI 행정서비스 9종 개발…정부 실증특구 추진",
+              "인하대 SW중심대학사업단 AI 창업 학생 6개 팀에 3100만원 지원.. '투자 심사 방식 INHA AI SHARK TANK'"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 91,
+            "items": [
+              "공주시의회, 충남대·공주대 통합 재추진 반발…\"철회하라\"",
+              "충남대, 공주대 통합 또 제동…평의원회서 신청서 부결",
+              "충남대·공주대 통합안, 충남대 대평의서 부결…교육부 제출 일정 차질 우려"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 79,
+            "items": [
+              "\"AI 부정행위 안돼\"… 대학들도 강력 경고",
+              "‘대학시국선언 지도’ 등록 258건 중 원문 확보 195건 AI 분석 [대법원장 탄핵소추 후폭풍]",
+              "‘인서울’ 열풍의 역설…서울 고교생 대학 진학률 최하위"
+            ]
+          }
+        ]
+      },
+      {
+        "day": "12/15(화)",
+        "count": 411,
+        "open": false,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 162,
+            "items": [
+              "[단독][2027정시] '올해는 기회' 지난해 경쟁률 급등 학과.. 경쟁률 급등 10곳 중 9곳 '이듬해 하락'",
+              "세종시, 5대 전략산업 중심 대학 인재양성 체계 개편",
+              "與전용기, '曺탄핵' 관련 대학 시국선언 확산에 \"총학생회 등 만남 추진 중\""
+            ]
+          },
+          {
+            "name": "융합연구",
+            "count": 86,
+            "items": [
+              "SW중심대학 매칭 ‘협약 어긴’ 대전시…미납분 대학 자부담으로 땜질",
+              "한국해양대 중국 강소과학기술대와 교류 확대 논의..조선/해양공학 공동 교육/연구 추진",
+              "조선대 글로컬대학추진단/다온플레이스(주).. 웰에이징 산학협력 업무협약 체결"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 78,
+            "items": [
+              "비분교 캠퍼스 배제에 신임교원 실적 압박까지…5단계 BK21 시안 공청회 쟁점 불붙다",
+              "충남대, AI단과대학 신설…신입생 생성형 AI 무상 지원 추진",
+              "명지대 '경인지역대학총장협의회 제32차 정기총회' 개최.. 미래 대학교육 혁신/고등교육 현안 논의"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 61,
+            "items": [
+              "‘공론화 절차 속도’ 국립창원대 갈등은 여전… “행정 중재 나서야”",
+              "전문대서도 ‘조희대 탄핵’ 시국선언 “삼권분립 훼손 우려… 소추 근거 밝혀야”",
+              "지방대 박사과정 월 195만원 지원 추진…박사 따고도 지역에 남을까"
+            ]
+          }
+        ]
+      },
+      {
+        "day": "12/16(수)",
+        "count": 377,
+        "open": false,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 119,
+            "items": [
+              "등록금 부담 낮아진 국립대…사립대 정시 모집 경쟁 심화하나",
+              "부산대, AI로 학업중단 위험 조기 예측…학생 맞춤형 지원 추진",
+              "국민 61.1% 서·논술형 수능 전환 찬성 … 반대 여론(28.6%) 2배 이상 앞서"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 89,
+            "items": [
+              "서울대 10개 만든다더니 내년에도 4곳만…선정 대학 교수회 반발",
+              "지역대학 ‘위기 공동 대응’ 나선 충청권 총장들… 대학 ‘재정난·경쟁력 강화’ 논의",
+              "“우린 현금인출기 아니다” 외국인 유학생들 등록금 인상 첫 반발 목소리"
+            ]
+          },
+          {
+            "name": "융합연구",
+            "count": 78,
+            "items": [
+              "국립경국대, 제주대와 초광역 글로컬 혁신 협력 방안 논의",
+              "상지대·강원대, AI 시대 지식재산과 지역산업 미래 논의",
+              "부산대·두산에너빌리티, 차세대 고온 소재 개발 맞손…국가 소재 데이터 첫 산업 활용 추진"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 60,
+            "items": [
+              "\"어제는 서울대, 오늘은 고려대?\"…조희대 탄핵 시국선언 '동일 인물' 논란 확산",
+              "중앙대 총동문회 “두산, 대학 운영 손떼라”…이사장‧이사진 사퇴 촉구",
+              "대학 시험 답안도 AI가 평균화…신간 'AI 체임버'가 던진 경고"
+            ]
+          }
+        ]
+      },
+      {
+        "day": "12/17(목)",
+        "count": 412,
+        "open": true,
+        "cats": [
+          {
+            "name": "증강인재교육",
+            "count": 134,
+            "items": [
+              "[단독] 2027서울대 수시 일반고 51.8% ‘6년 만에 최고’.. 영재학교 17.5% ‘7년 만에 하락’",
+              "전북대, 조국혁신당과 지역 인재 양성·거점국립대 육성 논의…139개 기관과 협약",
+              "전북대, 일본 대학·교육원과 교육·연구 협력·유학생 유치 논의"
+            ]
+          },
+          {
+            "name": "정책/철학",
+            "count": 97,
+            "items": [
+              "“우린 왜 탈락? 사립대는?”… 역풍 맞은 ‘서울대 10개 만들기’",
+              "'서울대 10개 만들기' 경북대 탈락에 대구시·경북도 공동 대응",
+              "USC, 온라인 대학원 순위 조작 의혹으로 집단소송 당해"
+            ]
+          },
+          {
+            "name": "융합연구",
+            "count": 89,
+            "items": [
+              "서울대 대학원생 3명 중 1명 학업·연구에 '경제적 어려움' 겪어 … 최저임금 미달·연구실 폭언 사례도 확인",
+              "한국직업교육학회·한국직업능력연구원, AX 시대 직업교육 대전환 논의",
+              "국립경국대, 제주대와 초광역 글로컬 협력 논의"
+            ]
+          },
+          {
+            "name": "기타",
+            "count": 65,
+            "items": [
+              "부산대서 ‘조희대 탄핵 찬성’ 시국선언 열려… 맞은편선 ‘탄핵 반대’ 1인 시위도",
+              "국립창원대 공론화위, 미래전략 논의한다더니…현장 '썰렁'",
+              "부산대·두산에너빌리티, 차세대 초내열합금 개발 협력"
+            ]
+          }
+        ]
+      }
+    ],
+    "overseas": {
+      "total": 348,
+      "groups": [
+        {
+          "field": "증강인재교육",
+          "count": 140,
+          "items": [
+            {
+              "title": "Alief ISD weighs school closures as enrollment declines",
+              "media": "FOX 26 Houston",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzRqXzJYSUFORG1Hb1IwOEpnTmRwQXM0UnFscnBPWDVCNkNsdktCekJXdWpvTGozSGtiTmlVdmU4YTE4TzQ3UTlOTGZGTkRsWW9TWkZxaEI4LTJiVnh5MTNKRmc3dVpxLXpCQVVzc3ZzMGZ5X0EwOUNrcGRXRGViOEtNaEt0aEtGY1pULU5pQdIBlAFBVV95cUxPZTFJTk1PZlkwVEJnRWl3WFZSY2xNWHJHQ2RaTnJDQjdZTUZTbkZ4amN4YVpaaGRqV3NrOTJ3cUczM2twMEdycHZnWE9EN1hob2QzYWNhRVJPbHpDMUQyTGJiSHdDa3hMVlZVTVVucEdfeFlZS1NNenBfMnhtemtvMEc0MDNWSUJKbjdvSjBRczlTMDdD?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "Two Mercer County schools proposed for closure amid declining enrollment",
+              "media": "Lootpress",
+              "date": "2026-12-15",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGNydUdVTFV0aGhDbVdHei1QcWljTkVMQkhkX2Vxd3E1bFBTNmJVQmxjeF9YUC1rUF9iTTBkVHBJWVg0LTNjQ0d1Y1BMVVZuMXptdmhaby10YXdPWElyOWp0QnJ0MzFhZlBCM1FwWnh3ZXJkcDFhOXlHN2lIX1NicTl3OXUzUV9TRUNSZjRmUWJxVl82d2FmeHNZSHFhS3Ix?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "Why declining enrollment is forcing North Texas schools to consider closures",
+              "media": "CBS News",
+              "date": "2026-12-15",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTTdOR2VOLTliZVRVRkRaTzB1V1hzdFBiTm9IM181TEoybk1BTHN3OE5uRFJYUXgxN1A2N0I5ZC1haURvbEpURlROaHpRZkRKNHhlOTNxYVduSmdMU0VzZHFTREdySkF5bEROZlR6dThmbER3aE9QWWNMRmF1M0xsZEVfT1JBSGwzNFBGaWRPaF9FVzVkZ09WRlAtYkNteGs?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "Commonwealth University’s Mansfield campus faces closure – Pennsylvania needs a plan for rural students | The Conversation",
+              "media": "PennLive.com",
+              "date": "2026-12-13",
+              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPT0M2VEl2Q3FtQ1hqNDZDUzBJTzVpWnFBcUlzRWhCanJBOGl1T3E3Qld6VkFQNktiRnZpSkhHLTUxT0ZNWWlvNTQtbFhLZlFVNVNBaV82U1ZrZUREUUFpZVlxTjFiZHE5Z2N2RkxBM1YzaEdXMUItMm13WTJXZVJWV3dILW1vNHNVTEJUbFF4VjZnV3pRek93RTRNTjJBRDA3ckRERjFOMW01aTJVSmdZSWZTVmM0MUd3Q3pUWjlZc2tlb21PNFFaejRzTFhjbVFKck5id1Q2OHJtREMxM2ltc1pYYXRqcHczQy1RMnZ2STNUVGktalE?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "Tehran students rally at university dorm complex over closures",
+              "media": "Iran International",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83NnZQSTB1bnJfZ3FZMjlUb194TE5rdkxXVG9ueGtFSnMwRXpOWFRnQ3ltMkdLUmVvam1hck1DVDhpdms4MktuQU9lbkh4SFpDSEE?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "Alief ISD could close schools for the first time as enrollment declines",
+              "media": "Houston Chronicle",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcVE3ZVJhQ1dwQ0wzMnFZTTVmN3hWVThMaGlIcmZSVWRQWjB2bl9LNFFZcWFqNEx3NEFmSnJGS3VMNGVFQnl2SGlXZjdIME9ZZXY4QldOX2tHVnU5allyQm5uU1NFS3ZFQVg4ZFNta3BvbkY3LS1vN1RBRk1ySFRDajF0UjJJZXZoZmFVX3BZOUdpR25tRmlULXRUbEtjdS11ZW1IWlE2X2loanJPQ0RaU2hpVFFmWTFTM0N5aUp5ZXRZQ0xzS3c?oc=5",
+              "level": "warning",
+              "why": "decline"
+            },
+            {
+              "title": "Iowa K-12 school enrollment declines by nearly 7,000 students in fall 2026",
+              "media": "KCRG",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREl3d21qS3IzUktCS2lvS0NLUmE3bWVUNTZCLWFrdHJEX1hTaUxDZlVNd2FlMGplb3kxMzVZbHBrRnI3OUdhUmE3QjRSa3ViS1lHTjIyQ2pYUFNPVVdBR2M3MkRlOXVnbVc2ZW8zTC1zMDRiM3VwdjJ5OE8yeUxNQUxXZmZTZHNaRy1OTFgxSXYwTVBqdE1FWk12VXRIYm1MOUE?oc=5",
+              "level": "warning",
+              "why": "decline"
+            },
+            {
+              "title": "Harvard Law student group pushes for race-targeted recruitment after Black enrollment declines",
+              "media": "Campus Reform",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUhhZENkU1ZBeUVYMTJkenhiY2dlYkg2WHM1Vl9vMzJxa3hoTVMwX0ZaT21qTEFXbnF6ZVd5RG8tdjFsRVMzcy1NRHZmNHNLekUxX1lBZUFVOEt6Z3diWVFyREVPLWJGNGtGS3UzdllwYXUySTh4ZDQ3UnZhaVN5T2g3UDdqdE9Vdy1wWFV0MlVZakprQ0c1NkVOZWExZVNYWHVOMjZZZ2x0Wjl1Mi13cEFDLVhCaWR2VjNDTi1tYlp4Z1ZNa3c?oc=5",
+              "level": "warning",
+              "why": "decline"
+            },
+            {
+              "title": "Farmington school district’s enrollment declines as specialized student needs grow",
+              "media": "Sun Journal",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFM1dW4wd09paU5zUHd3b3EtUzg5aXo5WlRQblpKemg2b0RKMTEwdFYwLTRqQkdBSDF2RnVsbkx5dHg0ekZnS0lLMV96UHJiXzlHSTJINTl1RHAwQjA4YmFqMzJQQ1QxSHdXNVJsQXgxUERMWThIampjV2FicVpmWkdFOG5BSG04YVRZNy1va1NwelZYNXFLWUk1cW40d1IweU9rQjJJbzlZMzhUYVdtNjZhUDFHemFNSnhhZA?oc=5",
+              "level": "warning",
+              "why": "decline"
+            },
+            {
+              "title": "Proctor faces projected enrollment decline amid facility needs",
+              "media": "Duluth News Tribune",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaEQ0TmlUSUhfUTdkaFg1YmNLbk9LWmw5SFppVjNQTVdodC1tVGUzUWYzXy1VNGFDZDU0UkdLNGlPdnVXX0tKaU5LQURVSlBrQmNnY0Q5cWVINWJLcTVyTzhXNzl2ZUxZVVFTZ1YyQU00ZFltR3ItWHc1RnYzQWxxa3N4SG5COXFsUnFUM0h4UFdzRWgyWGlCMnIwaV9aQlJpeV9WTTRFSlF1LU0?oc=5",
+              "level": "warning",
+              "why": "decline"
+            }
+          ]
+        },
+        {
+          "field": "정책/철학",
+          "count": 111,
+          "items": [
+            {
+              "title": "The university funding crisis will hit local economies hard",
+              "media": "Centre for Cities",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQURoTkhUZVlJcDAydVFLRTdKbFA0MTdodHNQZHdZQXgwSWhaVWtVQ3V5WS15ZGRVUFNIWkxTa1BlaEJjSW8yVmozaDhGV255VUEwVVVIWlc2cWVFNmY2cV9rdl9HcG1xTjJUbjQxLVk0eHdSVEs1UjV2MEtCcjE4WWRVYW02T2o5UFpITG45S2J1ME9QdVgxZ0l0elFBUQ?oc=5",
+              "level": "crisis",
+              "why": "crisis"
+            },
+            {
+              "title": "Balancing crisis and wellness: Why campus mental health care must do both",
+              "media": "University Business",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzFUYW1rN3JiNGpWNUpaRGRwWGd4RWxDOHVGV0tZcndaNVZsLTF0d0JWWW5YNXQ5LUplcXVnMk4xY0U2dDVRV3poeTR3UTZFVzE5aS1IRkNsSzNkMGJMTDdUdGpxeU9RbGd3YTljYnBwQWpaRHNzT0M4MXprLUN6aG9aWkN5U09iSWJ1Y3c5UTJmaGZPWGkyYzRHLXlxZDdiR09sM3l0aw?oc=5",
+              "level": "crisis",
+              "why": "crisis"
+            },
+            {
+              "title": "Faculty members from USAO file lawsuit against the university following policy changes",
+              "media": "cnhinews.com",
+              "date": "2026-12-15",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTXNjS0IzYWxGa1dXT0ZrTXBzMEVPampyS2tiVDZzMS00b0JyTFhqcDBldm5QYkYyQkkyVHFQZFZMaVFvNkROMVlVMEdmOWNOUnZzOHIyTTJiREU5bkhHUWFJQkZpVV9WRjI4UGZGRlpzTk1HTVhjZFc3U2tzNE5iQ1NHSi1XVEJCM0N6SGo5MUxCdw?oc=5",
+              "level": "crisis",
+              "why": "lawsuit"
+            },
+            {
+              "title": "KY colleges are in ‘crisis,’ report says. Lawmakers caused ‘unintended consequences’",
+              "media": "Lexington Herald Leader",
+              "date": "2026-12-14",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iOUdISl9LSGxpQTlsLVpJendjZGlLd042UHFjRng2TjdOTzRTUnZrQUMtbzVrNkw3QkdScHBNRGR4NnhueTJhM2RSbHlzOTltZXNZRzFWWWFuaHk3alJWZ3p6ZnFXYWVqc1luT2VCQzBLZE9hcnfSAXZBVV95cUxQRXRUd3FMR05SdHJDV1FyUF9NTUxRLWsxU2Mza1dHSWhyclRtSXBIQ1RwRGU1VHd4NFJ2MXZKaS01UW1zY1RaUDlLMHAySENVa2RsT0VJTHhxZTJIY3ZSU0poR2ZQUkNkbUxfOVpSMkF2MjctM2xn?oc=5",
+              "level": "crisis",
+              "why": "crisis"
+            },
+            {
+              "title": "‘Our big problem is money’ — Manamela warns of 2027 student funding crisis",
+              "media": "Daily Maverick",
+              "date": "2026-12-14",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaTBpYjcydVdSdXJ1eUV4SVJIa2JXMXBWblVfXzNkSEtLalpBY2Z1LTdkY05jdlJrS081MWlVTGVPUm1FNUptTDRTRERGeDhScUdjQjBSNUVGSExURENLYTFJeV84MlFLR3MtNzlzQ1ZVM3gwODM5U1NnYUdybmhWNVBoYjZsMTVLakVrX25iMEtDdm9PMmpzMTdrYzZFcm42aEwzaS1vdExpVVY1ZUtTMUpoYkVRUDg4ZktzUFFXQQ?oc=5",
+              "level": "crisis",
+              "why": "crisis"
+            },
+            {
+              "title": "Campus closures, mergers, and cuts: a summer-autumn 2026 report",
+              "media": "Bryan Alexander",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1FJVVBhMnhudVlGWGp5ZzEybDFBMEJ1dGMzWGJVLTExOWNkY0ZfYmg5ekt3VVFJVnB0NUIzNkxPeDZyV0F2X0RLWXJiRXVYb21pU1RUZzJiZGhGRDM5QTl1WC0zSzh1bjZLRl84eVRHdGtQcDN3MHoxM2NRcFJHSmpEdEZFbG9sT010RDUxTlhOd2pLTWNKdkloZ1VlUGU3dW1wNzhEQjc?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "University of Vermont eyes budget cuts and layoffs as tuition continues to rise",
+              "media": "Campus Reform",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUY2OXg4RndacHVxRkhMdXFGazZDTTV0MDRWVmF0OEprRlRxTUpaMHJYZmMwM1E0WDlYNEtWU3NWeEI0RFV5TFpsdDdxa1ZRVFNRaTRuYTR2MC1VUng3QlhDdkp1blotSGd3bnIyeV8yNTF2YnJfOVdGSjRjWFRzMS0wb2Y3YkpWZVBHQmVid3B5bHhySmk5TUlLa0h1ckcyM0pGSDJXYVpWanpUaUE?oc=5",
+              "level": "warning",
+              "why": "cuts"
+            },
+            {
+              "title": "Arkansas legislative panel approves higher education funding overhaul despite concerns over liberal arts",
+              "media": "Northwest Arkansas Democrat-Gazette",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUpsS05LbkYtSUdyMXZ1T0w4c3ZOQ0hnNDVuNDd1eW5tbzdiLTVPNnFtZkkyX2FBWEJGcHM5X1lqWjh0cTU4UndTQTF3OEZ5aTlPdUVOcE9uOV9BcGZlN2JMTllSdmVDTmNOcUVlUHoyRkQyZ2wxWUpfRTlDYVllblRoY1NpaG1QeldXUVpZRQ?oc=5",
+              "level": "warning",
+              "why": "concern"
+            },
+            {
+              "title": "Higher education and oil workers’ unions take action over budget cuts and job losses",
+              "media": "Justice For Colombia",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNVU1V2h4S25UWmhkSGZCS1laV3I5SXBiS2Q4OWlaOWxjZDFpSzVHNGZxcDFQU29jODZldVdOUmt2b3JpVGdyMmhoSkJpTHdwX2pLSHYxbDIxeU9QVmdwWTBLaWMyNDRfQkhXMy1SVUhSY2FDcE5OakNOVjhNOXVRLVlycm1aMlZTdnZUYVN1SUttQ0lFeFFjUDVtUWVmS2lEOFI4aE9GWnhPaFpEQW00eXBCQlhDZw?oc=5",
+              "level": "warning",
+              "why": "cuts"
+            },
+            {
+              "title": "Four funded universities record surpluses despite funding cuts - The Standard (HK)",
+              "media": "The Standard (HK)",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzAtbXFHS2RLNS1KQmRFbS1Sa2hvWF9TdjVEQVBHcC1oXzhMQk1UeXVwT0gyN3lwOUdkd3YxQmEtYjA0R2x4cTA5VmI4ZkZ2VkdsV1BWWUV4bVdqNDRuV2RIYjhaM3ZfY3BKU1hma3FqS2hfMEV3YWVzVW1ZQVJXV2VPZE9iTHNOc0dKTWRsb200R0pOblRLdWxSOThUa1NyT1VSTDVZay1zckt0MWhTdV9EOA?oc=5",
+              "level": "warning",
+              "why": "cuts"
+            }
+          ]
+        },
+        {
+          "field": "기타",
+          "count": 87,
+          "items": [
+            {
+              "title": "$1 sale guides future of Penn State Mont Alto campus after closure",
+              "media": "Chambersburg Public Opinion",
+              "date": "2026-12-15",
+              "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSkg2N2lzYlJFeXQ1eHJPUnJreFFCWE9xN0hNWnJnUWVQWUExR3l0THA2X1ZQOG9FVFBJREJZWlB5NGFKNGFSWTAyRV90VVNIMG81SnlnZkY4M1dSMDFKS29PTzBBeXkxcFBXWXFYeDhsVUNqS1FDRVJvUURjQ0o4T1hpdjMxNE1INTBJSXFQcGUtdkJLRVNRQVBHbl9TNEFtMnpoSDdublJYLTF4NjNpUFV2TDFsZGhtNGgwWkZoUGUwblM1NHFkVFNTRE8wc3RHdU5nTEVuUndBVVRmN0hiTks2dmtYUFFmb0E?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "PASSHE postpones vote on Mansfield campus closure",
+              "media": "Lebanon Democrat",
+              "date": "2026-12-15",
+              "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVkc3MUJZZ215ZW9pQjhjLURKYVlkdXhva01DRUNWQWEzcWtZUG81akhLenBTcU9pN0pnSnR0NlJ0WG5SRFZFaFR1WDltd2sya1RmakRFM0JfNVBPdDVmQlE0MTVIdVFOcnRvS0tEWGdoN3pnV09yVGNqU253a2hwOHpGZE1vQk1iRU9YaFg1bl9DcDhQYzBLeTczQjg4eHNacWF5ZWtrcFBTRklnaEEzSzlvRlpJM1NEY3lRbUZuVHZiOEkyV3E4U0FueEpxRVdmR3Y0MkxOcFA2SDZHTHc?oc=5",
+              "level": "crisis",
+              "why": "closure"
+            },
+            {
+              "title": "Ontario career colleges concerned over proposed OSAP ban on online programs",
+              "media": "CBC",
+              "date": "2026-12-14",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR1ZKd2t3YjNjSXI3X1lLYUp1YnVIc3BXZUZ3SmM1aVYzMThWYVhLSlBtMkIwdjBPM0szeGFVNkNpaElnV1l6OTVpekhxV2o1UWFWdE5RMDRBTVhYdUxhVDRGN0w1LTQtaUlUWmsxa0pGNXlyZWxSUUtpUlJMaERhZk5VSWVvSlEtd1dvdXFSUW5RajRFdnp6cGNUejc?oc=5",
+              "level": "warning",
+              "why": "concern"
+            },
+            {
+              "title": "Officials say BU faces $42 million deficit, University needs to make major cuts",
+              "media": "The Daily Free Press",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOamJsdzRhcDJ5Qi11dVBRdDdBZGRCZUdBcVk3OWxOd01LbGM0em5sa1c1eU9HMDByU0tWN1l2d0J1aTN6VUJxUFVSaXRXV1E2SjhjaGx3OG42dXdzMTFLZm82ZDgzYnRiZEhLMl9qUi01MFJ4X3NmSDNGb2I2N0RlSHJua0NzLURKa2otQTM0c3pIRmdzX0RmNmtUTE5hMHF6MjhUWXVpcmd5WERpNU1SS25mRmJ5QjBhWEJEWDdR?oc=5",
+              "level": "warning",
+              "why": "cuts"
+            },
+            {
+              "title": "Bangor University receives £9m support amid financial pressures",
+              "media": "Leader Live",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWVnLVp2QWZkaEVBbTFYS2lIMHJRY3NnX1J6d3ZSeDc1VXBKT05yRVpSNW5qclBHNU5iOUEwNFJmcHhpeUs0U2lkTXl0Y1V4eUxUem1USnVPMmtES2FOUno0aDQxRUZCaUpGanY1US1uYWh2WUJocVg2cEt6UjRHTUlWc21qa2tIRmdxNHBaRU1hMng2cmNZbWpJUVA0VWlLLXNJWDJEaWQwY3M?oc=5",
+              "level": "warning",
+              "why": "pressure"
+            },
+            {
+              "title": "Keralam plans academic zones, IT-like incentives to woo foreign, private universities",
+              "media": "The Hindu",
+              "date": "2026-12-15",
+              "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZTBLVllFb2VqRmttTDVVcjJEM0ZaT2o2SXQ0UmduTFRYWDRlamdhU3dneDBBN3ZEUmNpaDhhMTZCd1VRNVBIREpndW4yY0ZabzBWWVhnMGxmS01MREM2aTdVdGVLZzBFX01MR2g2bE1WWXluVUtIcGNLQVg2bDg1N3BUN0ZCaFBlSGw5ZTZXV3JFdm9zWEhoZUQtWFVVRUpaZFhhazl2NnZpSFg5MzZKMGNlVkNsSExBV094WERYTmp2SjZKLVQya2FkUmo1bm96Y1dWc1BZeE9ldDdlT0xvak1DOXE4QS1ZMnfSAeoBQVVfeXFMT2UwS1ZZRW9lakZrbUw1VXIyRDNGWk9qNkl0NFJnbkxUWFg0ZWpnYVN3Z3gwQTd2RFJjaWg4YTE2QndVUTVQSERKZ3VuMmNGWm8wVllYZzBsZktNTERDNmk3VXRlS2cwRV9NTEdoNmxNVll5blVLSHBjS0FYNmw4NTdwVDdGQmhQZUhsOWU2V1dyRXZvc1hIaGVELVhVVUVKWmRYYWs5djZ2aUhYOTM2SjBjZVZDbEhMQVdPeFhEWE5qdko2Si1UMmthZFJqNW5vemNXVnNQWXhPZXQ3ZU9Mb2pNQzlxOEEtWTJ3?oc=5",
+              "level": "watch",
+              "why": "plan"
+            },
+            {
+              "title": "America's oldest university launches program to study Vietnam, from business to city planning",
+              "media": "VnExpress International",
+              "date": "2026-12-12",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzJZY1ZLVU53bzZpVHBrdUdzNEtUYnlOV3ZiNTRHOE5YQ095SE9rMnYtWkdWTklZRnBja196VHRFbkFBSU1GdGVYY3pBUWxxTjBBelhlSUp2NEUxb2swZnZKcHRGZkNmVzQzWTAtLV9RU1k1NlFwMElRejNvaDM3OEk4Wkg1eW03MWVpRUs2cXhmaDJ3M0c2cGhFV2RGMDZGb21YM3dzY1FpOFNzdGpTOEh1TzNMSE1oa0phckY1ZkptVURyUXdzZ0Q2QzZaSDhrcm04U1Vkcms4Sk9RWE1uNE45RQ?oc=5",
+              "level": "watch",
+              "why": "plan"
+            },
+            {
+              "title": "Carroll College Track & Field Opens Indoor Season With Two National Qualifiers at Bobcat Preview",
+              "media": "Wisevoter",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQlc4TzdnaHY3bjFpU05FZ1ZENmxUVnBOOXNxZE56OV9uMzRzRzB5Vlh2b3F2VUhwVmRDeENZclJ2N1ZQZjJpcWtFZDNZYnQ3QzIyMHNaY3pNeGdyUHRibjVtRzVYaVNCcE9ZV081T3VObF9vNmEwTTgtZTMyM01paWdjZC1oTmc0LXNkZVdlenRsWi1TREE?oc=5",
+              "level": "watch",
+              "why": "review"
+            },
+            {
+              "title": "University of Tokyo rejected from excellence scheme again",
+              "media": "Times Higher Education",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOW1EV0t2MEgzTjA4NjY3UVJPWnowcTAwVDJZZGlNN3BKWE5CY2RHSEsteHhhOXNPcV8xZHVITVF5UEZkNENPanFzU21EYmVVY1pQLTNnTXRhMzVqNFRWc0hEYmZrZndkcTlSaWcxN0ZMTG5PbGs2aWRsWjhXeUhZOUVja1N0NUpxa1lXcm8wMy1QQ0FWTUE?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Complaints scheme to open to university offer-holders in 2028",
+              "media": "Times Higher Education",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVlKc3VPQjVmLTM1Z2loczNYUmhZdTJncU82MDItY1k5ZTJTSHFOVS1PaHphXzNJU3lwV2lDUVpVRWxyalhnbEEtTlNxbXZ6c0x4RnRsSHpPeUw4STlBZUJYdGxrQmpKX1U1V1VjSXVUeUFSaXI0Tmg0UUNiNVl4WlBhZFlSVTZIbmdPanU0bjFOZUt6MTBVdmtR?oc=5",
+              "level": "normal",
+              "why": null
+            }
+          ]
+        },
+        {
+          "field": "융합연구",
+          "count": 9,
+          "items": [
+            {
+              "title": "US universities in AUKUS Pillar II: Finding opportunity amid uncertainty in the US defence research ecosystem",
+              "media": "United States Studies Centre",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1RvbTRoTzNlbEpsS3RYT1NNQW5Pb0U3QzBCcndHVDhGaU1WNGkwVS0zeUtXVVF0LTVFYTVtSl9DOHh0N1VzRUNRQjB0b2QwUU02eXZESFRfMGhOT2t2U21LU2F0NlFzMlJib1FNdDFYQlI3SU1BWUMtTmkxSmVRRy15cVZoQ1B0eTYxYXcxZld6djBHVzdnWDlRV2F5M21KenJkcEwtTXBMcU9neDNEel9QdVBnMmd4M1Z3U3dfaFJhRmJfbHhxRDQ2aUQ?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Chonnam National University launches hydrogen technology research institute",
+              "media": "헤럴드경제",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdWdyRU1Xc1NaQ3FLUUQ0bGRiaXJ0a0VXUTdqZXNGdHNGUG5EZm4tUkFxVzFzTzRDRXFYNUlib3VrWDl1UmcwYVdxVVh2QTNfOHFOWHdXMA?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "University of Melbourne researchers awarded over $80 million across ARC Discovery and LIEF funding",
+              "media": "The National Tribune",
+              "date": "2026-12-17",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHR6aVIyU3E4T0wwVWxIRHBQRGJJclFVQnhOY2p6eEp6NlVzWHMtZnFXRnd4WnkyR3JkTlNScW9iMlp6WW1CSWhMeWlLN28xQU1mRUN3dW5qX3RvMzU5S0hnWDFPeU1vODFwWlRmZTZZaVVMX1NrMHVpOFR3Tk5rWWdYcUNuaUljWlM2TEtjemx5WmJrZ1dFQll1TVNYRVlhdDViTkRoaEtvNEtMNTRoMWsweDk2ZzlYb0lDeHktTHIyMTNIUEdZUWJDZUFBQQ?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Strengthening University–Industry Partnerships",
+              "media": "ET Education",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXA3eGhmVlg0aEU1Q0x6MHRZRDFkcURpbjVSMW5FZUxYMmNremwzMk9nZkV0R0JGc0tqVFdIME13eFpsbFZRMzBoZDJIcXZNNThNejgybkRRMHYyekE1bkVMTW5VRWsybGI1LURLalRvY3UyWHptT2o2dGlVSnhMQ3hFVnI3UEQxaGdGTE5aZVdqRXBmYjBHV2VLTkgxOHNENzZfYzNsVnpxQU1Xa2p3MmZOQktqblB0SnNrTXRNMXVDRVHSAcgBQVVfeXFMTWZVNzN0UVZYemZyNnJuTU00dXJCMk9RWmFRS095VnoxTVlicUxLaEYzSTFFOXVZWWI5d3Nja2ZqTzlMcU1wZ2JobFhqbm1ndGNIU09vcHVIODZwY0llRFVOSU5SMU83VE9pVUxQSzZpT194c0hJTDVtUXJqekhfWlI3Mk9FMTI5Y3IzR1o5OWptRXppTXVOSlViWVZDS2VRMEFuYW01ek8tVTkzTUVhNU9MVHllMkZ5X2Y4WjJfNEhTRG9fYWU2MV8?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Apply for the University of York CHE Research Fellowships 2027/28 for Health Economics Researchers Worldwide",
+              "media": "Global South Opportunities",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Vk01TWpyU2pKMlJ0U2ZuY3ZVa28zM3BNb3VBVGh3UmQxX2JrVDF3MG00VVI1ZXliOHVhbHNGZ09ESzMzNlNxeC00TmpaOUw3ODg0U0hnc2dlRmtVbmptcV84Qy1aRXVKcEo5LVBVYkNCSTA?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "University of Oregon, Oregon State presidents clash over engineering",
+              "media": "The Register-Guard",
+              "date": "2026-12-16",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQVZsMVdiZzd3ZHFlWDBrRVM1UHBpTEFKc0gxc1hqdVV0bFNCanM5QzBmUGVxNWJacUxMcENRYnppVTV6VS1vOFk0RWtGa1VjNE5QMjBtZm9vZEtPS2s4OW5odkM0M0ZXejNYR3J3RHVEbGhNaXduWHpVbFZXUWsxMmZZdlpyT2JLUF9uS0lZMFZHdUlWRVJqbmQ2RVh0bjlpdjRmcFRsUXRHZk5jVjlSdlNYNzhQcGJ6VU1OZE13ZGZnczBFMVlwQmU4OEVoaFNK?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Why UK Universities See India As A Hub For Global Education And Research",
+              "media": "Times Now",
+              "date": "2026-12-14",
+              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZE9SMktQc2F1X1h2QnI5MjhuWnVVLUNMNDBjeldoVTJIemo1MG5VakpIS1FPLUUwS1lwOVN4THlUY3dxTE55SnBxQ2xrU0syejZCbVNmSVpjMExsZ1hMWURNd2MzT0E2VDVmcVNhVElkbjJFMXU3a3F1amFRanlQampZTDFkV1pFU2NyWXZXWHg2LXpRN0tOd2pFZllXT1pwb20xb3BvemtZenlMcnRRNWxjVmhtRGRwaUIxQUFoM0NMaTRtSExxS9IBzgFBVV95cUxOdTduMEtkbEtvZTNjOWJhRkx1YlotZmlCZktScXA4TDNJTm00UFhfSjNsR3ZlNWJhckt1ZmhyRzBKMXpMTHBuZ2ViQkhqTmlSSHg3MV9paTdobXJUN3phTDJ4c3NFT3pqNkRLRjlVVkMxZEMwRFpxbFZHSFhhMmNCZEFOWE1GdXhsaXlZMlZ3Y3RjOEx0QVFweVBBcXdaTThtLXVodEtPSEt6N3QzQmc5Y1ppUWxNX1Q1ckl1WW5aaGhkN3g0OUhDQ01tWks5dw?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Harvard Study Finds Federal Grant Cuts Disrupted Research for Many U.S. Faculty",
+              "media": "Wisevoter",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLXBkWDdCWFZ0SHluT3V1UXhpb1FZMlFQeVRQdzJxUFRVZS01cU5aZ19sNml2RDVCMExSMzJKRmxyV3JsTGtGS0NYMV85bnFDVllJdWJ3UWlXMGg2ZUNJMTg5R2Vob09uQlBWVl9tTlNGYjhsZ1g2VERJOEFBZDR5NjNGa2M5aF9JamJN?oc=5",
+              "level": "normal",
+              "why": null
+            },
+            {
+              "title": "Shoolini University’s Prof. Deepak Kumar ranks world no. 15 in pharma sciences",
+              "media": "Indian Pharma Post",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3ZPd25pempuUWlDdzl3MVZtNkJmQUtDWGk1ZWNWY1dZc1VKZEdONUs1VnBFOTFOSGUzUU50T2NjWlhEVlBSYmhHZGVXVVVmWE8wM3JadXNUYUFVMVh3dDZaOU9YZGludG9FQ2dtbnJsOWRuMlJreXZCSVZUUmNSSGF1M3p2TDlKckRRNFNqVVVfNUFmNHJKNURpTXl6Ri0tWk1GWUFNODZvMl9FRl9HSlNVZ0tKMlZmaEJrLVFB0gHEAUFVX3lxTE9WWXYwWTk2NF9hU0FuZnVtV182cERJSjh1ZmtRSGN6V25NS2Y3S2UtLWVRRHJoc21BdmVhVzZJb0RxNjlTa0dfS25mSFJDYkxHY29LWmlVREJqTWxNanlETmR2T0lLa2I5Ykt4TjFuZE14dWJHVlpsc1NSbV9QMnc2cEUwM3VPaXFqZ1dYcVlmdEZQWXhtRmFIMXhTeFBoSjJwTm5NVXlBX2xzOHVXNTc4dWxRRE1temhmdnBoRUl2WWRUTUY?oc=5",
+              "level": "normal",
+              "why": null
+            }
+          ]
+        },
+        {
+          "field": "AX 기술 동향",
+          "count": 1,
+          "items": [
+            {
+              "title": "‘Institutionally irresponsible’: Faculty, students share concerns on UC’s OpenAI deal",
+              "media": "Daily Bruin",
+              "date": "2026-12-11",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSW9PVTVXTzE2bnloVHdkOWROZ3BBcDFVYlp2ZjhSZElpUktYMHkwOHEtRFZsaTMwT2tlbUZkVm50U1JkN0N1SzRpOTEyWU85M1RrRnJUSVJQWjJIYUdMR0NMVzhYbllyVHYwTkVYenhtNzFCZUFLQk4xeVJXaEZvZTdoZmYxTHRiQ2VIT3BjcndlMnNNZ0JoYU5URUhDeUZScWxKaXhrT2MxQXdveVgtVmpmU0U?oc=5",
+              "level": "warning",
+              "why": "concern"
+            }
+          ]
+        }
+      ]
+    },
+    "changes": [
+      {
+        "dir": "down",
+        "v": "대구시·경북도·경북대 '서울대 10개 만들기' 추가 선정 공동 대응",
+        "why": "82개 매체 보도 · 위기 (분류 낱말 ‘탈락’)"
+      },
+      {
+        "dir": "up",
+        "v": "서울과기대, 기후부 ‘지식기반 환경서비스 특성화대학원’ 선정",
+        "why": "5개 매체 보도 · 긍정 낱말 ‘선정’"
+      },
+      {
+        "dir": "up",
+        "v": "가천대, 올해 10대 뉴스 선정…'AI중심대학 사업' 1위",
+        "why": "5개 매체 보도 · 긍정 낱말 ‘선정’"
+      }
+    ],
+    "changesTitle": "이번 주 눈에 띄는 변화 (자동 취합)",
+    "changesNote": "전주와 비교한 변화가 아니라, 이번 주 기사에서 코드가 뽑은 사건입니다. ▲▼ 방향은 제목의 낱말로 정했습니다.",
+    "watch": [
+      {
+        "when": "초기(0-4주)",
+        "t": "대구시·경북도·경북대 서울대 10개 만들기 추가 선정 공동 대응 — 후속 보도와 결정·발표 여부"
+      }
+    ],
+    "weeklyMetrics": [
+      {
+        "name": "위험신호 비중",
+        "value": "3.1",
+        "unit": "%",
+        "change": "-0.9%p",
+        "dir": "down"
+      },
+      {
+        "name": "수집 기사(비교기준)",
+        "value": "1,450",
+        "unit": "건",
+        "change": "-20건",
+        "dir": "down"
+      },
+      {
+        "name": "정책/철학 기사",
+        "value": "342",
+        "unit": "건",
+        "change": "-96건",
+        "dir": "down"
+      },
+      {
+        "name": "증강인재교육 기사",
+        "value": "514",
+        "unit": "건",
+        "change": "+53건",
+        "dir": "up"
+      },
+      {
+        "name": "산업 기사",
+        "value": "132",
+        "unit": "건",
+        "change": "-21건",
+        "dir": "down"
+      },
+      {
+        "name": "부울경 연계",
+        "value": "253",
+        "unit": "건",
+        "change": "+57건",
+        "dir": "up"
+      },
+      {
+        "name": "부산대 직접 언급",
+        "value": "183",
+        "unit": "건",
+        "change": "+73건",
+        "dir": "up"
+      },
+      {
+        "name": "해외 기사 (참고)",
+        "value": "348",
+        "unit": "건",
+        "change": "신호·지표 미반영 · 별도 항목",
+        "dir": "flat"
+      },
+      {
+        "name": "추세",
+        "value": "falling",
+        "unit": "",
+        "change": "전주 4%",
+        "dir": "down"
+      }
+    ],
+    "kpis": [
+      {
+        "group": "대학평가·순위 (부산대)",
+        "items": [
+          {
+            "name": "QS 세계대학순위",
+            "period": "2027",
+            "value": "449",
+            "unit": "위",
+            "change": "종합점수 34.6",
+            "dir": "flat",
+            "freq": "year",
+            "src": "qs"
+          },
+          {
+            "name": "THE 세계대학순위",
+            "period": "2026",
+            "value": "501–600",
+            "unit": "",
+            "change": "거점국립대 중 공동 2위",
+            "dir": "flat",
+            "freq": "year",
+            "src": "the"
+          },
+          {
+            "name": "중앙일보 국내 종합",
+            "period": "2025",
+            "value": "21",
+            "unit": "위",
+            "change": "21년 15위 · 22년 21위 · 25년 21위",
+            "dir": "flat",
+            "freq": "year",
+            "src": "joongang"
+          }
+        ]
+      },
+      {
+        "group": "대학 공식자료 (부산대)",
+        "items": [
+          {
+            "name": "대학기관평가인증",
+            "period": "2028까지",
+            "value": "유효",
+            "unit": "",
+            "change": "2024.01.01 ~ 2028.12.31 (잔여 2.0년)",
+            "dir": "flat",
+            "freq": "accredit",
+            "src": "kcue_aims"
+          },
+          {
+            "name": "전국 인증대학",
+            "period": "4주기",
+            "value": "167",
+            "unit": "개교",
+            "change": "국립 24 · 사립 140",
+            "dir": "flat",
+            "freq": "accredit",
+            "src": "kcue_aims"
+          },
+          {
+            "name": "부산 지역 인증대학",
+            "period": "4주기",
+            "value": "13",
+            "unit": "개교",
+            "change": "지역 내 경쟁 대학 수",
+            "dir": "flat",
+            "freq": "accredit",
+            "src": "kcue_aims"
+          }
+        ]
+      }
+    ],
+    "paths": [],
+    "innerPaths": [],
+    "sectors": [],
+    "diagnosis": null,
+    "refs": [
+      {
+        "n": 1,
+        "title": "대구시·경북도·경북대 '서울대 10개 만들기' 추가 선정 공동 대응",
+        "media": "뉴스1",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CaDB2SnJfZ3Z4Wmd3eEI1LWdydlVSemxiMVcxNWlsXzJLaGFSMC1TUUxleFN0T1dwNUVpaXE2X1lLTjg3YjZjUEJtYUhweFZHOUZ4LUViQS1VRERmWVFZ?oc=5",
+        "direct": false
+      },
+      {
+        "n": 2,
+        "title": "[사진뉴스] 순천향대, AI 산업체 연합 출범",
+        "media": "대전일보",
+        "date": "2026-12-13",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWWh2NHozR0JoQkVqVnViTUdKSGpkUGdkZ1l5UmRlSk4zY1RocWpIaS01TWRfbHJYMW1WZE9Ua2tjY1M1dXJXN09yOHpKNGNSdzM3T2RYTDM4LWwxWlJkQ3hGSjk3Mi1QS1N0Zll6RExZcG_SAXNBVV95cUxQbFlodjR6M0dCaEJFalZ1Yk1HSkhqZFBnZGdZeVJkZUpOM2NUaHFqSGktNU1kX2xyWDFtVmRPVGtrY2NTNXVyVzdPcjh6SjRjUnczN09kWEwzOC1sMVpSZEN4Rko5NzItUEtTdGZZekRMWXBv?oc=5",
+        "direct": false
+      },
+      {
+        "n": 3,
+        "title": "부산대-HJ중공업, 캠퍼스에 ‘기업연구소’ 설립",
+        "media": "부산일보",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1WmxKdHVLNzVsU1p4VlJWTmFvLUVWVk9iNVpndl9kVS01cHNyNUxMZDZuZ3A0ZnhHaG5ZaVdtbTdjX0FoZkNoZmF3aDBwU1FvdDd6M0tIaUZPMnNkcDk2alJZSUNCUXhlQWxPbnc4dkxFaW9T?oc=5",
+        "direct": false
+      },
+      {
+        "n": 4,
+        "title": "국립경국대, 2027학년도 정시모집 내년 1월 4~7일 원서접수… 신입생 등록금 전액 지원",
+        "media": "이뉴스투데이",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdE9PQzJ3emJSa1ZvMWpzT1BGc1V1dnBSSVFWeTE2Z1JiXzdQVHdNV0NGdjRYV2xoNGFKSkc1eEI2TlVYWVluRTNkSjZPOHE0S2lTR0F1UElWaVhuZGsxc3ZOa05zWUJfQzNHNGRtME_SAXRBVV95cUxQc1NOWWk3eFhITEJ6VFc4VlRtQzJ6STR6dFI2eHRyVk5Fd0ZMZkEtQnVnLVVteDB3Y2trMlRIQ2VIUmliaG9WTkY4aUtIZ1AtenpsSWxQT3l4ZU02N0liM3AxQlp4aTdyOVlKNjlEWVk5c2xPSA?oc=5",
+        "direct": false
+      },
+      {
+        "n": 5,
+        "title": "경북도, 내년 대학인재양성 국비 2941억 확보…역대 최대",
+        "media": "뉴스웍스",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15dzB4dERtWUl0NjBRczc4SVNWV1k1UlR2VkwxMjVMZGVsTExjd3A5U2JlcE93Vnc2YVRuYS1XV2Z1TmM0T1NRaFdQZmlRVTJCdS0wcU9jUDVad3pwZm5mdmVyUDd1c0tUS01RSlZFa9IBc0FVX3lxTE1LUU5GVXVvc3BZdElHZnNzMlFldkZiMDRvVXJPT1RZMHlBMkozUU1zajVZb0hWOEx2VWEwcl81M2htUE9JU21Mcy1PM1FLLUdBNnhyaHRNcjhhdUhHNXlhX3pua25CVzZsN0ZYck9kblRKUjg?oc=5",
+        "direct": false
+      },
+      {
+        "n": 6,
+        "title": "대구보건대, 인도네시아 8개 대학과 보건의료 교육협력 협약 체결",
+        "media": "한국대학신문",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZazY3YXpGOFI2TXUtRzFSd0tnSlhmUVVyX3R0VTVSOXJqY2dTZm9WRnJFeDFTRllmRGVnQTdBeTlNS1JleFRwc194OVp5QzhmdDZROHlncXp1S0tPNFpxOVRfR0M4dw?oc=5",
+        "direct": false
+      },
+      {
+        "n": 7,
+        "title": "부산대, 두산에너빌리티와 차세대 고온 소재 개발 협력",
+        "media": "부산일보",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OMnNySU8zbVVOOGZpajR4Um9IempNMkc0b1M2NjFjbkVDWmhyVVVaTTZNdWk5THhNZE1zZVFuYlJyelo5ZVZ0enNWTUNSb3NJbk1QR0c2X2QyX3RubGlQVjBrdEE5R3U2MklyZDUtT0Q3TkpO?oc=5",
+        "direct": false
+      },
+      {
+        "n": 8,
+        "title": "서울과기대, 기후부 ‘지식기반 환경서비스 특성화대학원’ 선정",
+        "media": "중앙일보",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsRS1sbzdkay1XQ2l6VWt4aHBOMm5DOE9UdzBFSnNwa04wbzFCS3Q1TkNiSGtSOC1mU1JNaU1pRXFSdDMyWkpId2Foc3FyT1htY0NWS0lR?oc=5",
+        "direct": false
+      },
+      {
+        "n": 9,
+        "title": "인하대, AI 창업 도전 학생 6개 팀에 3100만 원 지원",
+        "media": "경기신문",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Cb2Z1V0NvaTl0eDZDQW40dFVGbXh2M2V5Yi1mUTV0TTNmUDYxR0VwY2tVdVdhYkdvTm9iQlNjczAxNm12X2Z3WWZJUC1qcWRQYTQySzdQMmxGRkl0aWY4UE94bjk?oc=5",
+        "direct": false
+      },
+      {
+        "n": 10,
+        "title": "교육부 ‘2026 학술연구지원사업 우수성과 50선’ 선정",
+        "media": "대학지(유니프레스)",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBanFteFJnS3pSX3dxQ2NXTGVTMTRVYnV4UHA3dDZ6WU8xYWk2R2NjckNhU0xaMDNSLXduYTFwSFNRZThKOGZYT2ZQVUViMzNMd3BJa21waGEzTXg0Y1JJcWlrZXBYMWUzZHZhQQ?oc=5",
+        "direct": false
+      },
+      {
+        "n": 11,
+        "title": "부산대 학생들이 선정한 ‘가장 일하고 싶은 지역기업 TOP10’은?",
+        "media": "부산일보",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZV1EyaHd5X2VaZkFDbEtyNVA2dURoY0lkQjNaTEJkNWE1bU8wTHNtdWxBdU5XUjJ6NmpiaHpiV1pYRnh2OVZvR2NSU3B1THRpazVKVjlxNV80ZWU5YmVzS2JDeDVLdWtUNlRRaUZOZkRxNVJwVGppcg?oc=5",
+        "direct": false
+      },
+      {
+        "n": 12,
+        "title": "부산대-부산진해경제자유구역청, 입주기업 재직자 ‘AI 전환 교육’ 실시",
+        "media": "뉴스미터",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50VjVhZGZCVDNhSGhORVV5ZGlJaGRDd2JZTnlGcVc5NGZYcGh2YVVERl9JbnYtQVdqUW9DNUVoRWJHby1aM2Y0ZS1yaUJ5ekNL?oc=5",
+        "direct": false
+      },
+      {
+        "n": 13,
+        "title": "부산대 예술대학, 학생 제작 굿즈 오륙도 해파랑 관광안내소 판매",
+        "media": "뉴스미터",
+        "date": "2026-12-15",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Lbi16U3pURHo4ZFJiRFV0ajctZGFERWw4WlB0a2E4LTF4a2hJQ0l6cWNXWjdQdHEydTFvNk1MM1VFYlpYVmNRTTVqdVdVYmxP?oc=5",
+        "direct": false
+      },
+      {
+        "n": 14,
+        "title": "부산대 제21대 교수회장에 정일경 교수",
+        "media": "대학지(유니프레스)",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wQXo5WnBYWHZTNUc4aHFrRjZYMDVWMzZVVDJPaWRxRDE3V1V1bGhXZUlhd1JEQkl3UldBVlJnYkZvTWZrQldLNUxhQVhQa0FWb1pWV1VTQmlVQ0R1cEdwNUltZTkwZWRsOVAtLQ?oc=5",
+        "direct": false
+      },
+      {
+        "n": 15,
+        "title": "한동대-부산대, '미래 전략산업 메가프로젝트 얼라이언스' 구축 협약",
+        "media": "경남포스트",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40Q3F3bS13Qzh6X2dMYzVELW1OcnJwYUxXU24xUHhsMXV2WllTLWJlQzIxNEQ2OTNFQWFqczZ1SHZCdkZCdjFYTFdmbEtQRkNn?oc=5",
+        "direct": false
+      },
+      {
+        "n": 16,
+        "title": "부산대, 160억원 규모 전력반도체 국산화 사업 선정",
+        "media": "아시아경제",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPdXh5LUZZOG12eWhPampEakxvNGh5R3hKVkJ4dUpTM0xMcXo2QmY3M2JMTVJpcG1MblRLd0JfRzJxRDNqOGhPaDBqdWRrQjc3QUs2c0ptNC1iNm5FanhUXw?oc=5",
+        "direct": false
+      },
+      {
+        "n": 17,
+        "title": "부산대, 160억 규모 과기부 ‘4극3특 과학기술혁신 지원사업’ 선정",
+        "media": "부산일보",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Pc0F0SjN2Sjk3ZzRSMXFfaHNPYS1seWJqdGxnbnZqWWxUQWZHODJYVFE1czJ1RWtrRlVtN3l2bGdaakY0WFY2M0xoU2c1d1dNRHZacXVZeEpoR2VCZkJmcnczVFJUemlIVnY3QVpWejRVdllT?oc=5",
+        "direct": false
+      },
+      {
+        "n": 18,
+        "title": "동아-동서 글로컬 연합대학,지역 상생 문화 프로그램 ‘B-헤리티지 이음’ 성료",
+        "media": "국제신문",
+        "date": "2026-12-15",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXVMcklPTzNKblhhblFsN09EdHVPTE1wUVlJZEtJdjRScndHWU40Zk5FcXVzbXo4ZFR3NDF5UE16RkkxcXRHZ2ZwdTVIN3VLOHp6eExDMjJhQWZMalFEbVhWY1lQOVl1RmVsMVp3c09tLW1Lb2FKMU5HdlBZTW5sV0lHdlZYaDNWbDRTOGpR?oc=5",
+        "direct": false
+      },
+      {
+        "n": 19,
+        "title": "전남광주통합특별시, 공무원 주도 AI행정혁신 본격 추진",
+        "media": "웹이코노미",
+        "date": "2026-12-15",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ELWo4cGx3SXZpaEc1NndnbGhUOFVZMTdPYWUydGEtb3hqMUpUOU0wcHpoVVRSeG0wSlZaSm12emQyeTJKVnR3ZHdVR0NjemRjdy1idGhmNEZfaEhkQjI4REFZOEgtN2J3cWI0OTNZUmNyUQ?oc=5",
+        "direct": false
+      },
+      {
+        "n": 20,
+        "title": "부산대, 아고다·도보 트래블·컵넛과 부산 도시관광 새 협력 모델 모색",
+        "media": "부산일보",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44ME9EVTVPX1JTSzVvaVRsVHlzVGxkMHV6S1pUeGYxVENxbnZoYVhoRWhIQndCOC16VDM1VVE3X1ZTdkp0U05OZXRDeDMxMjlRd2RnUzVOYjlaNXFMT1RVaFZVb1NUeU9VdFQtcEtPVElmOWJvblQ2Mg?oc=5",
+        "direct": false
+      },
+      {
+        "n": 21,
+        "title": "부산대, AI 데이터센터용 차세대 전력반도체 국산화 추진",
+        "media": "연합뉴스",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pb3U1ckxNTnA2RC1JRWNOdUhEY09oSmRzc3NYcEN1bmdocDVranNsbXlUNHlvdTdfa0pnTHRqOFpGMTlJSkNjZjMxR3BmeTlMRk56RUxNaHNfaWfSAWBBVV95cUxPUmN3U0g0bWh4cTFGNTNkQ2l3RlplTWF4S216VUU3UVpTUlIyUHZ3eERfcHNMc2RFcVB3Q1pXaC11YklvVkUtdVFxbHdpdTdGVXFoWVlzN0pvN01UcktSNGw?oc=5",
+        "direct": false
+      },
+      {
+        "n": 22,
+        "title": "춘해보건대, 지역주민 대상 생성형 AI 활용 교육 실시",
+        "media": "울산종합일보",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93SXJ2X0tDU1NFYXIyNUdPWFFoX3BWNWVOeHpZMGV5R2I2ZUUwQXEydXBaN0NYREVrS01LVGtVaGRhS3FkVUlKaC14M1VxQXVhU3RSckkzZHpKN25Kb2EwcGlMWXVtSFRxQU5Cc1Fn?oc=5",
+        "direct": false
+      }
+    ],
+    "voices": {
+      "persons": [
+        {
+          "label": "이재명 대통령",
+          "who": "이재명",
+          "role": "대통령",
+          "n": 1,
+          "ex": {
+            "region": "domestic",
+            "title": "[사설] 서울대 10개 만들기, 고작 이 정도인가",
+            "media": "한국대학신문",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602382",
+            "date": "2026-12-14",
+            "field": "정책/철학",
+            "group": "교육",
+            "level": "normal",
+            "univ": [
+              "서울대"
+            ],
+            "summary": "이재명 정부의 대표적 고등교육 정책인 ‘서울대 10개 만들기’가 지역 정치권의 힘겨루기로 변질되고 있다. 지역거점국립대학의 경쟁력을 높여 수도권 일극체제를 극복하고 국가균형발전을 도모하겠다는 원대한 구상이 어쩌다 지역 간 예산 확보 경쟁으로 전락했는지 개탄스럽다.서울대 10개 만들기는 이재명 대통령이 대선 과정에서 내세운 대표적인 고등교육 공약이다. 서울대",
+            "feeds": [
+              "한국대학신문"
+            ]
+          },
+          "risky": 0
+        },
+        {
+          "label": "최교진 교육부 장관",
+          "who": "최교진",
+          "role": "교육부 장관",
+          "n": 0,
+          "ex": null,
+          "risky": 0
+        },
+        {
+          "label": "배경훈 부총리 겸 과학기술정보통신부 장관",
+          "who": "배경훈",
+          "role": "부총리 겸 과학기술정보통신부 장관",
+          "n": 0,
+          "ex": null,
+          "risky": 0
+        },
+        {
+          "label": "전재수 부산광역시장",
+          "who": "전재수",
+          "role": "부산광역시장",
+          "n": 0,
+          "ex": null,
+          "risky": 0
+        }
+      ],
+      "orgs": [
+        {
+          "label": "한국대학교육협의회",
+          "n": 67,
+          "ex": {
+            "region": "domestic",
+            "title": "이병규 한국고등직업교육연구소장 “직업교육 최전선에서 보낸 2년… 외부에 흔들리지 않는 직업교육 토대 마련해야”[특별인터뷰]",
+            "media": "한국대학신문",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602260",
+            "date": "2026-12-16",
+            "field": "융합연구",
+            "group": "교육",
+            "level": "normal",
+            "univ": [],
+            "summary": "[한국대학신문 김소현 기자] “제가 하고자 했던 일이 곧바로 실현될 것이라고 생각하지는 않았다. 다만 향나무를 심듯 다음 사람이 길을 걸어갈 수 있도록 기반을 마련하는 일이 중요하다고 느꼈다.”오는 31일 2년간의 파견 근무를 마치고 동의과학대로 돌아가는 이병규 한국전문대학교육협의회 한국고등직업교육연구소장은 15일 서울 중구 전문대교협 회의실에서 진행한 인",
+            "feeds": [
+              "한국대학신문"
+            ]
+          },
+          "risky": 0
+        },
+        {
+          "label": "교육부",
+          "n": 60,
+          "ex": {
+            "region": "domestic",
+            "title": "단국대학교 차세대디스플레이 혁신융합대학사업단 ‘2026 CO-SHOW’ 공동 홍보관 성료, 재학생팀 교육부장관상 등 수상 쾌거",
+            "media": "단국대학교",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyRUpfb1ZKWW8xRGtfNENrcFNzSVFKZW9SWUc1Z3R2ekEtMGZGTUhuQzF0eEhHY1p6bjdmYlBKVDB2RE13bEJSZ05nWG9NZnpLeTUzWkV1WXNhY3Zfa2dHbHpiZWJjdm9MZVhRRThuRQ?oc=5",
+            "date": "2026-12-17",
+            "field": "증강인재교육",
+            "group": "교육",
+            "level": "normal",
+            "univ": [],
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFAyRUpfb1ZKWW8xRGtfNENrcFNzSVFKZW9SWUc1Z3R2ekEtMGZGTUhuQzF0eEhHY1p6bjdmYlBKVDB2RE13bEJSZ05nWG9NZnpLeTUzWkV1WXNhY3Zfa2dHbHpiZWJjdm9MZVhRRThuRQ",
+            "feeds": [
+              "구글뉴스:첨단분야 혁신융합대학"
+            ]
+          },
+          "risky": 3
+        },
+        {
+          "label": "과학기술정보통신부",
+          "n": 12,
+          "ex": {
+            "region": "domestic",
+            "title": "전북대, 안전관리 우수연구실 인증…연구실 6곳 획득",
+            "media": "한국대학신문",
+            "link": "https://news.unn.net/news/articleView.html?idxno=602765",
+            "date": "2026-12-17",
+            "field": "정책/철학",
+            "group": "교육",
+            "level": "normal",
+            "univ": [
+              "전북대"
+            ],
+            "summary": "[한국대학신문 박인규 기자] 전북대학교(총장 양오봉)는 과학기술정보통신부가 주관하는 ‘2026년 안전관리 우수연구실 인증제’에서 6개 연구실이 인증을 획득했다고 밝혔다. 전북대는 지난 15일 인증을 획득한 연구실을 대상으로 시상식을 열고 안전한 연구환경 조성에 힘써 온 연구자들을 격려했다.‘안전관리 우수연구실 인증제’는 연구실의 자율적인 안전관리 체계 확립",
+            "feeds": [
+              "한국대학신문"
+            ]
+          },
+          "risky": 0
+        },
+        {
+          "label": "국회 교육위원회",
+          "n": 7,
+          "ex": {
+            "region": "domestic",
+            "title": "국교위, 수능 절대평가 전환·서논술형 도입 검토…변별력 보완용 ‘대학별 고사’도 논의",
+            "media": "교수신문",
+            "link": "https://www.kyosu.net/news/articleView.html?idxno=213877",
+            "date": "2026-12-16",
+            "field": "정책/철학",
+            "group": "교육",
+            "level": "watch",
+            "why": "검토",
+            "univ": [],
+            "summary": "대통령 소속 국가교육위원회(위원장 차정인, 이하 국교위)가 인공지능(AI) 기술 발달에 따른 시험 환경 변화에 대응해 대학수학능력시험(수능)을 절대평가로 전환하고 서·논술형 평가를 도입하는 등 대입 제도를 전면 개편하는 방안을 검토하고 있다. 수능의 변별력 약화를 보완하기 위해 대학별 시험을 실시하는 방안도 함께 논의 테이블에 올랐다.지난 15일 교육계에 ",
+            "feeds": [
+              "교수신문"
+            ]
+          },
+          "risky": 0
+        },
+        {
+          "label": "부산광역시",
+          "n": 3,
+          "ex": {
+            "region": "domestic",
+            "title": "부산디지털대 평생교육원 기장군민대학 운영 활성화 위해 지역기관 3곳과 협약.. 교육 전문성 강화",
+            "media": "베리타스알파",
+            "link": "https://www.veritas-a.com/news/articleView.html?idxno=643173",
+            "date": "2026-12-15",
+            "field": "증강인재교육",
+            "group": "교육",
+            "local": true,
+            "level": "normal",
+            "univ": [],
+            "summary": "[베리타스알파=김하연 기자] 부산디지털대 평생교육원이 기장군민대학 교육과정의 전문성을 높이고 지역 평생교육을 활성화하기 위해 지역 유관기관 3곳과 손을 잡았다. 평생교육원은 9일과 10일 업무협약(MOU)을 맺었다고 밝혔다.협약 기관은 프라임인사이트, 버킷바디짐 운동센터, (사)한국노인스포츠지도사협회 부산시 기장군지회다. 분야별로 보면 버킷바디짐 운동센터와",
+            "feeds": [
+              "베리타스알파"
+            ]
+          },
+          "risky": 0
+        },
+        {
+          "label": "국가거점국립대총장협의회",
+          "n": 1,
+          "ex": {
+            "region": "domestic",
+            "title": "국가거점국립대 총장협의회, 지방교육재정교부금 개편 환영…“고등교육 재정 안정화 필요”",
+            "media": "일간제주",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GQjUydE10QXBHVUVXMG9wUHBjUnhRcFI1VEMyaTFVdHNPSjhRQXhPWjlfV0xROWd0X1lmRXdBVEZzeE1ZeXN4cmtGTGdnd1hMQWQtV0VEbFZWZ1hPOTBwcU9rOWhxZmFjRGk2bA?oc=5",
+            "date": "2026-12-11",
+            "field": "정책/철학",
+            "group": "교육",
+            "level": "watch",
+            "why": "개편",
+            "univ": [],
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9GQjUydE10QXBHVUVXMG9wUHBjUnhRcFI1VEMyaTFVdHNPSjhRQXhPWjlfV0xROWd0X1lmRXdBVEZzeE1ZeXN4cmtGTGdnd1hMQWQtV0VEbFZWZ1hPOTBwcU9rOWhxZmFjRGk2bA?oc=",
+            "feeds": [
+              "구글뉴스:거점국립대"
+            ]
+          },
+          "risky": 0
+        }
+      ],
+      "feeds": [
+        {
+          "org": "과학기술정보통신부",
+          "channel": "보도자료",
+          "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188118",
+          "date": "2026-12-18"
+        },
+        {
+          "org": "과학기술정보통신부",
+          "channel": "보도자료",
+          "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+          "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188119",
+          "date": "2026-12-18"
+        },
+        {
+          "org": "산업통상부",
+          "channel": "보도자료",
+          "title": "광주·인천 잇는 AI 반도체 패키징·테스트 역량 확충",
+          "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172557/view?mno=&pageIndex=1",
+          "date": "2026-12-18"
+        },
+        {
+          "org": "소프트웨어정책연구소",
+          "channel": "연구자료",
+          "title": "AI 에이전트 상호운용 표준의 확산과SW 비즈니스 모델의 재편",
+          "link": "https://spri.kr/posts/view/24052?code=issue_reports&study_type=&board_type=&flg=0",
+          "date": "2026-12-18"
+        },
+        {
+          "org": "교육부",
+          "channel": "보도자료",
+          "title": "개정 「고등교육법」에 따른 2027학년도 대학수학능력시험 부정행위 심의위원회 심의 결과 통보",
+          "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108116&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+          "date": "2026-12-17"
+        },
+        {
+          "org": "행정안전부",
+          "channel": "보도자료",
+          "title": "2026년 데이터 기반 지역문제 해결, 선도 지방정부의 획기적 성과 한눈에!",
+          "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131824",
+          "date": "2026-12-17"
+        },
+        {
+          "org": "교육부",
+          "channel": "보도자료",
+          "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+          "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108104&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+          "date": "2026-12-16"
+        },
+        {
+          "org": "소프트웨어정책연구소",
+          "channel": "연구자료",
+          "title": "(학술논문) Learning from failure or retreating from failure? Evidence from AI startups in South Korea",
+          "link": "https://spri.kr/posts/view/24048?code=ai_brief&study_type=&board_type=&flg=0",
+          "date": "2026-12-09"
+        }
+      ],
+      "vacant": [
+        "재정경제부 장관",
+        "교육부 차관",
+        "국회 교육위원장",
+        "부산대 총장"
+      ],
+      "feedNote": "과학기술정보통신부 10건 · 산업통상부 10건 · 행정안전부 10건 · 소프트웨어정책연구소 3건 · 교육부 10건 (최근 14일)"
+    },
+    "comparable": {
+      "total": 1450,
       "crisis": 1,
       "warning": 2.1,
-      "total": 1444,
-      "trend": "falling"
+      "risk": 3.1
     }
   },
   {
