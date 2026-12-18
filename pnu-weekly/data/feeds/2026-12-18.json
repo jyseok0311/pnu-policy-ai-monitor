@@ -1,0 +1,495 @@
+{
+  "collectedAt": "2026-12-18T01:13:09.967Z",
+  "window": "최근 14일",
+  "policy": "기관 공식 홈페이지 게시판만 수집. 개인 SNS·블로그는 수집하지 않는다.",
+  "sources": [
+    {
+      "id": "moe",
+      "name": "교육부",
+      "board": "보도자료",
+      "home": "https://www.moe.go.kr/main.do?s=moe",
+      "list": "https://www.moe.go.kr/boardCnts/listRenew.do?boardID=294&m=020402&s=moe"
+    },
+    {
+      "id": "msit",
+      "name": "과학기술정보통신부",
+      "board": "보도자료",
+      "home": "https://www.msit.go.kr/index.do",
+      "list": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94"
+    },
+    {
+      "id": "motir",
+      "name": "산업통상부",
+      "board": "보도자료",
+      "home": "https://www.motir.go.kr/",
+      "list": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c"
+    },
+    {
+      "id": "mois",
+      "name": "행정안전부",
+      "board": "보도자료",
+      "home": "https://www.mois.go.kr/frt/a01/frtMain.do",
+      "list": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardList.do?bbsId=BBSMSTR_000000000008"
+    },
+    {
+      "id": "spri",
+      "name": "소프트웨어정책연구소",
+      "board": "연구자료",
+      "home": "https://spri.kr/",
+      "list": "https://spri.kr/posts?code=data_all"
+    },
+    {
+      "id": "edpolicy",
+      "name": "교육정책네트워크",
+      "board": "국내교육동향",
+      "home": "https://edpolicy.kedi.re.kr/edpolicy",
+      "list": "https://edpolicy.kedi.re.kr/edpolicy/board/226"
+    },
+    {
+      "id": "aikorea",
+      "name": "국가인공지능전략위원회",
+      "board": "보도자료",
+      "home": "https://www.aikorea.go.kr/web/board/brdList.do?menu_cd=000012",
+      "list": "https://www.aikorea.go.kr/web/board/newsList.do?menu_cd=000012&screenTp=USER"
+    }
+  ],
+  "total": 42,
+  "byOrg": {
+    "과학기술정보통신부": 10,
+    "산업통상부": 10,
+    "행정안전부": 10,
+    "교육부": 10,
+    "소프트웨어정책연구소": 2
+  },
+  "feeds": [
+    {
+      "기관": "교육부",
+      "게시판": "보도자료",
+      "수신": 10,
+      "최근14일": 10,
+      "상태": "ok"
+    },
+    {
+      "기관": "과학기술정보통신부",
+      "게시판": "보도자료",
+      "수신": 10,
+      "최근14일": 10,
+      "상태": "ok"
+    },
+    {
+      "기관": "산업통상부",
+      "게시판": "보도자료",
+      "수신": 10,
+      "최근14일": 10,
+      "상태": "ok"
+    },
+    {
+      "기관": "행정안전부",
+      "게시판": "보도자료",
+      "수신": 10,
+      "최근14일": 10,
+      "상태": "ok"
+    },
+    {
+      "기관": "소프트웨어정책연구소",
+      "게시판": "연구자료",
+      "수신": 12,
+      "최근14일": 2,
+      "상태": "ok"
+    },
+    {
+      "기관": "교육정책네트워크",
+      "게시판": "국내교육동향",
+      "수신": 10,
+      "최근14일": 0,
+      "상태": "ok"
+    },
+    {
+      "기관": "국가인공지능전략위원회",
+      "게시판": "보도자료",
+      "수신": 0,
+      "최근14일": 0,
+      "상태": "목록 API 응답 0건"
+    }
+  ],
+  "items": [
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188118",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "(참고자료)중남미 5대 핵심시장, 한-페루 경제협력 2.0 본격 가동",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172558/view?mno=&pageIndex=1",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "광주·인천 잇는 AI 반도체 패키징·테스트 역량 확충",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172557/view?mno=&pageIndex=1",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "기술개발 넘어 양산까지, 기술혁신 인프라 지원범위 넓힌다",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172556/view?mno=&pageIndex=1",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "작은 생각에서 시작된 큰 변화, 2026년 최고의 정책 아이디어는?",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131858",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "12월 가뭄 예·경보 발표",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131857",
+      "date": "2026-12-18",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "청소년의 입법 아이디어, 법률안에 담아 국회로!",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108115&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "개정 「고등교육법」에 따른 2027학년도 대학수학능력시험 부정행위 심의위원회 심의 결과 통보",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108116&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "‘26년 디지털플랫폼 정책 포럼 및 자율기구 최종보고회 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188114",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "국민의 안전, 국산 인공지능 반도체가 24시간 지킨다 「국산 신경망 처리 장치 기반 인공지능 폐쇄회로 텔레비전 전환 성과보고회」 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188113",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "세상을 바꾸는 연구 미래를 여는 기술 2026년 국가연구개발 우수성과 100선 선정",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188115",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "2026 「Brain to Korea」 성과공유회 개최, 유치부터 정착까지, 과학기술의 미래를 함께 연다",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188112",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "7대 SEED 양자 분야 추진 가속화…국산 양자컴퓨터 개발 본격 착수",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188111",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "무역위, 중국산 초산에틸 덤핑조사 예비판정",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172555/view?mno=&pageIndex=1",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "상생금융 해외로 뻗는다 자동차 협력사 현지자금 4,000억원 지원",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172554/view?mno=&pageIndex=1",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "산업용 양자컴퓨팅 플랫폼 ‘큐브릿지’, 기업 대상 서비스 최초 공개",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172553/view?mno=&pageIndex=1",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "2026년 11월 자동차산업 동향",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172552/view?mno=&pageIndex=1",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "한-중앙아 정상회의 성과, 실질협력으로 이어간다",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172551/view?mno=&pageIndex=1",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "(참고자료)산업부 장관, 美 러트닉 상무장관과 전략투자 등 한미 통상현안 논의",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172550/view?mno=&pageIndex=1",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "올해 지방보조금 부정수급 1,190건·447억 원 적발, 행정안전부와 지방정부가 부정수급을 끝까지 근절한다",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131839",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "연말연시 범정부 합동으로 다중운집인파 안전관리에 총력",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131841",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "‘절망을 희망으로 바꾼 손길’...행안부, 재난현장 자원봉사 주역들 격려",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131837",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "‘재난·안전 논문 공모전’ 수상작 발표",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131826",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "전입세대정보 온라인 제공, 지방은행까지 확대... 주택담보대출 서류 부담 줄인다.",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131825",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "2026년 데이터 기반 지역문제 해결, 선도 지방정부의 획기적 성과 한눈에!",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131824",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "청년의 도전에 날개를, 지역에는 희망을, 2027년 청년마을 만들기 사업 공모",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131823",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "행정안전부",
+      "orgId": "mois",
+      "channel": "보도자료",
+      "title": "행안부, ‘2026년 사회연대경제 혁신모델’ 우수 지방정부 9곳 선정, 총 11억 원 지원",
+      "link": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131822",
+      "date": "2026-12-17",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "모두를 위한 진로교육, 미래를 여는 희망",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108105&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108104&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108103&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "학생의 목소리로 교육정책을 함께 만들어 간다",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108102&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "[관계부처 합동] ‘제각각 바이오’ 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정 - 한 총리, “바이오산업, 글로벌 경쟁력 갖추도록 국가 역량 총결집 -",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188100",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "대한민국 과학기술의 새로운 20년을 설계하다",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188107",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "소아 건강상담부터 치료 후 회복까지, 의료 인공지능 활용 범위 넓어진다",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188108",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "과학기술정보통신부",
+      "orgId": "msit",
+      "channel": "보도자료",
+      "title": "인공지능 시대 핵심 자산 ‘데이터’, 가치 입증과 품질 신뢰로 기업 성장 견인",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mPid=208&mId=307&bbsSeqNo=94&nttSeqNo=3188106",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "산업통상부",
+      "orgId": "motir",
+      "channel": "보도자료",
+      "title": "수열원 히트펌프 국가표준 제정 추진",
+      "link": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172548/view?mno=&pageIndex=1",
+      "date": "2026-12-16",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108098&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "다양성을 존중하고 함께 성장하는 학교, 다문화교육의 성과를 나누다",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108097&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "「지방교육재정교부금법 시행령 및 시행규칙」 일부개정령 공포",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108096&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "org": "교육부",
+      "orgId": "moe",
+      "channel": "보도자료",
+      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
+      "link": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108092&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+      "date": "2026-12-15",
+      "summary": ""
+    },
+    {
+      "org": "소프트웨어정책연구소",
+      "orgId": "spri",
+      "channel": "연구자료",
+      "title": "(학술논문) Learning from failure or retreating from failure? Evidence from AI startups in South Korea",
+      "link": "https://spri.kr/posts/view/24048?code=ai_brief&study_type=&board_type=&flg=0",
+      "date": "2026-12-09",
+      "summary": ""
+    },
+    {
+      "org": "소프트웨어정책연구소",
+      "orgId": "spri",
+      "channel": "연구자료",
+      "title": "AI토큰 경제가 촉발하는 SW산업의 변화- AI 토큰 경제의 도래와 글로벌 SW산업 4대 메가트렌드 -",
+      "link": "https://spri.kr/posts/view/24047?code=issue_reports&study_type=&board_type=&flg=0",
+      "date": "2026-12-09",
+      "summary": ""
+    }
+  ]
+}
