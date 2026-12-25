@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2026-12-25T02:09:08.987Z",
+  "collectedAt": "2026-12-25T02:52:15.903Z",
   "window": "2026-12-25 ~ (진행 중)",
   "from": "2026-12-25",
   "to": null,
-  "total": 11,
+  "total": 19,
   "signal": {
     "crisis": 0,
-    "warning": 18.2,
+    "warning": 15.8,
     "watch": 0
   },
   "byField": {
     "정책/철학": 3,
     "융합연구": 0,
-    "증강인재교육": 2,
-    "적응형행정": 0,
-    "기타": 6
+    "증강인재교육": 3,
+    "적응형행정": 1,
+    "기타": 12
   },
   "byRegion": {
-    "국내": 7,
-    "해외": 4
+    "국내": 13,
+    "해외": 6
   },
   "byUniv": {
     "부산대": 1,
@@ -35,20 +35,20 @@
   "feeds": [
     {
       "feed": "구글뉴스:거점국립대",
-      "수신": 50,
-      "신규": 49,
+      "수신": 49,
+      "신규": 48,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:국립대 통합",
-      "수신": 25,
+      "수신": 24,
       "신규": 21,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:글로컬대학",
-      "수신": 60,
-      "신규": 59,
+      "수신": 57,
+      "신규": 56,
       "상태": "ok"
     },
     {
@@ -66,13 +66,13 @@
     {
       "feed": "구글뉴스:대학 등록금",
       "수신": 100,
-      "신규": 81,
+      "신규": 80,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 생성형 AI",
-      "수신": 63,
-      "신규": 62,
+      "수신": 64,
+      "신규": 63,
       "상태": "ok"
     },
     {
@@ -83,19 +83,19 @@
     },
     {
       "feed": "구글뉴스:부산대학교",
-      "수신": 66,
-      "신규": 65,
+      "수신": 65,
+      "신규": 64,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 행정 AI",
-      "수신": 64,
-      "신규": 55,
+      "수신": 65,
+      "신규": 56,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 학사행정 시스템",
-      "수신": 5,
+      "수신": 4,
       "신규": 4,
       "상태": "ok"
     },
@@ -107,19 +107,19 @@
     },
     {
       "feed": "구글뉴스:공공기관 AI 행정혁신",
-      "수신": 51,
+      "수신": 50,
       "신규": 39,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:생성형 AI 업무 도입",
-      "수신": 50,
-      "신규": 45,
+      "수신": 51,
+      "신규": 46,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:AI중심대학",
-      "수신": 55,
+      "수신": 54,
       "신규": 45,
       "상태": "ok"
     },
@@ -131,19 +131,19 @@
     },
     {
       "feed": "구글뉴스:AI대학원 선정",
-      "수신": 52,
-      "신규": 34,
+      "수신": 53,
+      "신규": 35,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:SW중심대학",
-      "수신": 35,
-      "신규": 16,
+      "수신": 32,
+      "신규": 15,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:첨단분야 혁신융합대학",
-      "수신": 7,
+      "수신": 6,
       "신규": 4,
       "상태": "ok"
     },
@@ -161,8 +161,8 @@
     },
     {
       "feed": "해외:university funding cuts government",
-      "수신": 44,
-      "신규": 42,
+      "수신": 42,
+      "신규": 40,
       "상태": "ok"
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "feed": "해외:university tuition free policy",
-      "수신": 34,
-      "신규": 33,
+      "수신": 36,
+      "신규": 35,
       "상태": "ok"
     },
     {
@@ -185,7 +185,7 @@
     },
     {
       "feed": "해외:declining student enrollment university",
-      "수신": 48,
+      "수신": 49,
       "신규": 47,
       "상태": "ok"
     },
@@ -197,8 +197,8 @@
     },
     {
       "feed": "해외:university world rankings policy",
-      "수신": 23,
-      "신규": 22,
+      "수신": 22,
+      "신규": 21,
       "상태": "ok"
     },
     {
@@ -228,10 +228,10 @@
   ],
   "items": [
     {
+      "region": "domestic",
       "title": "대학의 배움이 마을 희망으로…충청대, 지역의 내일을 잇다",
       "media": "충청리뷰",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MQURQcXQ2WXo3UUdJOF9LMzJOV0pNWmtnTkl0eFQ2bW0ySHZ4TnJqTU1Xa0JaZXRDbXRXZXZQU3RMblRROWF0eU5ERzMzN2pwdERUN1k0enlzaTJVUUNucERGN1lFWEhlNmllYy1R0gFyQVVfeXFMT1hMOGF1dTRwdGMwQ3pjd1c1QVJvU0Z6VjY0T0VIZUtsa05zY01GMWhLbUpGT3VIUHhXcGE4T0RINmJHSGZJem8xWmFnMGJUS1BhWWlXbVVTWlJpaXc2MHlqTGIyaU9RcDVRNDBRQlNPYV9R?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "기타",
       "group": "기타",
@@ -243,10 +243,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "대학 등록금 인상 한도 2.84%로 낮아졌다…올해보다 0.35%p 하락",
       "media": "포커스타임즈",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0NXJaWWg2NEJrOG9ERnh2M1dvblo0d1NOaTlIN0RwajhORkViODdQWGFieWpPNHJ1b2xPLTRiV0tVbVh5Y2tjMGJ6UGsxN2FEbFJseEE2eHg?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "정책/철학",
       "group": "교육",
@@ -259,10 +259,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "내년 대학 등록금 인상 한도 2.84%…최근 5년 새 최저",
       "media": "애드뉴스인천",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxTW1PVHJSaUxEMFozdnFhLXpSaFBSRkZaYS1ubFFkdVJrR1otSm5iZC1PQ01qN0RFYV85ZmFITC1OYnpUUmxsQzlTbzl3bHZtZE45V29OR1IwMUV2U29aMnZWbVRIdTlYUUE0?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "정책/철학",
       "group": "교육",
@@ -275,10 +275,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "2027학년도 신입생 모집: 판쩌우찐대학교는 7개 교육 과정에 440명의 학생을 모집합니다.",
       "media": "Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0ZqUkc4TWJxN2Nra1RtbURpbEdjbnV3b2g4b3pQOEVvdHVSVnZsUGZjUHdrOUJWLTlydExwdmp0YTJlX2V2Tl9KeC1DYmdLNWp4UEpTU1VDb2ExREN0WVRjcjBOT2ZFZ09XZU1sZTJnQThOcnZCajhLRXZRWkxWN0stVnZSb3VwSDN6QWZNd21CZE5oOWtUWjdnWG5fY0Jlb2UxOC1DWHo0dw?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "증강인재교육",
       "group": "교육",
@@ -290,10 +290,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "대학 다닐 때 “사계” 많이 들었어요",
       "media": "국제뉴스",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SR3NtTENEVE81TkJxcDRhT3I1bXlLa2oxTlRncVM2c1hfajRhZUpTSnYxNEdWUi1EdmwxTzZOUklfNWN3MFNiUEhoeUkwYW1sUW5EakZZbUFGdEsxQWNSOTVnWHlKNFRKaUxGOUtB?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "기타",
       "group": "기타",
@@ -305,10 +305,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "부산대서 불붙은 '대법원장 탄핵 규탄'…부산 대학가로 확산",
       "media": "노컷뉴스",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wb3l4RGU0TmlnZnhEZnRJUFEtbExXRm5yMzd0U0lwOE5NbEgwS1oxS2dvTzRGMTl2Z2Y0Z2NJQjNIS1hVWXdlSzFrNWlZOGczWXc?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "기타",
       "group": "기타",
@@ -324,10 +324,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "[기획] 김포시 2026년 10대 핫이슈...‘변화 혁신 시동’",
       "media": "경기신문",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vaERMbmI1WVVEWkF2YURIWTZjZ2k3Zkt6OFBwR0p0eEZnckpDRWVKZEItS2x3amN1RjlGbFJsSFB4QlNVZmdjdmlkb2dCNnM2TXNlUzk3bEc3ODk4STY1Smd3?oc=5",
-      "region": "domestic",
       "date": "2026-12-25",
       "field": "기타",
       "group": "기타",
@@ -339,10 +339,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Abuse of power resonates amid political uncertainty",
       "media": "The Vibes",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlJZcXRHdWprZWJKMWJpTFM5eC1TdnhzaldNUldiRDh5eDhYRFVGTXRFQzdhd2F5THVzMUw0WW5INWZNcVBKVzBpRHJlajlxWUFCWFBMVVJjZjNERlBQRGJpTkt4TTVwWFhPNUhaY0NndGVuQlQzUnJhQ1FISTlVOVhQaDJJZENIcEV6OGFjQ3h4dllJbXEwYlgwa2JTQQ?oc=5",
-      "region": "overseas",
       "date": "2026-12-25",
       "field": "기타",
       "group": "기타",
@@ -354,10 +354,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "2,540 Students Decline Admission to SKY Universities in 2027 Early Admissions, Highest in 6 Years",
       "media": "재경일보",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zM1IwblZvLVJBX01xLXBmcXgzXzU1SGxNS3JLdHI3anZISFVGLVE0Y09Lb3pmMkpKNmswLXFYTmh6S01oRkxnRW1ObGF0eHBmMkhHaF9SOTE5aG56TmlKTWpB?oc=5",
-      "region": "overseas",
       "date": "2026-12-25",
       "field": "증강인재교육",
       "group": "교육",
@@ -369,10 +369,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "New U branding erases Greater Minnesota campus names from some logos",
       "media": "Star Tribune",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoY3ZoeXFZY2xrWmtmcXQ5aVQ5dnBwVVBIRGRsRVNHUllidjdyU25VdDhUbEUwaEMtc1lobjN5bWVYODJCVVBSaGZabHZpSU1FeE9qSTkyMTN5bzNqY281bjYtd29aZkRhY0h0M3drcERqYWxTcDJHeXcyNGo?oc=5",
-      "region": "overseas",
       "date": "2026-12-25",
       "field": "기타",
       "group": "기타",
@@ -384,10 +384,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Han River Drone Show Tops Seoul's Policy Vote for 2026",
       "media": "Seoul Economic Daily",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDA2TWU4SWItLVJXNUVGMFRfX0NYTDdkT0FUNTlZZVd1NzZWOEdOX0thRTlWSW8zY2h4UzhYSl9GSmZyRk1fWW4tbjZOOEU2cTNHdmZVX2gyTXpFZmhzZ3VNSDFod1RrWktmTkNKbHNSbjBxT2xGSkNSV1JyRk9BRHNNckZLa3ZuZUs4X0x3MU5pWi16VExtelUxNA?oc=5",
-      "region": "overseas",
       "date": "2026-12-25",
       "field": "정책/철학",
       "group": "교육",
@@ -396,6 +396,128 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDA2TWU4SWItLVJXNUVGMFRfX0NYTDdkT0FUNTlZZVd1NzZWOEdOX0thRTlWSW8zY2h4UzhYSl9GSmZyRk1fWW4tbjZOOEU2cTNHdmZVX2gyTXpFZmhzZ3VNSDFod1RrWktmTkNKbH",
       "feeds": [
         "해외:university world rankings policy"
+      ]
+    },
+    {
+      "title": "\"대법원장 탄핵 규탄\" 부산 지역 대학가로도 번진다",
+      "media": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUZadW0xaDEzVV9pY2pmcGRpOEowUW9PUVZRRE5CV0pwYzFma0V1X2JReUNHUXZPVDNLNHIwX0hsc2VIeHd5ZG4tcGtxb1dENnhNV3lsTmw1VWdEYkdnSlZfeUVXRi0yVU1HSld0TW1YdHB4UnJ4b1pPaGdJWjVUeFhyRHd4Zw?oc=5",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "field": "기타",
+      "group": "기타",
+      "local": true,
+      "level": "warning",
+      "why": "규탄",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUZadW0xaDEzVV9pY2pmcGRpOEowUW9PUVZRRE5CV0pwYzFma0V1X2JReUNHUXZPVDNLNHIwX0hsc2VIeHd5ZG4tcGtxb1dENnhNV3lsTmw1VWdEYkdnSlZfeUVXRi0yVU1HSld0TW",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "화성특례시, 직원이 AI로 직접 업무 혁신... ‘우리부서 업무혁신 프로젝트 공모전’ 성료!",
+      "media": "경기종합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWFhkdnE2V0FZZDR1cXNyT1BkMDlCTkhRS0dPdzI1TzNsdktxWFB5WWlwS21iQ3ZkXzltMjBhSC1zYnY1d0FweDZUYzM0RXEtZXQ5ZlVkX0N5N2RiekhocWRoTEktNjRLcm5mNkd4MTNocnBp?oc=5",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWFhkdnE2V0FZZDR1cXNyT1BkMDlCTkhRS0dPdzI1TzNsdktxWFB5WWlwS21iQ3ZkXzltMjBhSC1zYnY1d0FweDZUYzM0RXEtZXQ5ZlVkX0N5N2RiekhocWRoTEktNjRLcm5mNkd4MT",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "UPDATE: Chattanooga officials knew ending take-home car fees could cost $390K+ yearly, emails show",
+      "media": "Local 3 News",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNM1dwRThxdFFrQ2FQckc4T0V5cnY0TkZoMHYwWW14MXhDWVRSMXdZRVRsa3RKczQ3WVdDZmw1dWtHcnR2T2JUWmRUcjhzenEwNkU5bXJCbzZsUDhReWpTM1VVeGU1N1ppT0pMckVZbVpIRnBPd3duMXBMNmw0dFRuSk1XYmRPWWhXUzBXWFVaNzJrMTVWMmkyRExGcnR5X3JXeGZvV2tGN1E0aFdUTkVuQ2RlN3lhTlN6TFE1U2FQRWwteXhWLXNPZW9VZm5HV3hiMzJQTmVDbE5XRG1XVHNtaHNmQVBMbWxQRWFrdjNfTVRKNEpEcHFjb3hqcm5oc1JWUkc2bXpkbDhqRHBRNTA2NVE1MHoyNXJQSVlaU01vSVhlWDlZcmI3b0ZUbw?oc=5",
+      "region": "overseas",
+      "date": "2026-12-25",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwJBVV95cUxNM1dwRThxdFFrQ2FQckc4T0V5cnY0TkZoMHYwWW14MXhDWVRSMXdZRVRsa3RKczQ3WVdDZmw1dWtHcnR2T2JUWmRUcjhzenEwNkU5bXJCbzZsUDhReWpTM1VVeGU1N1ppT0pMckVZbV",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "biBerk Review – Low-Cost Liability Insurance From Berkshire Hathaway, but Skip Its Commercial Auto",
+      "media": "Money Crashers",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnZmRiSU5PWVRkWDN2aVRsMEl2Y1pBMERnc3lDa21OTjZSVUdKbmp4aWxwRG54S01YMnRYbzItdExxVGdmRVJfcHA2cDVSOW5tOUIwU25HOA?oc=5",
+      "region": "overseas",
+      "date": "2026-12-25",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnZmRiSU5PWVRkWDN2aVRsMEl2Y1pBMERnc3lDa21OTjZSVUdKbmp4aWxwRG54S01YMnRYbzItdExxVGdmRVJfcHA2cDVSOW5tOUIwU25HOA?oc=5\" target=\"_blank\">biBerk Re",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "AI 노래에 위로받는 시대, 그림 앞에 멈춰 실재감을 되찾다",
+      "media": "교수신문",
+      "link": "https://www.kyosu.net/news/articleView.html?idxno=214157",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[책으로 책 너머를 읽다_『실재한다는 감각』]",
+      "feeds": [
+        "교수신문"
+      ]
+    },
+    {
+      "title": "살인자 상속 막은 판결, AI가 넘지 말아야 할 선을 긋다",
+      "media": "교수신문",
+      "link": "https://www.kyosu.net/news/articleView.html?idxno=214055",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[역자가 말하다_『원칙의 문제』]",
+      "feeds": [
+        "교수신문"
+      ]
+    },
+    {
+      "title": "안양천 너머 섬이 된 서울, 금하마을",
+      "media": "교수신문",
+      "link": "https://www.kyosu.net/news/articleView.html?idxno=214011",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "경기도 땅처럼 보이는데 서울인 곳이 있다는 말을 듣고 길을 나섰다. 전철 1호선 금천구청역에서 내려 보행 전용 다리로 안양천을 건너면, 주변이 경기도 광명시로 둘러싸여 있지만 행정구역상 엄연히 서울인 금천구 독산1동 금하마을이 나타난다. 안양천과 광명시 사이에 섬처럼 놓인 서울이다.이 특이한 위치의 행정구역은 안양천 물길이 바뀌면서 생겼다. 1972년 구불",
+      "feeds": [
+        "교수신문"
+      ]
+    },
+    {
+      "title": "서울시, 장애학생 박물관·미술관 관람 지원…올해 5,902명과 ‘특별한 동행’",
+      "media": "교수신문",
+      "link": "https://www.kyosu.net/news/articleView.html?idxno=214169",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "서울시는 올해 장애학생의 박물관·미술관 관람을 지원하는 ‘서울시와 함께하는 특별한 동행’에 서울 지역 특수학교와 일반학교 특수학급 126개교의 학생과 교원 5,902명이 참여했다고 밝혔다.‘서울시와 함께하는 특별한 동행’은 장애학생의 문화예술 향유 기회를 넓히고 코로나19로 침체했던 사립 박물관·미술관에 활력을 불어넣기 위해 서울시가 지난 2022년 시작한",
+      "feeds": [
+        "교수신문"
       ]
     }
   ]
