@@ -1,5 +1,24 @@
 [
   {
+    "id": "w1",
+    "label": "2027.01.08 (Week 1)",
+    "date": "2027-01-08",
+    "range": "2027.01.01~2027.01.08",
+    "tier": 1,
+    "tierName": "관심",
+    "state": "Normal",
+    "complete": false,
+    "live": true,
+    "partial": true,
+    "sourceNote": "진행 중 — 2027.01.01부터 2027.01.01까지 0일치 수집 · 관련 기사 0건 (주차 마감 후 본문 생성)",
+    "signal": {
+      "crisis": 0,
+      "warning": 0,
+      "total": 0,
+      "trend": "falling"
+    }
+  },
+  {
     "id": "w53",
     "label": "2027.01.01 (Week 53)",
     "date": "2027-01-01",
@@ -9,12 +28,12 @@
     "state": "Crisis",
     "complete": false,
     "live": true,
-    "partial": true,
-    "sourceNote": "진행 중 — 2026.12.25부터 2026.12.31까지 7일치 수집 · 관련 기사 1165건 (주차 마감 후 본문 생성)",
+    "partial": false,
+    "sourceNote": "구글 뉴스 소급 수집 · 관련 기사 1214건",
     "signal": {
       "crisis": 2.2,
-      "warning": 7.5,
-      "total": 1165,
+      "warning": 7.4,
+      "total": 1214,
       "trend": "falling"
     }
   },
@@ -26371,9 +26390,9 @@
     "label": "2026.10.23 (Week 43)",
     "date": "2026-10-23",
     "range": "2026.10.16~2026.10.23",
-    "tier": 3,
-    "tierName": "경계",
-    "state": "Warning",
+    "tier": 2,
+    "tierName": "주의",
+    "state": "Watch",
     "complete": true,
     "live": true,
     "narrativeHash": "c39865c8759c",
@@ -59160,9 +59179,9 @@
     "label": "2026.07.24 (Week 30)",
     "date": "2026-07-24",
     "range": "2026.07.17~2026.07.24",
-    "tier": 4,
-    "tierName": "위기",
-    "state": "Crisis",
+    "tier": 3,
+    "tierName": "경계",
+    "state": "Warning",
     "complete": true,
     "live": true,
     "sourceNote": "무료·공개 소스 수집 617건 → 관련성 필터 후 국내 256건 (해외 107건은 참고 항목으로 별도) · 수집일 2026-07-17",
