@@ -1,27 +1,27 @@
 {
-  "collectedAt": "2026-12-31T22:31:39.799Z",
+  "collectedAt": "2027-01-01T02:25:14.970Z",
   "window": "2027-01-01 ~ (진행 중)",
   "from": "2027-01-01",
   "to": null,
-  "total": 1,
+  "total": 36,
   "signal": {
     "crisis": 0,
-    "warning": 0,
-    "watch": 0
+    "warning": 2.8,
+    "watch": 5.6
   },
   "byField": {
-    "정책/철학": 0,
-    "융합연구": 0,
-    "증강인재교육": 0,
-    "적응형행정": 0,
-    "기타": 1
+    "정책/철학": 15,
+    "융합연구": 4,
+    "증강인재교육": 7,
+    "적응형행정": 1,
+    "기타": 9
   },
   "byRegion": {
-    "국내": 1,
-    "해외": 0
+    "국내": 34,
+    "해외": 2
   },
   "byUniv": {
-    "부산대": 0,
+    "부산대": 3,
     "경북대": 0,
     "전남대": 0,
     "전북대": 0,
@@ -30,208 +30,208 @@
     "강원대": 0,
     "경상국립대": 0,
     "제주대": 0,
-    "서울대": 0
+    "서울대": 1
   },
   "feeds": [
     {
       "feed": "구글뉴스:거점국립대",
-      "수신": 43,
-      "신규": 41,
+      "수신": 50,
+      "신규": 49,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:국립대 통합",
-      "수신": 28,
-      "신규": 24,
+      "수신": 38,
+      "신규": 34,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:글로컬대학",
-      "수신": 42,
-      "신규": 40,
+      "수신": 50,
+      "신규": 46,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:RISE 지역혁신중심 대학지원",
-      "수신": 18,
-      "신규": 17,
+      "수신": 25,
+      "신규": 25,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 정원 감축",
-      "수신": 4,
-      "신규": 4,
+      "수신": 8,
+      "신규": 7,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 등록금",
-      "수신": 75,
-      "신규": 67,
+      "수신": 87,
+      "신규": 74,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 생성형 AI",
-      "수신": 48,
-      "신규": 45,
+      "수신": 56,
+      "신규": 53,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 구조개혁",
-      "수신": 0,
-      "신규": 0,
-      "상태": "실패 HTTP 429"
+      "수신": 14,
+      "신규": 12,
+      "상태": "ok"
     },
     {
       "feed": "구글뉴스:부산대학교",
-      "수신": 43,
-      "신규": 40,
+      "수신": 45,
+      "신규": 42,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 행정 AI",
       "수신": 53,
-      "신규": 39,
+      "신규": 41,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 학사행정 시스템",
+      "수신": 10,
+      "신규": 3,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:공공부문 생성형 AI",
+      "수신": 56,
+      "신규": 56,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:공공기관 AI 행정혁신",
+      "수신": 60,
+      "신규": 56,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:생성형 AI 업무 도입",
+      "수신": 48,
+      "신규": 47,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:AI중심대학",
+      "수신": 58,
+      "신규": 49,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:AX대학원",
+      "수신": 30,
+      "신규": 24,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:AI대학원 선정",
+      "수신": 28,
+      "신규": 21,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:SW중심대학",
+      "수신": 28,
+      "신규": 12,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:첨단분야 혁신융합대학",
+      "수신": 9,
+      "신규": 9,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:첨단전략산업 특성화대학원",
       "수신": 7,
       "신규": 2,
       "상태": "ok"
     },
     {
-      "feed": "구글뉴스:공공부문 생성형 AI",
-      "수신": 45,
-      "신규": 45,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:공공기관 AI 행정혁신",
-      "수신": 62,
-      "신규": 59,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:생성형 AI 업무 도입",
-      "수신": 47,
-      "신규": 46,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:AI중심대학",
-      "수신": 57,
-      "신규": 45,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:AX대학원",
-      "수신": 14,
-      "신규": 10,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:AI대학원 선정",
-      "수신": 24,
-      "신규": 17,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:SW중심대학",
-      "수신": 18,
-      "신규": 4,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:첨단분야 혁신융합대학",
-      "수신": 6,
-      "신규": 6,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:첨단전략산업 특성화대학원",
-      "수신": 6,
-      "신규": 1,
-      "상태": "ok"
-    },
-    {
       "feed": "해외:higher education policy reform",
-      "수신": 63,
-      "신규": 62,
+      "수신": 60,
+      "신규": 60,
       "상태": "ok"
     },
     {
       "feed": "해외:university funding cuts government",
-      "수신": 30,
-      "신규": 30,
+      "수신": 36,
+      "신규": 35,
       "상태": "ok"
     },
     {
       "feed": "해외:national university merger",
-      "수신": 15,
-      "신규": 13,
+      "수신": 18,
+      "신규": 16,
       "상태": "ok"
     },
     {
       "feed": "해외:university tuition free policy",
-      "수신": 33,
-      "신규": 31,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:generative AI university policy",
-      "수신": 20,
-      "신규": 20,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:declining student enrollment university",
-      "수신": 44,
+      "수신": 41,
       "신규": 40,
       "상태": "ok"
     },
     {
+      "feed": "해외:generative AI university policy",
+      "수신": 29,
+      "신규": 28,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:declining student enrollment university",
+      "수신": 52,
+      "신규": 49,
+      "상태": "ok"
+    },
+    {
       "feed": "해외:regional university revitalization",
-      "수신": 5,
-      "신규": 4,
+      "수신": 10,
+      "신규": 9,
       "상태": "ok"
     },
     {
       "feed": "해외:university world rankings policy",
-      "수신": 19,
-      "신규": 17,
+      "수신": 22,
+      "신규": 20,
       "상태": "ok"
     },
     {
       "feed": "한국대학신문",
       "수신": 50,
-      "신규": 49,
+      "신규": 46,
       "상태": "ok"
     },
     {
       "feed": "교수신문",
       "수신": 50,
-      "신규": 47,
+      "신규": 48,
       "상태": "ok"
     },
     {
       "feed": "베리타스알파",
       "수신": 50,
-      "신규": 49,
+      "신규": 50,
       "상태": "ok"
     },
     {
       "feed": "대학지(유니프레스)",
-      "수신": 8,
-      "신규": 8,
+      "수신": 17,
+      "신규": 16,
       "상태": "ok (RSS 실패 → 구글 뉴스 site:unipress.co.kr 우회: fetch failed)"
     }
   ],
   "items": [
     {
+      "region": "domestic",
       "title": "산양의 공동체정신…“태우는 불길 아닌 어둠 밝히는 등불로”",
       "media": "교수신문",
       "link": "https://www.kyosu.net/news/articleView.html?idxno=214350",
-      "region": "domestic",
       "date": "2027-01-01",
       "field": "기타",
       "group": "기타",
@@ -240,6 +240,547 @@
       "summary": "정미년은 육십갑자 중 44번째에 해당하는 해로, 2027년이 정미년에 해당한다. 천간의 정(丁)은 붉은색(불)을, 지지의 미(未)는 양을 상징하여 흔히 붉은 양의 해로 불린다. 그리고 양의 온화함은 변화에 소극적으로 대응하는 태도가 아니라 서로 다른 생각과 가치가 공존할 수 있도록 하는 성숙한 지혜여야 한다.물론 한 해의 간지가 국가의 운명이나 개인의 미래",
       "feeds": [
         "교수신문"
+      ]
+    },
+    {
+      "title": "[달라지는 대한민국_교육분야] 무상교육·보육 대상 3세까지 확대…지방국립대 0원 등록금",
+      "media": "LG헬로비전",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSHRNbURUb0lsSGFOMUpRNTRzWGdab3cwb1JPZl84cDhfMHVBU2o3VU84dnM2eGxCQ1pvR3daTUpEY2pfeEd1T3VKZVF0NDJFaHR1TGotZTdiMzdoalQ2Z25uSlk2ZkVvQVY3cEVMYmw5cGPSAXZBVV95cUxNY0tvVTBfS1Y3b2o5R3ZIQ19yUm54ZEFQeFJodUNoaHZKaHl0Vk9iLVUxeDBUV19MNkVGZFh0V2VJS2tmaUkyclVkQW9tNWFQRDBLbXJHT0VoZGJLRUFobEN6dHJKUlRaSEU0bXYxUzA1el96UjNn?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSHRNbURUb0lsSGFOMUpRNTRzWGdab3cwb1JPZl84cDhfMHVBU2o3VU84dnM2eGxCQ1pvR3daTUpEY2pfeEd1T3VKZVF0NDJFaHR1TGotZTdiMzdoalQ2Z25uSlk2ZkVvQVY3cEVMYm",
+      "feeds": [
+        "구글뉴스:국립대 통합",
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "사학 교직원 자녀 학자금 상환 부담 완화 추진",
+      "media": "한국교육신문",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yWWxSYXhud1hTZ3prUWJTRDd0YUExcDhpbWF6V3NLMEprVHBURVdQclJsRFhKV2o1Nl9oWlJQY20tSFZ1VXNnQTVzYTY1YWt0MEprM3RQbUZsYlFiS3A4?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "watch",
+      "why": "추진",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yWWxSYXhud1hTZ3prUWJTRDd0YUExcDhpbWF6V3NLMEprVHBURVdQclJsRFhKV2o1Nl9oWlJQY20tSFZ1VXNnQTVzYTY1YWt0MEprM3RQbUZsYlFiS3A4?oc=5\" target=\"_blank\"",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "2027학년도 대학 등록금 인상 한도 2.84%…최근 5년 중 최저",
+      "media": "한국공공정책신문",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1BLXgtbDlOSlkzU2tmelRuckdkMXVoc09PUVl1T3hBM3RqWWhqOEp2cjJtYmlUQVFlRjZMSk9pLVVPOTIt?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE1BLXgtbDlOSlkzU2tmelRuckdkMXVoc09PUVl1T3hBM3RqWWhqOEp2cjJtYmlUQVFlRjZMSk9pLVVPOTIt?oc=5\" target=\"_blank\">2027학년도 대학 등록금 인상 한도 2.84%…최근 5년 중 ",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "고흥군, 지역출신 대학생 학비 부담 낮춘다… 올해부터 학기당 최대 300만원 지원",
+      "media": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qanIweWUyNzZHSm8wc1BCZktfWlVZTGdSYlVzYmRtZk1BYjIxNFFEOVE2VWFaOWFleWNYSWJxTTlTNTNXUXRjVWR5X3BGRVNYUDVlUEIwUEs4Y0UtZi1YMGVPQXI?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "warning",
+      "why": "부담",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qanIweWUyNzZHSm8wc1BCZktfWlVZTGdSYlVzYmRtZk1BYjIxNFFEOVE2VWFaOWFleWNYSWJxTTlTNTNXUXRjVWR5X3BGRVNYUDVlUEIwUEs4Y0UtZi1YMGVPQXI?oc=5\" target=\"",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "[인사] 부산대학교",
+      "media": "중도일보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oNEFZdlRVdTZuamh6QWJHNXBMeHYyajVLWWpEVEpjVU0ybkZUZDVGRXRrVkJBU1czc3k2cWF5UWxqNDBnMmRzTzdXN2FVaDl1Ymp4OWttWTdHS2tJdnBMVnFKRkFVTzFWUGdMTQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5oNEFZdlRVdTZuamh6QWJHNXBMeHYyajVLWWpEVEpjVU0ybkZUZDVGRXRrVkJBU1czc3k2cWF5UWxqNDBnMmRzTzdXN2FVaDl1Ymp4OWttWTdHS2tJdnBMVnFKRkFVTzFWUGdMTQ?oc=",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "글로비언트, 부산대 경영학회 ‘카플러스’와 산학 프로젝트 진행",
+      "media": "이코노미스트",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vc29UNTE2RFotX04yMVBmUjRLenpsMVp3MmtjVUR3dTNabWk2aHdxaUpGX2UyQW8zU2s0WllrVnEtdS1vWWNqVXk1N0IyYU1vdkxESzVuXzdqeWdwczREZmxB?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vc29UNTE2RFotX04yMVBmUjRLenpsMVp3MmtjVUR3dTNabWk2aHdxaUpGX2UyQW8zU2s0WllrVnEtdS1vWWNqVXk1N0IyYU1vdkxESzVuXzdqeWdwczREZmxB?oc=5\" target=\"_bl",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "경상북도 ˝새해 첫 종소리에 `희망찬 경북` 담았다˝ 2027년 행정 전반에 AI 도입",
+      "media": "CBN뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12RlZpMEhQLUc4NE5JY2otQkdKVmstTUdIZHN6OFJBbDhVWkczVm56eXZUUi1NbWkzWXREdFBwbDI2M0drc3lpQ2RZQVBHNWozcG00?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE12RlZpMEhQLUc4NE5JY2otQkdKVmstTUdIZHN6OFJBbDhVWkczVm56eXZUUi1NbWkzWXREdFBwbDI2M0drc3lpQ2RZQVBHNWozcG00?oc=5\" target=\"_blank\">경상북도 ˝새해 첫 종소리에",
+      "feeds": [
+        "구글뉴스:대학 행정 AI"
+      ]
+    },
+    {
+      "title": "[단독] 서울대 이메일 이용자 개인정보 유출…대학가 잇단 해킹 '비상'",
+      "media": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "normal",
+      "univ": [
+        "서울대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZjlybW42cUtEdF8zOFZXLS0tNV9iVXhpcG41S09kQTRsMDdIZ3RjeGwxSWpwS1p1QmxWUnB5YzZjSUhQZ3lXWWF0YjJXbFB1S3hwLTNCNTlzdw?oc=5\" target=\"_blank\">[단독] ",
+      "feeds": [
+        "구글뉴스:대학 학사행정 시스템"
+      ]
+    },
+    {
+      "title": "공공기관 174곳 지방이전…맞벌이 부부의 다른 한쪽 직장은 어쩌나",
+      "media": "주간경향",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNTNranpudzhuSmFPUkVNMlYtR2pfVlZOcmxvYk82VURmYzVRMXRyT2VJbkZ1T3phd1NnVW01eXhWVVlpb0ZkUS1vZ21Qb2hrYVl3QUVTMTAxT2hMSFE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNTNranpudzhuSmFPUkVNMlYtR2pfVlZOcmxvYk82VURmYzVRMXRyT2VJbkZ1T3phd1NnVW01eXhWVVlpb0ZkUS1vZ21Qb2hrYVl3QUVTMTAxT2hMSFE?oc=5\" target=\"_blank\">",
+      "feeds": [
+        "구글뉴스:공공부문 생성형 AI"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 박수현 충남도지사 “2027년은 실행의 해…대한민국 AI 수도로 도약”",
+      "media": "뉴스코리아",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRVRkVmJ1M2pDYzVOa25vNEJ2U0dFVGdZZGh1aXMzQVBNMkRmMThYTEZMb1Nqcm5TbHBCNWtoZ0pVNi1naEVrVHlTMnIyREQ5cVJQZ0tYcGQ4U3BrN1lCVG5BUlBYakc5ODRLXzRB?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRVRkVmJ1M2pDYzVOa25vNEJ2U0dFVGdZZGh1aXMzQVBNMkRmMThYTEZMb1Nqcm5TbHBCNWtoZ0pVNi1naEVrVHlTMnIyREQ5cVJQZ0tYcGQ4U3BrN1lCVG5BUlBYakc5ODRLXzRB?o",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "데이터센터 규제 완화·연구비 부정 사용 제재 강화 [2027 달라지는 것]",
+      "media": "데일리안",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdUtMQWFLeHhVV1h6dlpFSl9MbFV3djF1dHBUNWRIV0pCXy1GcFZsWEQ1UHJZMWxRNVZWbTI2WF9nMnMwa3Ftb2xwdnQ2Q25MUndXQk1wLXUyNzVQR0U2ZjlIN19HdHphQmQxUTV2WGQyYkJTTTRtSGlELVBZR3VhLXBqbnhDWmM3X3JhZ2M1YUtJOEIwcUZrSHM0QnhUSFhucjNuZmZvbEJRQk1Jb0JvalJ6QmVsQ18tUnMzQkVBVmN5N3hKdmJ4N1o5ZUhwajNJeG8tekQ4bk85LU0xZWJTVkVFbFc0WWM3b2o1TWRGd2E5RXhfbVota3g1R2RxTjFmOUp0N2kzbWwzNTRQa2t4ckNiLWRhM3VlOFo3RkZOV0tEeWc?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxPdUtMQWFLeHhVV1h6dlpFSl9MbFV3djF1dHBUNWRIV0pCXy1GcFZsWEQ1UHJZMWxRNVZWbTI2WF9nMnMwa3Ftb2xwdnQ2Q25MUndXQk1wLXUyNzVQR0U2ZjlIN19HdHphQmQxUTV2WG",
+      "feeds": [
+        "구글뉴스:AI중심대학",
+        "구글뉴스:SW중심대학"
+      ]
+    },
+    {
+      "title": "CBSE, NEET reforms, foreign campuses: What 2027 has in store for Indian education",
+      "media": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ1FmRFZHMERGRlhnYkNoQ0pTdXFFQ0wyZ0g1RmJLU2V5dVVTWWlWeHY4azVhdl9SUk90dFROVHF4TjZiaEc2Rkdnd1RhUVBrZnQtNkNjaWhPMW5DNnNiMG1TNVdqMjdJMWI0SHh4ZDljaWt5NXVmMVB4WC1BNVQxLVl3aThSNmdqU2xPdTBpRHdvTWtSZjZqR1ZfVlhpMklOWHp1UmdHSU9GNDUyZjVWUXhTNkJqVXJYcTI0Y3otN1VwaHlLdU5MZVpUX3BlT0dkbjRDVGdWZGYwQnV2S3k40gHkAUFVX3lxTE95UTNtQ0tKdFNqUXJ3S08zSnhPdDZPYzlvMHV4TU50ZHB6TVp6M1ItX3dZRXpLS2YtMDE0eUNxclRmMUN2azVxSV80WlhjQzJ1dF9xUVk1RklvUHJNNkVPaUdKekQ5aDlCeGhydldrMTl2QW9oVDVJYXBFQ2dDSm4xS2Q1V0w4b1pFaGdLanprUEVBaXVtOFV5MGhYMWFxSUJEbUhQd2RKak51X0stRlJlME9IaThpbE9fZzBTOVJnanJoN3ZLSTlYTlVTWHJLeGhMOW9pTmg0Sk9OWjF3U3BCVGJzaw?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "watch",
+      "why": "reform",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ1FmRFZHMERGRlhnYkNoQ0pTdXFFQ0wyZ0g1RmJLU2V5dVVTWWlWeHY4azVhdl9SUk90dFROVHF4TjZiaEc2Rkdnd1RhUVBrZnQtNkNjaWhPMW5DNnNiMG1TNVdqMjdJMWI0SHh4ZD",
+      "feeds": [
+        "해외:higher education policy reform"
+      ]
+    },
+    {
+      "title": "Korea's 2026 Exports Reach $1.1931 Trillion, Seen Ranking 4th Globally for First Time",
+      "media": "Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM09XUHhKZnRxQkMzX0ZNREd1ajVuRjd3MG1kbFlraDMtMGFxM3NUYTJBOEN5Z3o1Z0dhNlE1dl9SVDhjQVZDWDZOTFc0dUhEOFF3ZGF0Q2xwTTh5QTQ0bTQzYWptWnMyZFZ6TzQzaHNaRlc4bG5JR0hucXk3UnJUZzgtcFFrbWlqbEc2Y2pFNWlFVTJKRjBMYjVEeE5TOW9m?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNM09XUHhKZnRxQkMzX0ZNREd1ajVuRjd3MG1kbFlraDMtMGFxM3NUYTJBOEN5Z3o1Z0dhNlE1dl9SVDhjQVZDWDZOTFc0dUhEOFF3ZGF0Q2xwTTh5QTQ0bTQzYWptWnMyZFZ6TzQzaH",
+      "feeds": [
+        "해외:university world rankings policy"
+      ]
+    },
+    {
+      "title": "[인사] 부산대",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603691",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "local": true,
+      "level": "normal",
+      "univ": [
+        "부산대"
+      ],
+      "summary": "〈보직 교수〉△한의학전문대학원장 구성태 △교무부처장 서지민 △AX·정보화혁신본부 부본부장 김태운〈직원〉△의과대학·융합의생명과학대학원통합행정실장 전용진 △연구처 연구진흥과장 문호순 △교육혁신본부 교육혁신실장 강동산 △사회과학대학·법학전문대학원·행정대학원통합행정실장 이인숙 △공과대학·산업대학원·환경대학원·기술창업대학원·데이터사이언스전문대학원통합행정실장 김현철 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "2027년 첫 해, 국립한국해양대 캠퍼스를 밝히다",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603690",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[한국대학신문 이정환 기자] 새해 첫 태양의 힘찬 기운과 함께 2027년 첫 날이 밝았다. 수평선 너머로 솟아오르는 붉은 빛을 바라보며, 더 높은 도약과 혁신을 향해 나아갈 대학의 희망찬 미래를 기원한다.",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "전문대에 1조 원 투입… AI·기술 인재 키운다[신년기획/2027 달라지는 교육정책]",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603649",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "[한국대학신문 김소현 기자] 올해 전문대에 대한 정부 재정지원 예산이 지난해보다 58.3%(약 3600억 원) 늘어난 1조 원으로 확대된다. 학생들의 현장 실무 역량을 높이고 인공지능(AI) 시대에 대응할 수 있는 교육환경을 구축하는 데 속도가 붙을 것으로 전망된다. 외국인 유학생의 가파른 증가세에 힘입어 해외 인재 양성기관으로서 전문대학의 역할도 더욱 커",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 박주희 해인협 회장 “함께 여는 길, 해외 인재와 고등직업교육의 새 도약 원년으로”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603683",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "2027년 정미년(丁未年) 새해가 밝았습니다. 고등직업교육 현장에서 헌신하시는 회원대학 총장님과 교직원 여러분, 그리고 한국에서 꿈을 키워 가는 해외 유학생 여러분께 새해 인사를 드립니다. 새해에도 건강과 평안이 늘 함께하시기를 기원합니다.지난해에도 우리 전문대학은 학령인구 감소와 산업구조 변화, 지역소멸이라는 무거운 과제 앞에서 해외 인재 유치와 양성을 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 차정인 국가교육위원회 위원장 “아이들의 성장 돕는 수업·평가가 핵심… 국민들과 답 찾겠다”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603682",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "존경하는 국민 여러분, 2027년 정미년(丁未年) 새해가 밝았습니다.여러분의 가정에 건강과 행복이 가득하고, 우리 아이들이 배움의 기쁨을 누리며 저마다의 꿈을 키워 가는 한 해가 되기를 소망합니다.지난해 국가교육위원회는 창의적 학습국가를 목표로 하는 중장기 국가교육발전계획 시안을 국민께 보고드렸습니다. 한 해 동안 본위원회와 전문위원회, 12개 특별위원회에",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[사설] 안개 속의 대학, 먼저 움직여야 산다",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603669",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "정미년 새해가 밝았다.본지는 송년사설에서 K-EDU의 기치를 높이 들자고 했다. AI 시대에도 통하는 교육, 세계가 배우러 오는 교육을 우리 손으로 만들자는 다짐이었다. 새해 첫 사설은 그다음 물음에서 출발하려 한다. 깃발은 들었는데 무슨 수로 갈 것인가.총장들을 만나면 앞이 보이지 않는다는 말을 자주 듣는다. 학령인구 감소도, 재정난도, 널뛰는 정책도 겪",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 노찬용 한국대학법인협의회 회장 “고등교육 지원 국민이 중심돼야”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603642",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "고등교육 지원의 중심은 국민이어야 합니다희망찬 2027년 정미년(丁未年) 새해가 밝았습니다. 교육 가족과 한국대학신문 독자 여러분의 가정에 건강과 행복이 가득하시기를 기원합니다.우리 사립대는 지난 수십 년간 대한민국 고등교육 80%를 담당하며 인재를 양성해 왔고, 대한민국이 세계적인 경제대국으로 성장하는 데 크게 기여해 왔습니다. 대부분의 사립대는 투명하고",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 고혜원 한국직업능력연구원장 “설립 30주년 맞아… 희망과 성취 가득한 한 해 되길”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603640",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "2027년 붉은 양의 해를 맞았습니다. 화합과 번영을 상징하는 양의 해를 맞아서 모두 희망과 성취가 가득한 새해가 되기를 기원합니다.새해를 맞이하면서 구체적으로 다음 사항들을 공유하고자 합니다.첫째, 2027년은 우리 원의 연구 분야인 직업능력개발·평생교육 관련 5개년 정부 계획이 마무리되는 해입니다. 따라서 차기 5개년 계획의 근거를 만드는 중장기 연구를",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 정갑윤 한국교직원공제회 이사장 “자산 100조 원 시대로… 든든한 금융·복지 파트너로 발돋움”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603633",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "존경하는 교육가족 여러분! 2027년 정미년 새해가 밝았습니다.붉은 양의 해인 정미년은 따뜻한 열정과 화합을 의미합니다. 새해에도 여러분의 가정과 일터에 붉은 양의 온기와 풍요로운 결실이 가득하시기를 진심으로 기원합니다.지난 2026년은 변화와 도전이 컸던 한 해였지만, 우리 공제회는 미래 성장을 위한 굵직한 발자취를 남기며 흔들림 없는 도약을 이어갔습니다",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 이동진 한국원격대학협의회 회장 “원격대학, 교육의 새로운 백년지대계 열 것”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603630",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "희망찬 2027년, 정미년(丁未年)의 새 아침이 밝았습니다. 화합과 결실을 상징하는 ‘붉은 양’의 해를 맞아 여러분의 가정에 역동적인 기운과 행운이 가득하기를 기원합니다.반추해 보건대, 20여 년 동안 우리 22개 원격대학(사이버대학)은 교육의 백년지대계 속에서 묵묵히 대한민국 고등평생교육의 새로운 지평을 만들어 왔습니다. 시공간의 제약을 넘어선 혁신적인 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 왕덕양 한국전문대학법인협의회 회장 “새로운 도약과 변화의 시대, 전문대학의 미래를 함께 열어갑시다”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603627",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "희망찬 2027년 새해가 밝았습니다. 새해를 맞아 회원 법인과 대학 구성원 여러분의 가정에 건강과 행복이 가득하시고, 각 법인과 대학에도 발전과 도약의 결실이 함께하기를 진심으로 기원합니다.우리 전문대학은 학령인구 감소와 급격한 산업구조 변화, 인공지능(AI) 등 첨단기술의 발전이라는 시대적 전환기에 직면해 있습니다. 이러한 변화는 우리에게 위기인 동시에 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 김영도 한국전문대학교육협의회 회장 “시대가 요구하는 교육, 전문대학의 새로운 도약 집중”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603625",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "2027년 정미년(丁未年) 새해를 맞아 한국대학신문 독자 여러분과 교육 가족 여러분께 건강과 행복이 가득하시기를 기원합니다.우리 사회가 전문대학을 바라보는 시각이 달라지고 있습니다. 2026학년도 신입생 가운데 50세 이상이 12.1%를 차지했고, 4년제 대학을 졸업한 유턴 입학생도 꾸준히 늘고 있습니다. 외국인 유학생은 5만 명에 육박하고 있으며, 기술 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 정제영 한국교육학술정보원장 “AI 시대, 대학교육을 새롭게 설계하자”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603619",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "정미년 새해가 밝았습니다. 한국대학신문 독자 여러분의 가정과 일터에 건강과 평안이 가득하기를 기원합니다. 무리를 지어 함께 길을 가는 양처럼, 올해는 우리 대학이 지혜를 모아 새로운 길을 열어 가는 한 해가 되기를 바랍니다.생성형 AI가 질문에 답하는 도구였다면, 에이전틱 AI는 스스로 계획을 세우고 과제를 수행하는 단계로 나아가고 있습니다. 이제 대학은 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 장신호 전국교원양성대학교총장협의회 회장 “미래 교사를 기르는 일, 국가교육의 미래를 준비하는 일”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603570",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "2027년 희망찬 새해가 밝았습니다. 지난 한 해 학교 현장의 선생님들, 가정과 지역사회에서 아이들의 가능성을 응원해 주신 모든 분들, 전국 교원양성대학교 구성원 여러분께 깊이 감사드립니다.올해 교원양성대학교에 입학하는 학생들이 처음 교단에 설 무렵에는 서로 다른 언어와 문화적 배경을 지닌 아이들이 한 교실에서 배우고, 지역에 따라 학교 규모와 교육 여건도",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 고영선 한국교육개발원 원장 “정책연구·평가 역량으로 교육개혁과 제도 개선에 최선을 다할 것”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603569",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "한국대학신문 독자 여러분, 2027년 정미년 새해가 밝았습니다. 한국교육개발원 전 직원을 대표해 한국대학신문 독자 여러분께 새해 인사를 올립니다. 새해에도 건강하시고 뜻하시는 일들이 모두 이루어지길 기원합니다.1988년 창간한 한국대학신문은 ‘대학정론 추구, 대학문화 창출, 대학여론 선도’를 목표로 다양한 기획과 날카로운 분석을 통해 우리 사회의 논의를 이",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 김희정 국회 교육위원장 “교육에는 여야 없어… 안전·공정·균등한 기회로 모두의 꿈 키울 것”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603565",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "존경하는 한국대학신문 독자 여러분, 전국의 교육가족 여러분.국회 교육위원장 김희정입니다.2027년 새해, 여러분의 가정과 일터에 건강과 웃음이 가득하시길 바랍니다.지난해 교육 현장에는 어려운 일이 많았습니다. 그 속에서도 교실을 지켜주신 선생님과 교직원 여러분, 아이들 곁을 지켜주신 학부모님께 깊이 감사드립니다.새해 국회 교육위원장으로서 꼭 챙기고 싶은 일",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 이기정 한국대학교육협의회 회장“대전환의 시대, 희망은 결국 ‘사람’… 변화의 흐름을 기회로”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603555",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "정미년(丁未年) 새해가 밝았습니다. 한국대학신문 독자 여러분과 대학 현장의 모든 구성원께 새해 인사를 드립니다. 무리를 지어 함께 길을 찾는 양처럼, 올 한 해 우리 대학들도 서로에게 힘이 되며 함께 나아가기를 기원합니다.지난 한 해 우리 대학들은 학령인구 감소와 재정적 어려움 속에서도 고등교육의 토대를 굳건히 지켜 왔습니다. 저마다의 여건 속에서 해법을 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 김월용 국가평생교육진흥원 원장 “배움으로 세대를 잇고, 지성으로 미래를 열다”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603546",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "희망찬 2027년 정미년(丁未年) 새해가 밝았습니다.배움에는 끝이 없고, 꿈에는 정년이 없습니다. 한 사람의 배움은 삶의 궤적을 바꾸고, 국민의 배움은 국가의 품격과 미래를 결정짓습니다.우리는 지금 인류 문명과 교육 패러다임의 대전환을 마주하고 있습니다. 인공지능은 지식의 생성과 유통의 질서를 근본적으로 바꾸고 있으며, 인간의 수명 연장은 네다섯 세대가 한",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 이하운 한국사학진흥재단 이사장 “사립대학 구조개선 지원 든든히 뒷받침… AI·데이터로 대학의 지속가능한 미래 지원할 것”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603543",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "존경하는 대학 관계자 및 한국대학신문 임직원·애독자 여러분2027년 정미년(丁未年) 붉은 양의 해 새해가 밝았습니다. 대한민국 고등교육의 발전을 위해 헌신하시는 여러분께 깊이 감사드리며, 새해 여러분 모두가 건강하고 행복하시길 기원합니다.지난해 우리 고등교육은 중요한 전환점을 맞았습니다. 미래대응기금이 신설되고 올해 고등교육 예산이 19조 원대로 확대되어 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 정근식 대한민국교육감협의회 회장 “수망상조(守望相助), 연대와 상생의 힘으로 교육의 본질을 지키고 새로운 미래를 열어가겠다”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603520",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "국민 여러분, 그리고 교육가족 여러분, 안녕하십니까. 대한민국교육감협의회 회장 정근식입니다.2027년 희망찬 새해가 밝았습니다. 서로 따뜻한 마음을 나누며 함께 성장하는 한 해가 되기를 바랍니다.지난해 우리 교육은 인공지능의 발전, 학생 수 감소, 그리고 지방교육재정교부금 제도 개편, 행정통합 등 많은 변화와 도전에 직면했습니다. 그중에서도 아이들의 배움과",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 한상욱 전국국공립대학교수회연합회 상임회장 “정미년이 고등교육 혁신의 원년이 되길”",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603513",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "정미년(丁未年) 새해가 밝았습니다. 붉은 양의 기운을 받아 대한민국 고등교육에도 새로운 도약의 한 해가 열리기를 기원합니다.우리나라의 경제 규모는 세계 12위권이며 1인당 GDP 역시 4만 달러를 넘어섰습니다. 그러나 고등교육에 대한 정부 지원은 여전히 OECD 평균에 한참 못 미치는 수준에 머물러 있습니다. 장기화된 재정과 인력 지원 부족으로 국립대학의 ",
+      "feeds": [
+        "한국대학신문"
+      ]
+    },
+    {
+      "title": "정미년 첫 해 오전 7시 47분 서울 하늘에…종일 영하권 강추위[오늘날씨]",
+      "media": "한국대학신문",
+      "link": "https://news.unn.net/news/articleView.html?idxno=603689",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[한국대학신문 박인규 기자] 정미년(丁未年) 새해 첫날인 1일 서울 하늘에는 오전 7시 47분 첫 해가 떠오르겠다. 하늘이 대체로 맑아 수도권에서는 구름 사이로 해돋이를 볼 수 있겠지만, 한파특보 속에 해가 뜬 뒤에도 종일 영하권의 강추위가 이어지겠다.기상청에 따르면 충남서해안과 전라권, 제주도는 해상에서 구름이 들어오고 비나 눈이 내리면서 해돋이를 보기 ",
+      "feeds": [
+        "한국대학신문"
       ]
     }
   ]
