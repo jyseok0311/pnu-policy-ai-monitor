@@ -10,12 +10,12 @@
     "complete": false,
     "live": true,
     "partial": true,
-    "sourceNote": "진행 중 — 2027.01.01부터 2027.01.01까지 1일치 수집 · 관련 기사 10건 (주차 마감 후 본문 생성)",
+    "sourceNote": "진행 중 — 2027.01.01부터 2027.01.01까지 1일치 수집 · 관련 기사 12건 (주차 마감 후 본문 생성)",
     "signal": {
       "crisis": 0,
-      "warning": 10,
-      "total": 10,
-      "trend": "stable"
+      "warning": 8.3,
+      "total": 12,
+      "trend": "falling"
     }
   },
   {
@@ -2237,44 +2237,44 @@
     "weeklyMetrics": [
       {
         "name": "위험신호 비중",
-        "value": "9.6",
+        "value": "9.5",
         "unit": "%",
-        "change": "-1.5%p",
+        "change": "-1.6%p",
         "dir": "down"
       },
       {
         "name": "수집 기사(비교기준)",
-        "value": "1,253",
+        "value": "1,279",
         "unit": "건",
-        "change": "-616건",
+        "change": "-590건",
         "dir": "down"
       },
       {
         "name": "정책/철학 기사",
-        "value": "387",
+        "value": "393",
         "unit": "건",
-        "change": "-72건",
+        "change": "-66건",
         "dir": "down"
       },
       {
         "name": "증강인재교육 기사",
-        "value": "408",
+        "value": "416",
         "unit": "건",
-        "change": "-360건",
+        "change": "-352건",
         "dir": "down"
       },
       {
         "name": "산업 기사",
-        "value": "96",
+        "value": "99",
         "unit": "건",
-        "change": "-59건",
+        "change": "-56건",
         "dir": "down"
       },
       {
         "name": "부울경 연계",
-        "value": "165",
+        "value": "170",
         "unit": "건",
-        "change": "-232건",
+        "change": "-227건",
         "dir": "down"
       },
       {
@@ -2286,7 +2286,7 @@
       },
       {
         "name": "해외 기사 (참고)",
-        "value": "309",
+        "value": "311",
         "unit": "건",
         "change": "신호·지표 미반영 · 별도 항목",
         "dir": "flat"
@@ -2834,10 +2834,10 @@
       "feedNote": "산업통상부 10건 · 과학기술정보통신부 10건 · 행정안전부 10건 · 교육부 10건 · 소프트웨어정책연구소 4건 (최근 14일)"
     },
     "comparable": {
-      "total": 1253,
+      "total": 1279,
       "crisis": 2.2,
-      "warning": 7.4,
-      "risk": 9.6
+      "warning": 7.3,
+      "risk": 9.5
     }
   },
   {
