@@ -4,17 +4,17 @@
     "label": "2027.01.08 (Week 1)",
     "date": "2027-01-08",
     "range": "2027.01.01~2027.01.08",
-    "tier": 3,
-    "tierName": "경계",
-    "state": "Warning",
+    "tier": 2,
+    "tierName": "주의",
+    "state": "Watch",
     "complete": false,
     "live": true,
     "partial": true,
-    "sourceNote": "진행 중 — 2027.01.01부터 2027.01.02까지 2일치 수집 · 관련 기사 76건 (주차 마감 후 본문 생성)",
+    "sourceNote": "진행 중 — 2027.01.01부터 2027.01.02까지 2일치 수집 · 관련 기사 78건 (주차 마감 후 본문 생성)",
     "signal": {
       "crisis": 2.6,
-      "warning": 3.9,
-      "total": 76,
+      "warning": 3.8,
+      "total": 78,
       "trend": "falling"
     }
   },
@@ -35,7 +35,7 @@
       "crisis": 1.6,
       "warning": 5.4,
       "total": 1861,
-      "trend": "falling"
+      "trend": "stable"
     },
     "map": {
       "levels": {
@@ -2237,30 +2237,30 @@
     "weeklyMetrics": [
       {
         "name": "위험신호 비중",
-        "value": "9.7",
+        "value": "10",
         "unit": "%",
-        "change": "-1.4%p",
+        "change": "-1.1%p",
         "dir": "down"
       },
       {
         "name": "수집 기사(비교기준)",
-        "value": "1,342",
+        "value": "1,350",
         "unit": "건",
-        "change": "-527건",
+        "change": "-519건",
         "dir": "down"
       },
       {
         "name": "정책/철학 기사",
-        "value": "406",
+        "value": "411",
         "unit": "건",
-        "change": "-53건",
+        "change": "-48건",
         "dir": "down"
       },
       {
         "name": "증강인재교육 기사",
-        "value": "441",
+        "value": "443",
         "unit": "건",
-        "change": "-327건",
+        "change": "-325건",
         "dir": "down"
       },
       {
@@ -2286,17 +2286,17 @@
       },
       {
         "name": "해외 기사 (참고)",
-        "value": "316",
+        "value": "317",
         "unit": "건",
         "change": "신호·지표 미반영 · 별도 항목",
         "dir": "flat"
       },
       {
         "name": "추세",
-        "value": "falling",
+        "value": "stable",
         "unit": "",
         "change": "전주 11.1%",
-        "dir": "down"
+        "dir": "flat"
       }
     ],
     "kpis": [
@@ -2834,10 +2834,10 @@
       "feedNote": "산업통상부 10건 · 과학기술정보통신부 10건 · 행정안전부 10건 · 교육부 10건 · 소프트웨어정책연구소 4건 (최근 14일)"
     },
     "comparable": {
-      "total": 1342,
-      "crisis": 2.2,
-      "warning": 7.5,
-      "risk": 9.7
+      "total": 1350,
+      "crisis": 2.4,
+      "warning": 7.6,
+      "risk": 10
     }
   },
   {
