@@ -1,24 +1,24 @@
 {
-  "collectedAt": "2027-01-02T02:24:55.195Z",
+  "collectedAt": "2027-01-02T08:54:39.342Z",
   "window": "2027-01-01 ~ (진행 중)",
   "from": "2027-01-01",
   "to": null,
-  "total": 291,
+  "total": 368,
   "signal": {
     "crisis": 1.4,
-    "warning": 2.1,
-    "watch": 6.9
+    "warning": 2.7,
+    "watch": 6.8
   },
   "byField": {
-    "정책/철학": 83,
-    "융합연구": 27,
-    "증강인재교육": 54,
-    "적응형행정": 19,
-    "기타": 102
+    "정책/철학": 108,
+    "융합연구": 34,
+    "증강인재교육": 66,
+    "적응형행정": 24,
+    "기타": 128
   },
   "byRegion": {
-    "국내": 193,
-    "해외": 98
+    "국내": 255,
+    "해외": 113
   },
   "byUniv": {
     "부산대": 5,
@@ -26,203 +26,203 @@
     "전남대": 0,
     "전북대": 2,
     "충남대": 4,
-    "충북대": 0,
+    "충북대": 1,
     "강원대": 0,
     "경상국립대": 0,
-    "제주대": 0,
-    "서울대": 13
+    "제주대": 1,
+    "서울대": 15
   },
   "feeds": [
     {
       "feed": "구글뉴스:거점국립대",
-      "수신": 49,
-      "신규": 47,
+      "수신": 13,
+      "신규": 13,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:국립대 통합",
-      "수신": 30,
-      "신규": 25,
+      "수신": 10,
+      "신규": 8,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:글로컬대학",
-      "수신": 44,
-      "신규": 42,
+      "수신": 14,
+      "신규": 13,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:RISE 지역혁신중심 대학지원",
-      "수신": 19,
-      "신규": 18,
+      "수신": 4,
+      "신규": 4,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 정원 감축",
-      "수신": 3,
-      "신규": 3,
+      "수신": 1,
+      "신규": 1,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 등록금",
-      "수신": 84,
-      "신규": 73,
+      "수신": 51,
+      "신규": 42,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 생성형 AI",
-      "수신": 51,
-      "신규": 49,
+      "수신": 53,
+      "신규": 51,
       "상태": "ok"
     },
     {
       "feed": "구글뉴스:대학 구조개혁",
+      "수신": 4,
+      "신규": 2,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:부산대학교",
+      "수신": 36,
+      "신규": 33,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:대학 행정 AI",
+      "수신": 33,
+      "신규": 32,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:대학 학사행정 시스템",
+      "수신": 7,
+      "신규": 4,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:공공부문 생성형 AI",
+      "수신": 15,
+      "신규": 15,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:공공기관 AI 행정혁신",
+      "수신": 58,
+      "신규": 52,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:생성형 AI 업무 도입",
+      "수신": 38,
+      "신규": 30,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:AI중심대학",
+      "수신": 54,
+      "신규": 49,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:AX대학원",
+      "수신": 8,
+      "신규": 4,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:AI대학원 선정",
+      "수신": 7,
+      "신규": 4,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:SW중심대학",
+      "수신": 7,
+      "신규": 3,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:첨단분야 혁신융합대학",
+      "수신": 2,
+      "신규": 2,
+      "상태": "ok"
+    },
+    {
+      "feed": "구글뉴스:첨단전략산업 특성화대학원",
+      "수신": 1,
+      "신규": 0,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:higher education policy reform",
+      "수신": 59,
+      "신규": 58,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:university funding cuts government",
+      "수신": 15,
+      "신규": 14,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:national university merger",
+      "수신": 6,
+      "신규": 6,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:university tuition free policy",
+      "수신": 28,
+      "신규": 28,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:generative AI university policy",
+      "수신": 12,
+      "신규": 10,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:declining student enrollment university",
+      "수신": 37,
+      "신규": 33,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:regional university revitalization",
+      "수신": 5,
+      "신규": 5,
+      "상태": "ok"
+    },
+    {
+      "feed": "해외:university world rankings policy",
       "수신": 13,
       "신규": 11,
       "상태": "ok"
     },
     {
-      "feed": "구글뉴스:부산대학교",
-      "수신": 54,
-      "신규": 52,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:대학 행정 AI",
-      "수신": 45,
-      "신규": 35,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:대학 학사행정 시스템",
-      "수신": 14,
-      "신규": 11,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:공공부문 생성형 AI",
-      "수신": 49,
-      "신규": 49,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:공공기관 AI 행정혁신",
-      "수신": 65,
-      "신규": 63,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:생성형 AI 업무 도입",
-      "수신": 48,
-      "신규": 43,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:AI중심대학",
-      "수신": 51,
-      "신규": 44,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:AX대학원",
-      "수신": 16,
-      "신규": 12,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:AI대학원 선정",
-      "수신": 19,
-      "신규": 13,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:SW중심대학",
-      "수신": 19,
-      "신규": 8,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:첨단분야 혁신융합대학",
-      "수신": 7,
-      "신규": 7,
-      "상태": "ok"
-    },
-    {
-      "feed": "구글뉴스:첨단전략산업 특성화대학원",
-      "수신": 6,
-      "신규": 1,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:higher education policy reform",
-      "수신": 62,
-      "신규": 62,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:university funding cuts government",
-      "수신": 35,
-      "신규": 33,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:national university merger",
-      "수신": 10,
-      "신규": 10,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:university tuition free policy",
-      "수신": 41,
-      "신규": 40,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:generative AI university policy",
-      "수신": 21,
-      "신규": 18,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:declining student enrollment university",
-      "수신": 54,
-      "신규": 50,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:regional university revitalization",
-      "수신": 9,
-      "신규": 8,
-      "상태": "ok"
-    },
-    {
-      "feed": "해외:university world rankings policy",
-      "수신": 24,
-      "신규": 22,
-      "상태": "ok"
-    },
-    {
       "feed": "한국대학신문",
       "수신": 50,
-      "신규": 40,
+      "신규": 41,
       "상태": "ok"
     },
     {
       "feed": "교수신문",
       "수신": 50,
-      "신규": 48,
+      "신규": 50,
       "상태": "ok"
     },
     {
       "feed": "베리타스알파",
       "수신": 50,
-      "신규": 48,
+      "신규": 50,
       "상태": "ok"
     },
     {
       "feed": "대학지(유니프레스)",
-      "수신": 15,
-      "신규": 15,
+      "수신": 8,
+      "신규": 8,
       "상태": "ok (RSS 실패 → 구글 뉴스 site:unipress.co.kr 우회: fetch failed)"
     }
   ],
@@ -469,10 +469,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "대한기계학회 제71대 회장에 안동규 조선대 교수 취임",
       "media": "기계신문",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QVjU1NFg2RVRQeU1ZNzJ5R1lBSE96OEJvcHY2MFdNT2t0WU5YUDU4T1Y2SF81NDdHeXF1RzhsME5vSzFVQlEwU05IcXY4c1d0ZGw5TGlmSWRpRmYta1BiWnlKREFSUQ?oc=5",
-      "region": "domestic",
       "date": "2027-01-02",
       "field": "기타",
       "group": "기타",
@@ -484,10 +484,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "경북도 새해맞이 타종행사 열고 AI 중심 행정 대전환 선언…2027년 미래 도약 청사진 제시",
       "media": "경상매일신문",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwOHgxODVQNXVEOGpOaV9UT08weXhfZDFuWFFXVnUxMUV1aWNJcXVGay1YMHVQZUVlYmlHM2IzeUh5OEozMVpDRzQxR2dfSGg3RFhnZXBqN3d5NUQxbUhZ?oc=5",
-      "region": "domestic",
       "date": "2027-01-02",
       "field": "기타",
       "group": "기타",
@@ -499,10 +499,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "India’s education reforms need stronger implementation, focus on AI, skills and learning outcomes",
       "media": "The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTDdxQzRrQkwycmJ4MFY5ekFIazJ6QXZGUXFjVGtkQXZZMWdCaGZPc19Fa3lONk16bzZpNU1jWjhGWFV3dWNOVENWbE1kU2FENV91akhpeGxCek9yRXF3bGd4ZVkyLXRQTDRXX1Z3RjhVUnVtZmpoNmgtZFhSMnhIV1VOYUZzMFJKdEZtZVRWdHZleDhvZU5KWlJyZnktY1R6ZFFyYzdaZUdvMG14cldtVmV6NlozOEhhWnpFSXFPaUxqR29qMXFxUUtHVUV1czFRV1k0SHBKaUdKa2R3QUdTN0I4SmxqWUVQdjFzVtIB-gFBVV95cUxQTGNORnhZVUJjQ19Rcm9LVlYzX1NXeFVra0UxN1RpdlJGUGVub0w0MHI1bDF2eHp1STJQNXBRU1gxRC1hXzNWcFotRGpOTzBZZ1o2bm5IRWloek5OcWctRFV5a1UwMnpSSDBlRXEwZWoxdkZSYzF5aXFMQTl1ck5uR1o1eU1KZmxBaDFYbkgwZzZZaFNyY3hOTTFrX3ozUDhCdGNYakZrSU1GSkl3ZWt0NjFuTS1VNGx4akpjeWM0SDhDTkhmU0tlWUxWbU5zOHBVeFd5XzlXUWlXTUVLLUl6UUQtMHo1MkhMU2xvTVMzNFJOcmdoU01VM1ln?oc=5",
-      "region": "overseas",
       "date": "2027-01-02",
       "field": "증강인재교육",
       "group": "교육",
@@ -516,10 +516,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "‘Don’t Look at Us’: Schools Are Grappling With AI Policies. Nobody Has It Figured Out",
       "media": "The Good Men Project",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTkdIanZPU2JDVXNqdjZjeVQtWXRaN0NabU84R3ZYSXMtVUFWa2Q4MEtTQW1lOEVXZFVIYkNQbTJIYlJDaF9zcnlpeG85bmxuaU1aQV91a3NvQUFzckFZTEtLdFJGSWY5MlNiQnNwRmExSHZLUjhRR3AxWDktTzJOQlhRNHd1dERqYWIyWUVrc2h1OFZ3NUlaY3VuOTNYVkJmRFk4TTRRYWlUMHlIbEszMjkxT3BYSnZVWUVwNlRfUVRWbUE?oc=5",
-      "region": "overseas",
       "date": "2027-01-02",
       "field": "기타",
       "group": "기타",
@@ -531,10 +531,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Delhi University targets a place among the world’s top 200 universities",
       "media": "NYOOOZ",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGJjNFhWOUF2RVM2Y1RDN2QwY2o5MjIxNl80SzdndWhFcFBYZkhjcnVEZXVFdlVXR2ZicUxYdUdqLVFYVWVzNWlpTTRfazY0SEFNd0lPOEtOQVhGX3FaMlowZGdacTNsSk1zXzFrUnA3T1ZlTVdaVnY4TEkxUnEwQV9iaXluaHljd2Q1OTZieHkwV2ttZGc?oc=5",
-      "region": "overseas",
       "date": "2027-01-02",
       "field": "기타",
       "group": "기타",
@@ -543,6 +543,652 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGJjNFhWOUF2RVM2Y1RDN2QwY2o5MjIxNl80SzdndWhFcFBYZkhjcnVEZXVFdlVXR2ZicUxYdUdqLVFYVWVzNWlpTTRfazY0SEFNd0lPOEtOQVhGX3FaMlowZGdacTNsSk1zXzFrUn",
       "feeds": [
         "해외:university world rankings policy"
+      ]
+    },
+    {
+      "title": "영남권 거점국립대, 기숙사비에 서울 왕복 차비 더하면?",
+      "media": "교육을 비추다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oZWxJZHVTa3hQX0lWRVpVdGJYN1A2VzVUZkd4SGpaNGd2OGMtbDlzS1NKMGNuNmM5Nk1GMTVMM2hWRGRzUDVaSm9ncHptWU1BbC1DZzRoOW5PM2tCQ0dCbVZYNVVBUQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oZWxJZHVTa3hQX0lWRVpVdGJYN1A2VzVUZkd4SGpaNGd2OGMtbDlzS1NKMGNuNmM5Nk1GMTVMM2hWRGRzUDVaSm9ncHptWU1BbC1DZzRoOW5PM2tCQ0dCbVZYNVVBUQ?oc=5\" targe",
+      "feeds": [
+        "구글뉴스:거점국립대",
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "[놓치면 손해] 2027 지방 국립대 29곳 등록금 전액 지원…우리 대학도 받을 수 있나",
+      "media": "강릉뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92bC1uSlhQRjdTOHJqTG4tUGRPaGc0bUoxSUhFMXltdFJFSDA5Z2lUaHBIejhCRWRIbFhoeVNobF9tM3gySEVES0h0bUktOFo0eWI4ZlViQ3JXeHVoM2loRWVlY1VEM2RUME05Ri1FVQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE92bC1uSlhQRjdTOHJqTG4tUGRPaGc0bUoxSUhFMXltdFJFSDA5Z2lUaHBIejhCRWRIbFhoeVNobF9tM3gySEVES0h0bUktOFo0eWI4ZlViQ3JXeHVoM2loRWVlY1VEM2RUME05Ri1FVQ",
+      "feeds": [
+        "구글뉴스:국립대 통합",
+        "구글뉴스:대학 등록금",
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "[기획분석] 학내 반대 속에 공주대 통합안 냈지만…불발 시 불이익은",
+      "media": "이세종경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BYk14eUFQNndnZ3ZxVE01dWdkV0FzUkVwY01fRGpmZEoyVUZYQy1QYVNlOTdCU2ZOZFVPWVo0eFRnbHFuR2NWd3ZWdTFaZU1lMGpQSGgwRVRNTmNDT2drSlFWd2M4RjJqRHBEYg?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "crisis",
+      "why": "불발",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9BYk14eUFQNndnZ3ZxVE01dWdkV0FzUkVwY01fRGpmZEoyVUZYQy1QYVNlOTdCU2ZOZFVPWVo0eFRnbHFuR2NWd3ZWdTFaZU1lMGpQSGgwRVRNTmNDT2drSlFWd2M4RjJqRHBEYg?oc=",
+      "feeds": [
+        "구글뉴스:글로컬대학"
+      ]
+    },
+    {
+      "title": "인천대, 수도권 해양교육 거점 학교로 해수부 시범사업에 선정",
+      "media": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDNVUlhMQ3gxZU0yTXN3b0lYelJVS2JZY0czMEYzeVlCNjBiRWp5b0VHVzJBLWxWVGJ4SWthUEJQYmF5bjlEWTVnZ09OMXJkZzJyS21YV3BzWFNyU0R4Snl1VENUaGJnRjJnX3UyR1VOZUpTczEweDU2ckJWdXh1VDNNM3c?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDNVUlhMQ3gxZU0yTXN3b0lYelJVS2JZY0czMEYzeVlCNjBiRWp5b0VHVzJBLWxWVGJ4SWthUEJQYmF5bjlEWTVnZ09OMXJkZzJyS21YV3BzWFNyU0R4Snl1VENUaGJnRjJnX3UyR1",
+      "feeds": [
+        "구글뉴스:RISE 지역혁신중심 대학지원"
+      ]
+    },
+    {
+      "title": "2027학년도 대학 등록금 인상 상한 2.84% 확정",
+      "media": "한국공공정책신문",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBBd2hQWkpmdkQ2dVpRVXBCdDNTYXdsN1FiUVAtOUdJQTBXLUx3ekwybjktWF9sdkRGYVlmYklwTktXZk5P?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTFBBd2hQWkpmdkQ2dVpRVXBCdDNTYXdsN1FiUVAtOUdJQTBXLUx3ekwybjktWF9sdkRGYVlmYklwTktXZk5P?oc=5\" target=\"_blank\">2027학년도 대학 등록금 인상 상한 2.84% 확정</a> <",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "교육훈련부는 대학들에게 등록금 및 등록금 인상 계획을 재검토해 줄 것을 요청했습니다.",
+      "media": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0pETE5NNnk2RzZqUEotN2QzVUh6VGpLd04yX3ZTTjFEc3F2R3hWSHpHcVRuT1l0clBIaDR5QWV4bkl3NmxNUl9KaDhRcVNnTm1abmx3MXRHeHpGakRPR1NPTmhnQjh0RFNZcXhwejY1T043Z21OcGMtQU1kbjRBZDU1cUpRbGFjZ0lEN2wzNVdIUnJPblE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "watch",
+      "why": "검토",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0pETE5NNnk2RzZqUEotN2QzVUh6VGpLd04yX3ZTTjFEc3F2R3hWSHpHcVRuT1l0clBIaDR5QWV4bkl3NmxNUl9KaDhRcVNnTm1abmx3MXRHeHpGakRPR1NPTmhnQjh0RFNZcXhwej",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "제주대 정시 848명 선발…지역의사전형 8명 첫 모집",
+      "media": "제주매일",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZeFU0Nm9mOHo5cVQ2MGFseC11OHFIa3g0ZWN5SnVCWTZCR2E5QXVYZ2dMb1UtNloxeFVxUDgtUUpweE1UY3VaSmlNTnIxT0RwZU1qcUI0aC1aTGkyRDZGcVc4QURneFRpTlZVYg?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "제주대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZeFU0Nm9mOHo5cVQ2MGFseC11OHFIa3g0ZWN5SnVCWTZCR2E5QXVYZ2dMb1UtNloxeFVxUDgtUUpweE1UY3VaSmlNTnIxT0RwZU1qcUI0aC1aTGkyRDZGcVc4QURneFRpTlZVYg?oc=",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "[놓치면 손해] 2027 국가장학금 1차 신청 1월 7일 마감…놓치면 어떻게 되나",
+      "media": "강릉뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNlhhd0ZzdnduYmkza3hNTEhVMVpZQXNkalphSmhmVkVyQWt5SkJQa3ZIY01Qby1CRS1ZLU05U2cwWmFwdTBFYk9lNWNHRFRhUV9ONjFsdGJMX3V0V0YxV0lmbmpYUXNrbFdTbmhPRQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNlhhd0ZzdnduYmkza3hNTEhVMVpZQXNkalphSmhmVkVyQWt5SkJQa3ZIY01Qby1CRS1ZLU05U2cwWmFwdTBFYk9lNWNHRFRhUV9ONjFsdGJMX3V0V0YxV0lmbmpYUXNrbFdTbmhPRQ",
+      "feeds": [
+        "구글뉴스:대학 등록금",
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "하노이 국립대학교 의약학 대학의 2027년 예상 등록금",
+      "media": "Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUNGYi1YTEE2NkZQdXRjUVFGQkRSRTlKaFoxNUVQUVExRjZmcElodFN3ZnMzYUlKaE5xSllQU0VlNUkxSWI4d3BzNm9SVmdnX0hoZ0xxZ1hQLThFNnQzeGRIOXVMaHpoTlFJdXg0VXcwYWdNNEZ3NXo3bTZNaHFoS3ZjUWozb1c5aVRjNy1XUFpkZU5WRUtSX3dXVGRNZnpGa3RHMmFhS2duNWVfbjJ6cWliaGYweFVN?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUNGYi1YTEE2NkZQdXRjUVFGQkRSRTlKaFoxNUVQUVExRjZmcElodFN3ZnMzYUlKaE5xSllQU0VlNUkxSWI4d3BzNm9SVmdnX0hoZ0xxZ1hQLThFNnQzeGRIOXVMaHpoTlFJdXg0VX",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "소셜앤비즈 윤성임 대표, 국제로타리 3650지구 '개인 AI 에이전트' 특강 성료…말로 시키는 AI 비서",
+      "media": "파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zREUtZ2I2R2RnaVByaTNlSlF2RmM3X1A0aGJCQ21lSXBrU0RhWGhtMWh4cXB5azM4cXVFLXVBQUZLZnlUbWRHNXhJR3VjVUFrMFdhSFRoNG4xUkFlWnZ5RmJ4cjhTTVg2cnZn?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE4zREUtZ2I2R2RnaVByaTNlSlF2RmM3X1A0aGJCQ21lSXBrU0RhWGhtMWh4cXB5azM4cXVFLXVBQUZLZnlUbWRHNXhJR3VjVUFrMFdhSFRoNG4xUkFlWnZ5RmJ4cjhTTVg2cnZn?oc=5\"",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "[사회복지, ESG로 진화하다] 청렴문화, 작은 실천이 만든다",
+      "media": "한국강사신문",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBER3VxNU5jeDlBRVl2RWtJQWNsdEJtMDJqVmkwNHNkcWlLRFFieTZId2JUV2JPT2RkU0s4VUoxYmE3TVFWMVAyWTNVMEhLLXp4Z2FBajEtblpGbWdxdnBDS3VWNmowSkdvY3NXbVFyYUk?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBER3VxNU5jeDlBRVl2RWtJQWNsdEJtMDJqVmkwNHNkcWlLRFFieTZId2JUV2JPT2RkU0s4VUoxYmE3TVFWMVAyWTNVMEhLLXp4Z2FBajEtblpGbWdxdnBDS3VWNmowSkdvY3NXbVFyYU",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "한국 조선·해양산업의 큰 별 지다…신동식 한국해사기술 회장 별세",
+      "media": "해사신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZEduQ0lVR0xKSVNuUUhiTnJtUXdaWVNRMXh0MHJSbXJYZXcyMTQ3bWdtMDVCNHNKemthRDdHWGtHV2R2OTdLckpRanlncmlqQzBKbkhZb2dEWVdUbllKdjRxNmxNRTdUOEt3?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "융합연구",
+      "group": "교육",
+      "local": true,
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZEduQ0lVR0xKSVNuUUhiTnJtUXdaWVNRMXh0MHJSbXJYZXcyMTQ3bWdtMDVCNHNKemthRDdHWGtHV2R2OTdLckpRanlncmlqQzBKbkhZb2dEWVdUbllKdjRxNmxNRTdUOEt3?oc=5\"",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "부산 감천항 벌크선서 30대 항운노조원 7~8m 추락…의식 혼미",
+      "media": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTzhDZVlpZk1WbFFqSno0MEhpcEY0Z2RTMjZRNElQdkZMUC1hZkNFR3R0a2g4dWVZdFoyczJyQS1aSDY0d2lxVzNqV3h1SjJQXzhaQ1Z4TlJoaHY4VEM0?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "local": true,
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTzhDZVlpZk1WbFFqSno0MEhpcEY0Z2RTMjZRNElQdkZMUC1hZkNFR3R0a2g4dWVZdFoyczJyQS1aSDY0d2lxVzNqV3h1SjJQXzhaQ1Z4TlJoaHY4VEM0?oc=5\" target=\"_blank\"",
+      "feeds": [
+        "구글뉴스:부산대학교"
+      ]
+    },
+    {
+      "title": "경북도, 2027년 ‘AI·민생·세계화’ 기치… ‘희망찬 경북(HOPES)’ 본격 시동",
+      "media": "이로운넷",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tMUJYcDdBU25TLWY3QlRMbWhuNEh1RzBMQVVoYkVGOUdQemRZaFg3bHI2SkNJdFh2THA4N2pESXNxRkZrbFZQdEtUaW5mOUM2NkRuZmV1bWZOcWpnVTEtV0UzZDljd2M?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tMUJYcDdBU25TLWY3QlRMbWhuNEh1RzBMQVVoYkVGOUdQemRZaFg3bHI2SkNJdFh2THA4N2pESXNxRkZrbFZQdEtUaW5mOUM2NkRuZmV1bWZOcWpnVTEtV0UzZDljd2M?oc=5\" targ",
+      "feeds": [
+        "구글뉴스:대학 행정 AI"
+      ]
+    },
+    {
+      "title": "대구공업대, 학습자별 맞춤교육 강화 방안 모색",
+      "media": "경북신문",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jTHc3N2Z6SFFhdDhlN2RibVZ2S3pJM3EtQ0g4MFgxX29MSEptS2FmeUloMEF4NkhFUFV4eFFNTUFjdWtUYV90Rm1jR1NvdWhkaVpsS1MxSm4?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jTHc3N2Z6SFFhdDhlN2RibVZ2S3pJM3EtQ0g4MFgxX29MSEptS2FmeUloMEF4NkhFUFV4eFFNTUFjdWtUYV90Rm1jR1NvdWhkaVpsS1MxSm4?oc=5\" target=\"_blank\">대구공업대, 학",
+      "feeds": [
+        "구글뉴스:대학 행정 AI"
+      ]
+    },
+    {
+      "title": "2027년 정보보호 공시 확대, 보안 수요 커지는데... 인력 공백·경력 편중 해법은?",
+      "media": "보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKakkxYWl1U2l2ZWtveENiZkttU2FmZmZXTTFfMDlWS0NqV2gzVkNkVlpMZVozX2x4aFB5YW9nQ3R2LVJSNmR2bXZreklVaDdlWWFmNXhob1ZSdFJ5ektoMThwaGxXVTU4Ymhv?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBKakkxYWl1U2l2ZWtveENiZkttU2FmZmZXTTFfMDlWS0NqV2gzVkNkVlpMZVozX2x4aFB5YW9nQ3R2LVJSNmR2bXZreklVaDdlWWFmNXhob1ZSdFJ5ektoMThwaGxXVTU4Ymhv?oc=5\"",
+      "feeds": [
+        "구글뉴스:공공부문 생성형 AI"
+      ]
+    },
+    {
+      "title": "[직썰 2027 전망] 보안 투자 확대에 AI 특수까지…정보보호업계 성장 기대",
+      "media": "직썰",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsRDZJSFc4MlJvQmQ1WTZkeW5DT1BfVmk4Wk5mR083YzI5Q3NmT1VGTzhkOXU0ZHdIbHBiWVVTLW9mZml0UFN4RkhPSk8yODlMS3duUU1lRGJManBaQ2o5bW1ZSXVSQkYy0gFsQVVfeXFMT3RKQ1dFUF9pMnFEd0VNdWgxSXJVZHhjYzhFbzU4b2VhcVFoQzZRSUxBYVZ0VVNVbk9YeFppcWt3WTEzZHY3Sk5KWWMzcnowaWpZelUxMDFURWJscFFiaFh1WjY1S2hnVm5LamZh?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsRDZJSFc4MlJvQmQ1WTZkeW5DT1BfVmk4Wk5mR083YzI5Q3NmT1VGTzhkOXU0ZHdIbHBiWVVTLW9mZml0UFN4RkhPSk8yODlMS3duUU1lRGJManBaQ2o5bW1ZSXVSQkYy0gFsQVVfeX",
+      "feeds": [
+        "구글뉴스:공공부문 생성형 AI"
+      ]
+    },
+    {
+      "title": "카카오, 그룹 AI·기술윤리 보고서 발간…“새 AI윤리 원칙 마련”",
+      "media": "IT비즈뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YdTJRWVlFWGNaRS1nT2UxYVZqTGVrV0Jod1F5X0RJd0duNkJGeG5DVVNTLU5CNnVCWUJMWnl2YjZ1RHpuTFdhMjN3QURrSGRNUXA3bzdWT0h5YmdDR1RxcmNBR3BvbTZmRVV2ag?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1YdTJRWVlFWGNaRS1nT2UxYVZqTGVrV0Jod1F5X0RJd0duNkJGeG5DVVNTLU5CNnVCWUJMWnl2YjZ1RHpuTFdhMjN3QURrSGRNUXA3bzdWT0h5YmdDR1RxcmNBR3BvbTZmRVV2ag?oc=",
+      "feeds": [
+        "구글뉴스:공공부문 생성형 AI"
+      ]
+    },
+    {
+      "title": "정부, 공공기관 140곳 이전 고시",
+      "media": "광역행정신문",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tWHlHbHAxaEUwWHlnUkhBQWtIMFB0WVhrS0xaNC1hWm1nM3dfc1IyUlFWSGFlNF9YcnNqQmZIVnFiNG1S?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE1tWHlHbHAxaEUwWHlnUkhBQWtIMFB0WVhrS0xaNC1hWm1nM3dfc1IyUlFWSGFlNF9YcnNqQmZIVnFiNG1S?oc=5\" target=\"_blank\">정부, 공공기관 140곳 이전 고시</a> <font color",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "[2027 신년사] 정용래 대전 유성구청장 “유성의 혁신은 세계로 향하고, 성장의 결실은 구민의 행복으로”",
+      "media": "천지일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43NjBOcHZTQVRvT25DelVlSHVqejd2UWJHbWsxVFR1X2JOZk4zUUoxY2o2Qnl6ODU0eGRkc25IMEcteVYtd2QzSHBZMzJRZVBBMUQ2UnZwT3RMZ0FwaDNjaHE5dzUzYTJpdGc?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE43NjBOcHZTQVRvT25DelVlSHVqejd2UWJHbWsxVFR1X2JOZk4zUUoxY2o2Qnl6ODU0eGRkc25IMEcteVYtd2QzSHBZMzJRZVBBMUQ2UnZwT3RMZ0FwaDNjaHE5dzUzYTJpdGc?oc=5\" ",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "백남종 서울대병원장 “지역완결형 필수의료 구축·AI 의료혁신 선도”",
+      "media": "메디칼업저버",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZ1VBZUR5SWdtbTN0cFhEeFB0YU1CSWNTc2FXYjdKZm16M2hlU3Z4ckk3cmFFNEpBLVdIR3Z5MWUtcnQ1RlRsc0tGOFM4NDV2NGhhaWh3MWMydnpyRU1BcXducFZwbHNENko4?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "서울대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZ1VBZUR5SWdtbTN0cFhEeFB0YU1CSWNTc2FXYjdKZm16M2hlU3Z4ckk3cmFFNEpBLVdIR3Z5MWUtcnQ1RlRsc0tGOFM4NDV2NGhhaWh3MWMydnpyRU1BcXducFZwbHNENko4?oc=5\"",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "최현덕 남양주시장 “2027년, ‘AI 경제 대전환 원년’…시민이 주인인 자족도시 완성”",
+      "media": "경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYWNGOHJ5WDl3dEUyaUowOXozWmlfM0FSUExjWDRxSWlGT1pEMWdNSGZmMFFaNm1HbDV3Y3dxX1V4UXhVWTRpdFRiRzBIYm5jM2lXNmtfOVl3cUE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PYWNGOHJ5WDl3dEUyaUowOXozWmlfM0FSUExjWDRxSWlGT1pEMWdNSGZmMFFaNm1HbDV3Y3dxX1V4UXhVWTRpdFRiRzBIYm5jM2lXNmtfOVl3cUE?oc=5\" target=\"_blank\">최현덕 ",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "위대한 50년의 성취, 새로운 50년의 약속",
+      "media": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zWTQteldMNmFYWTNsSGtrT0Q0d1Z2ZnNsano2WXVMRVVzcU1pY0pyNjR2QzNZVVdtUnNBVmNrRTRlRjZuTlZfSndCVTQyTGpkWkE2Q24zWHpMaUxuT2JhandTN2o?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zWTQteldMNmFYWTNsSGtrT0Q0d1Z2ZnNsano2WXVMRVVzcU1pY0pyNjR2QzNZVVdtUnNBVmNrRTRlRjZuTlZfSndCVTQyTGpkWkE2Q24zWHpMaUxuT2JhandTN2o?oc=5\" target=\"",
+      "feeds": [
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "[2027 AI분업 원년(1)] AI가 일터를 지배해도 인간의 4가지 역할은 부상한다",
+      "media": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBweWZGeTAzbjIwcGwweEN2SGVDd2lyREsxeU9yYnpjd0s3RjNyQ05iZ0JDMk9abjVaNlctQTlOa21nX0tOMmJwZEMxeEZmM3R1WHhnNlBLMWFPX3d0T2c?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBweWZGeTAzbjIwcGwweEN2SGVDd2lyREsxeU9yYnpjd0s3RjNyQ05iZ0JDMk9abjVaNlctQTlOa21nX0tOMmJwZEMxeEZmM3R1WHhnNlBLMWFPX3d0T2c?oc=5\" target=\"_blank\">",
+      "feeds": [
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "\"日, AI 교육수요 폭발\"…팀스파르타, 수주액 '껑충'",
+      "media": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HSnNFa0xHMzN6c1gxVWlaa2tNMlZITjBycDRvSE1VZFc1Q1pmNnFUdEJFZ3U3UWpBLTUzaTYxTFpWZUFqQmhId0pUWEk0S3BRc0tLWHBiT2ZjX0dNM09SZtIBeEFVX3lxTE5xem5WTTBUeC1mSU41c3VvM29iYWJOd3Ywb1hqY09jaVJKYzRIeFBRTFp0dGdZZC1ldXlVZ1pHMGJlZUgyQzhLWFNxTld4S21YOTl2dnlmVHJJRjRfOFpHRmQ1MGVZQ2FQLTMtXzJ1aDBuT3RjTHhFVQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HSnNFa0xHMzN6c1gxVWlaa2tNMlZITjBycDRvSE1VZFc1Q1pmNnFUdEJFZ3U3UWpBLTUzaTYxTFpWZUFqQmhId0pUWEk0S3BRc0tLWHBiT2ZjX0dNM09SZtIBeEFVX3lxTE5xem5WTT",
+      "feeds": [
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "일자리부터 로봇까지...AI, 2027년 산업 지형 바꾸나",
+      "media": "초이스경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWalk0LVVEV2dtckh5VWFvZ2VKNzV0aFBVYTZ5eUx0ODRxd3FkNWlBeFdwWlN2Zl80dWFLYnZnYkRuNDhYZ3QtQW5FOUJpWnR2d0psZDJMWk93czNwdGVJZ2FmYmp6LXhVY05yYmFRQ1jSAXNBVV95cUxOazdqTmk4eVR3ME9SdXFvdzl3SWZtbWQxcFlraW82SEVWTkZNYzNBRHVzLXZZNHAxMFE3T0NaNkwtMVFvOFlob1ZUdU0tVE5wY2VBS3JYSGp4MTlGT2Vod0EyYnUwcGtCWW94dGFiVGhQSVRN?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBWalk0LVVEV2dtckh5VWFvZ2VKNzV0aFBVYTZ5eUx0ODRxd3FkNWlBeFdwWlN2Zl80dWFLYnZnYkRuNDhYZ3QtQW5FOUJpWnR2d0psZDJMWk93czNwdGVJZ2FmYmp6LXhVY05yYmFRQ1",
+      "feeds": [
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "[2027정시] AI중심대학 18개교 수시이월.. 주요 48개 모집단위 879명서 1071명으로",
+      "media": "한입신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyaHNaZVZFOHlRNVNpbnpuNUp3eXJ4RHJwMU5FZ3BoZENLc3Byd08tUGdQcFdfVEUzY0RBY2ZMQ0FGcl9LQUQ5QW1GMnFkWnh0bWdDQVRPaTBoblNhWnk0aFBIMHl4cFhacUE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAyaHNaZVZFOHlRNVNpbnpuNUp3eXJ4RHJwMU5FZ3BoZENLc3Byd08tUGdQcFdfVEUzY0RBY2ZMQ0FGcl9LQUQ5QW1GMnFkWnh0bWdDQVRPaTBoblNhWnk0aFBIMHl4cFhacUE?oc=5\" ",
+      "feeds": [
+        "구글뉴스:AI중심대학",
+        "구글뉴스:SW중심대학"
+      ]
+    },
+    {
+      "title": "과기정통부, 프론티어 AI 개발·피지컬 AI 육성 추진",
+      "media": "아시아통신",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBST0RWTEJtYmpYZFRCWk9vNGhkLWFaZGlBVi0wYnZDVmlZOTI5UGZrLTJqSjcxUGlSaFJMUjFhV2RHWUZuN3VId1NTRHcyU2xwUmhQMUFqblNNVlE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "AX 기술 동향",
+      "group": "산업",
+      "level": "watch",
+      "why": "추진",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBST0RWTEJtYmpYZFRCWk9vNGhkLWFaZGlBVi0wYnZDVmlZOTI5UGZrLTJqSjcxUGlSaFJMUjFhV2RHWUZuN3VId1NTRHcyU2xwUmhQMUFqblNNVlE?oc=5\" target=\"_blank\">과기정통",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "Are schools ready for the changing demands of 2027 classroom?",
+      "media": "Education Times",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVhqNHdkLTlSa1pnODVvU21UdHFWS3FpdHJxZ0JyeTdZR3ZkeDJZZzdtTHVCOFY2Qk5uOU04dURrNEhUV0NPTmJ6RDFrQ2I1Qm55TTFhLVA4OVhrZ1d0VEVPSzlMMERxREs5eU00allKODV3ZzFYdXdJeFRtQVFkamowbzAtMnJnVU5mbmUxTUk0ZUZwUEZGU0E2UU80VDhFcklLRW5XZFpYdUR2TzhscC1nVTVjakV4c1FRellVRdIBxAFBVV95cUxNQUZsdGpQYW5Ia2NiZ0VyVFQwWmdzOWlmU3JqQTBzQUg1UmJ4Nk1oQnRVamtORVVtREo0WXFyN3lSbEtGOHlQSzNiekZPeXV4YXRXa1ZYYjQtMVhicFp5THZqbXZSNnFwc2ZhcURJZnRTbEM2OUREUTMwX0czM2Q1MjBLNERlQWcxZlVQamN4RHV3TGk4T2ZmdFA4NmJqSDI5bm1qWjJwNTFsb1dHNUVET2FnR1RsUHpSLXh1bWx3YXhaM1Nh?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVhqNHdkLTlSa1pnODVvU21UdHFWS3FpdHJxZ0JyeTdZR3ZkeDJZZzdtTHVCOFY2Qk5uOU04dURrNEhUV0NPTmJ6RDFrQ2I1Qm55TTFhLVA4OVhrZ1d0VEVPSzlMMERxREs5eU00al",
+      "feeds": [
+        "해외:higher education policy reform"
+      ]
+    },
+    {
+      "title": "Governor Credits Tuition-Free College for Graduation Jump",
+      "media": "The Good Men Project",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVpqOFlJZERVa1o1dXlrTTllNDJIbE9pak1kRTM0elRTT3phZDV4Vm03Z3lnSHFZZVktdlcyT0tNeW5TNmxxWGRmUVZOTGdoWkxhMXJJOWQ5VGdaRnFsQXJJR01DMG51R0NObXlQekdNamNGcjVSekpkVEVSa1dwSXlRczEweU54RXRjLWd6VVc5RFVBNXZKcHJ0WldFMF9IUGNzSw?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVpqOFlJZERVa1o1dXlrTTllNDJIbE9pak1kRTM0elRTT3phZDV4Vm03Z3lnSHFZZVktdlcyT0tNeW5TNmxxWGRmUVZOTGdoWkxhMXJJOWQ5VGdaRnFsQXJJR01DMG51R0NObXlQek",
+      "feeds": [
+        "해외:higher education policy reform"
+      ]
+    },
+    {
+      "title": "Tibetan now out of college entrance tests syllabus for most candidates in Tibet",
+      "media": "Tibetan Review",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQThHcy1abEtwSHFCOFlLakpnRFI3czMyRWw4SVRfMm9vWDY4OTBMc25rTFN6cTdod1RZV19keWZDWkRFTzBLUDQxTmpvNXlSQXB3Y0RybVh4aktkczBEUVY3cUpaWkJndjcxblJvTVRYSEhXWTdrTmlWX0lKZGZuNDhTUWEzSjZtZDNjRXZOUEFYSUlDQVBUS05fdTZXRzFOajRJVEU1ZGRsTXFKUXNZ?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQQThHcy1abEtwSHFCOFlLakpnRFI3czMyRWw4SVRfMm9vWDY4OTBMc25rTFN6cTdod1RZV19keWZDWkRFTzBLUDQxTmpvNXlSQXB3Y0RybVh4aktkczBEUVY3cUpaWkJndjcxblJvTV",
+      "feeds": [
+        "해외:higher education policy reform"
+      ]
+    },
+    {
+      "title": "We must make 2027 a turning point for Bangladesh",
+      "media": "The Daily Star",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeE9lOFVCaC11OVl5MERkSGl3M1hhdDRoY1BxeVA4VW40TktmMmpkUURVWlhkbmhFM0RfVERUbnh2MFpYeFdtNlRMZmNwRlZlbTkwRmxFV1dVblhIOEE1MndCc0diNE9ValktT1pfOHpKamgzbTJESU1ObVo4Q1R0MEE0NExtOXJydV81QnhxOXNtdmRnbkhpaEszT1kzcGRaTEtmblJicDU5X21Hak5wYVhuSQ?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQeE9lOFVCaC11OVl5MERkSGl3M1hhdDRoY1BxeVA4VW40TktmMmpkUURVWlhkbmhFM0RfVERUbnh2MFpYeFdtNlRMZmNwRlZlbTkwRmxFV1dVblhIOEE1MndCc0diNE9ValktT1pfOH",
+      "feeds": [
+        "해외:higher education policy reform"
+      ]
+    },
+    {
+      "title": "University admissions 2027: Reshaping the race for high scores.",
+      "media": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaktzQk1mcEtrb3gxY2s0OG5ERUR6WHJuVFgtNUhxem00dnhkX1ZpdGI1UHpaSG9WMDlvbURkRnVBQThNQ3ByQktrMm1fZUZYcWdYYkRIX2pJM1ZfX0JQQmJ1M0l6SDljT2UydzlHLVRPdmpKVTFjakZkZlpWUWc5QXRCclFfSVk?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOaktzQk1mcEtrb3gxY2s0OG5ERUR6WHJuVFgtNUhxem00dnhkX1ZpdGI1UHpaSG9WMDlvbURkRnVBQThNQ3ByQktrMm1fZUZYcWdYYkRIX2pJM1ZfX0JQQmJ1M0l6SDljT2UydzlHLV",
+      "feeds": [
+        "해외:national university merger"
+      ]
+    },
+    {
+      "title": "Report: Public funding for local journalism doubles in 2026",
+      "media": "TheDesk.net",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUy1OaFRhS3d6ZEwwOXk1ckU2cG03SjRsRjYtZnhRcWVCMW9ERy1iMmdrSzlhOE9RazNGZXF3VU5GaDBzbExtY2NXU2hiM3FjRTgxQ1JHMnZSNUNNZUVtbmFVRU92VUgySFlnWHY2LXI4MnZ3dVRCeUJHLVUyQmYtSWkyRHBTT0d0U3ozcmxhZU9wdmVNcTJJY19aRQ?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQUy1OaFRhS3d6ZEwwOXk1ckU2cG03SjRsRjYtZnhRcWVCMW9ERy1iMmdrSzlhOE9RazNGZXF3VU5GaDBzbExtY2NXU2hiM3FjRTgxQ1JHMnZSNUNNZUVtbmFVRU92VUgySFlnWHY2LX",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "7 Best Car Insurance Companies of January 2027",
+      "media": "MONEY",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OQ1Z0VTc0dU5kNjlMRjZCUGtuMXJGRWtZZDVnM3ZZYUozT2UxVVQ0ejhlb09Za1VBdFRWNC1iZ1pidHUwek9xSDFZdjh4VXc?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OQ1Z0VTc0dU5kNjlMRjZCUGtuMXJGRWtZZDVnM3ZZYUozT2UxVVQ0ejhlb09Za1VBdFRWNC1iZ1pidHUwek9xSDFZdjh4VXc?oc=5\" target=\"_blank\">7 Best Car Insurance",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "Expected tuition fees for 2027 of the University of Medicine and Pharmacy, Vietnam National University, Hanoi",
+      "media": "Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0xHN1F0NUdEclhVTEI3YTZnSkpQRldTZi1hX2s3akFjUnBsQ2ZVZjd5dWJIYmxxQUktbnc1WjlYQ21ISTJOTzBmd3p0U3ItOFVQeGtJTWp1M2FpWlJxYTQ4S1czNUJqRXVhNFZ4TzE2MHlYV3pSb1NnSEtfaUVMM3dqcnZHQl93dmJyTW5HZW1LdXMxVVR5WktJNFc4ZE1IZlBWNm5BMmtvUGFtdzI4cjQ0Mkd1S3YxRlBj?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0xHN1F0NUdEclhVTEI3YTZnSkpQRldTZi1hX2s3akFjUnBsQ2ZVZjd5dWJIYmxxQUktbnc1WjlYQ21ISTJOTzBmd3p0U3ItOFVQeGtJTWp1M2FpWlJxYTQ4S1czNUJqRXVhNFZ4Tz",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "AI-generated New Year's special sparks debate in China",
+      "media": "China Labour Bulletin",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTNJZlFfZEZZbmh0TTBXMDRGNzAzclN4ODhCOFBhYUNEZkhJQnZISVJYWnVrYV8teVdsNkNqZXZ0QTJkbkJtb21uZkxSRWY2U3Y1N25aM2lGaERxTVdVWkNmaDBBbG5XQ0FhZ2YzellSRWpmYlV0SWdmV0pwbFVlZ0ctZ0JBLU96T2tQUHV0U05WVFU?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxObTNJZlFfZEZZbmh0TTBXMDRGNzAzclN4ODhCOFBhYUNEZkhJQnZISVJYWnVrYV8teVdsNkNqZXZ0QTJkbkJtb21uZkxSRWY2U3Y1N25aM2lGaERxTVdVWkNmaDBBbG5XQ0FhZ2Yzel",
+      "feeds": [
+        "해외:generative AI university policy"
+      ]
+    },
+    {
+      "title": "India's Higher Education in 2026: Expanding access, research, and global impact",
+      "media": "EdexLive",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDR3b3ZVbUZVMU13RHpmZEY3aE1vN2RkeUFNa3BkMlBJdkRSYnFLYl9FR19GWW5SbHFqWlVkSlhpc0k3ODk0QUZ5NzhZSllfSmZPU2ZKNGktS0QtQW90TGRlekFoRjJPeVdvWjRqdHc1aXR0a1ZwV3lVdFdfZUFMWG1fREF6TEQ3TWZFWjByUDhobjluRGliR0xfdWlGZFdHUnJYNmNqTW7SAbYBQVVfeXFMTXB4S2w0bGJseFd0QWhsQmpWcW1DNjNvRERGV2ZQcFdQS1NfZGRmVTdFZVk4UFNMd01TRmxxSE03b2JCOVprdXdVaklPczUtV1hSMk9CMG03emdIVFdCTGhuWWp0R3g4Q2QwV2VTVkZpZWp5dEtrazhUWVpmb2tVSzhnUVBrSjczbkhpVzVZTDY0RHlXT2J6ZHBpOXBEOW9ubHl2NFRJVWhhUGY5aTliNDdVUW43TUE?oc=5",
+      "region": "overseas",
+      "date": "2027-01-02",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDR3b3ZVbUZVMU13RHpmZEY3aE1vN2RkeUFNa3BkMlBJdkRSYnFLYl9FR19GWW5SbHFqWlVkSlhpc0k3ODk0QUZ5NzhZSllfSmZPU2ZKNGktS0QtQW90TGRlekFoRjJPeVdvWjRqdH",
+      "feeds": [
+        "해외:university world rankings policy"
+      ]
+    },
+    {
+      "title": "인간은 왜 'AI'와 사랑에 빠지는가...이재현 서울대 교수의 'AI와의 성과 사랑' 출간",
+      "media": "교수신문",
+      "link": "https://www.kyosu.net/news/articleView.html?idxno=214363",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [
+        "서울대"
+      ],
+      "summary": "[신간_『AI와의 성과 사랑 - 튜링, 라캉 그리고 ≪향연≫』]",
+      "feeds": [
+        "교수신문"
+      ]
+    },
+    {
+      "title": "언문은 어떻게 '국문'이 되었나...'고전 국문 번역과 식민지 한자권' 출간",
+      "media": "교수신문",
+      "link": "https://www.kyosu.net/news/articleView.html?idxno=214362",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "[신간_『고전 국문 번역과 식민지 한자권: 한국 문학사의 전제와 조건들』]",
+      "feeds": [
+        "교수신문"
+      ]
+    },
+    {
+      "title": "[통찰 16] 공부 잘하는 아이는 공부법의 언어를 안다",
+      "media": "대학지(유니프레스)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mdm5KeE94N3BwWFpXOWNPTXhmMTdoSnZsS1pGT0lrRGVlSDRpNVNhZ2pZRG90RWF3LXFtWDNSTVltNl84N1RIR01HS0ZEbXNqRlJoeGROVzlVejlYSnliWks5VmlmSVI5dkNXag?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5mdm5KeE94N3BwWFpXOWNPTXhmMTdoSnZsS1pGT0lrRGVlSDRpNVNhZ2pZRG90RWF3LXFtWDNSTVltNl84N1RIR01HS0ZEbXNqRlJoeGROVzlVejlYSnliWks5VmlmSVI5dkNXag?oc=",
+      "feeds": [
+        "대학지(유니프레스)"
+      ]
+    },
+    {
+      "title": "〈뉴스로 보는 고사성어〉 ① 희망(希望), “무언가를 이루거나 하기를 바라다”",
+      "media": "대학지(유니프레스)",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yVnJVSnFqNDRfUnk2OHR3aEo3VjQ4ZVZLQThaUzVFRlZVWE14ZHo4R1ZCNEdRS1JpN1k5YjRLTzNhREpqa185bUlBT2Q2UjFxMlhWQmhTU2JfQlEyandEMWs5d3N2UGJodjE5Uw?oc=5",
+      "region": "domestic",
+      "date": "2027-01-02",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9yVnJVSnFqNDRfUnk2OHR3aEo3VjQ4ZVZLQThaUzVFRlZVWE14ZHo4R1ZCNEdRS1JpN1k5YjRLTzNhREpqa185bUlBT2Q2UjFxMlhWQmhTU2JfQlEyandEMWs5d3N2UGJodjE5Uw?oc=",
+      "feeds": [
+        "대학지(유니프레스)"
       ]
     },
     {
@@ -4630,10 +5276,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "[2026 해킹 백서] 내 정보는 어디서 털렸나…대한민국 주요 보안사고 총정리",
       "media": "솔루션뉴스",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qai1lM0Y3cF9VMjJzUnFSMDhNMWFOWTB6WXE2cndJbDJHSWpoOHpVZWd3UGxqeVJUYjVNRUxfaWVhNzZtV3BjdEtRWnBVdmR4SWRfeG50dEdMeGN6RklWX0p2LUNPTGtJQWIw?oc=5",
-      "region": "domestic",
       "date": "2027-01-01",
       "field": "기타",
       "group": "기타",
@@ -4645,10 +5291,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "서울대 구글 메일 이용자 이름·메일 주소 등 개인정보 유출",
       "media": "서플 뉴스",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZdVZyNGktMUZwSnVraEl1MkpNcDBpYlphZFpsV1d0QnpBUVpCWGFhSXBQRkpDMHVidmJrbnNpY2VyRXFuVUlnN1pvOVk4ZUxxRlJNeF9GQlUydGNX?oc=5",
-      "region": "domestic",
       "date": "2027-01-01",
       "field": "적응형행정",
       "group": "산업",
@@ -4662,10 +5308,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "2027년 4월, 캘린더에 담아야 할 테크·암호화폐·핀테크 이벤트 10선",
       "media": "Cryptopolitan",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ2RVQ1ZXWUY4QW1PYTRUR0lOSWlTSjVRcXpmek41amxNY0tOVzNEeGk2TF9Yb29SN0MwVlRvdHhkVkl4ODVyZU15dy16Q0xhM2Y1eGVWb3hsUy1IbzU2QnpNYnlNMzNIb1F1bVd1TXA3Y1ZUNXBhZU5oMWdPMnZ6MW8tQkJCc3cxa01iYVdYNTJFNkpyZ3RneVRmTXk3TERDTDVkNHRrVmI4QQ?oc=5",
-      "region": "domestic",
       "date": "2027-01-01",
       "field": "기타",
       "group": "기타",
@@ -4677,10 +5323,10 @@
       ]
     },
     {
+      "region": "domestic",
       "title": "한대희 군포시장, 2027년 ‘대전환 실행의 해’ 선언…도시 성장 기반 재편",
       "media": "필드뉴스",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xY1FqTjRQRVEtQUlJR1BLRS1tMkRiRmYtZTFGTlFvMmtZcTBlc0FXNFVzUnUtMHRHeUxEa0JkUEtFVkZRdmNvN2tIX2taeVFVQi1jaTVQaExGMkZ1NGh5UXdmNWRuR3U50gFsQVVfeXFMTXhycjM1a2lqOXhQaXIwa3l4b3NfcDZGTXdnVC0tZTNtR2RGbDBLMExPOE5QRkNtMWZ5RFFoRkFYdHFFM3owM2xnc1piWEVmcmZMcGR6MzM3c2I1LTV3Q1gwZU1NNXIzakZ0cThR?oc=5",
-      "region": "domestic",
       "date": "2027-01-01",
       "field": "정책/철학",
       "group": "교육",
@@ -4692,10 +5338,10 @@
       ]
     },
     {
+      "region": "overseas",
       "title": "Seattle ranks No. 2 in U.S. on clean-energy policy. But its results lag",
       "media": "The Seattle Times",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk5PanZlSXdYb2dHdXc0Z3FUYlpma1JKNTlJT1dJUVFqeGVDSzgzY29WclZQVlNFOWJKSlhFMEU4dTVVbW5OaHFlU2JRVU9UQ0tpU0dPMDV0NV83eE5iaEJZWVZ4akl5cUdPUHB2bGNlYTRBR2ZSaVFfeC1fNVVLYkpnVHBfak1YelVSN0hwX1lvWWh1dDRET2U1SXkwWkVGcEdUTFJaUnhhdW93SF9lVWtScmR3aFc2TS1KMnZVYw?oc=5",
-      "region": "overseas",
       "date": "2027-01-01",
       "field": "정책/철학",
       "group": "교육",
@@ -4704,6 +5350,542 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk5PanZlSXdYb2dHdXc0Z3FUYlpma1JKNTlJT1dJUVFqeGVDSzgzY29WclZQVlNFOWJKSlhFMEU4dTVVbW5OaHFlU2JRVU9UQ0tpU0dPMDV0NV83eE5iaEJZWVZ4akl5cUdPUHB2bG",
       "feeds": [
         "해외:university world rankings policy"
+      ]
+    },
+    {
+      "title": "2027년, ‘폭력적인 안정’ 추구 엘리트주의에 대한 경각심을 일깨우며... - 교육언론[창]",
+      "media": "교육언론[창]",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qYmhIcGlwdkJ3WEYyTm9iZzNxZ2xWRlZMOEw4U3RVTEdqVXpDMVBtVWM1aUE0SlpldU9xekZndlo5eUlEekprUHk5Qjl3NTBQTE5qTXVvSXM0LWFHQWRBcVowWTBfdHJqOV9zNtIBcEFVX3lxTE9lWWdqak9IN0NiQkNfeVRDSGxGU1BrODdsZHZjcUViSEQ3SjkxNjMzOXBTemNhTVNoajhfd21TMWxxaGdQeTdQZ1ZHblVsemxNeXF4V2hYMFl3d0Y1M3A4cnZCOGNJaEc2ejlBelhka0k?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1qYmhIcGlwdkJ3WEYyTm9iZzNxZ2xWRlZMOEw4U3RVTEdqVXpDMVBtVWM1aUE0SlpldU9xekZndlo5eUlEekprUHk5Qjl3NTBQTE5qTXVvSXM0LWFHQWRBcVowWTBfdHJqOV9zNtIBcE",
+      "feeds": [
+        "구글뉴스:국립대 통합"
+      ]
+    },
+    {
+      "title": "정은경 장관 \"153조 예산으로 지역·필수의료 구축 강화\"",
+      "media": "메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UkFlaWxXaWtSS00zU05kLUN0NUg4WE1wTEp3cWRJSG50bHlxZVpHTXVUNG9QSVQ1cE5uY283a0w0UW5Nc3hqMDNSRTF3bm5UbFppWlI0OFRvNFAxVWZRZmYwd1o3c1ZDa09XZXRKVFdRZmM?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE96UkFlaWxXaWtSS00zU05kLUN0NUg4WE1wTEp3cWRJSG50bHlxZVpHTXVUNG9QSVQ1cE5uY283a0w0UW5Nc3hqMDNSRTF3bm5UbFppWlI0OFRvNFAxVWZRZmYwd1o3c1ZDa09XZXRKVF",
+      "feeds": [
+        "구글뉴스:국립대 통합"
+      ]
+    },
+    {
+      "title": "[신년사] 김왕규 양구군수, 대학생 등록금 및 주거장학금 지원 추진",
+      "media": "CNB뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBSFM2QlJWTG5tY3NrSFFoWm9VUkxMY0stb05wSm56Yy0wVktBMFpkcThqSFVHb3FKaWFqS1FTdkhfVDFWZ3FMcjhHNmRka0ZoRmhsNHNFUUt5ZWpBUUlrRlR1eERtdjJkRGVR?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "watch",
+      "why": "추진",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBBSFM2QlJWTG5tY3NrSFFoWm9VUkxMY0stb05wSm56Yy0wVktBMFpkcThqSFVHb3FKaWFqS1FTdkhfVDFWZ3FMcjhHNmRka0ZoRmhsNHNFUUt5ZWpBUUlrRlR1eERtdjJkRGVR?oc=5\"",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "횡성군, 2027년 '관광객 500만 시대'연다…미래산업·정주환경 대전환",
+      "media": "강원신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxUEt5LU43TXRKZmxUVDJPelF0TV8zTmpocTBpQjhxeXJVVzB3Y3BEdDJIcVNKOTB3VEhBTzZSeURIczlYUDJ0QW0yNXlKMW9nVERXNzVPY2ZMS1V0RXg3ZjFkOWFnTGZS?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxUEt5LU43TXRKZmxUVDJPelF0TV8zTmpocTBpQjhxeXJVVzB3Y3BEdDJIcVNKOTB3VEhBTzZSeURIczlYUDJ0QW0yNXlKMW9nVERXNzVPY2ZMS1V0RXg3ZjFkOWFnTGZS?oc=5\" tar",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "[포토] 한동훈 \"세 자녀 가구부터 대학등록금 전액 면제\"",
+      "media": "일요시사",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0lfVjRGZ0V0MDhqeTlpZnJuOGlSYzlWVl9jVThqNGJVSGpOSXUxdk5rTDNqUTRWX0kyME5oODVPT2FubjJkeTQzdFNQOFlZaFJTV2RDWV91UnpqbVY5ejJ1NmlycDd6eEtpbWp0T3F0SzdwZl9HaTdremlxT3BfMWZNWFdibl91V1dB?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0lfVjRGZ0V0MDhqeTlpZnJuOGlSYzlWVl9jVThqNGJVSGpOSXUxdk5rTDNqUTRWX0kyME5oODVPT2FubjJkeTQzdFNQOFlZaFJTV2RDWV91UnpqbVY5ejJ1NmlycDd6eEtpbWp0T3",
+      "feeds": [
+        "구글뉴스:대학 등록금"
+      ]
+    },
+    {
+      "title": "LG CNS 신입채용에 '생성형 AI 평가'…세자릿수 인재 뽑는다",
+      "media": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Zb1N2RlIzYVBaTzhUNEgwOVVzbTBzR0ZZMVkwcVJ2dlZLSnpydnJoSzNORHRpaVlXa3ZHOThsUGtfSzkwbmVYeVpaRzh0TVpGd3c?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Zb1N2RlIzYVBaTzhUNEgwOVVzbTBzR0ZZMVkwcVJ2dlZLSnpydnJoSzNORHRpaVlXa3ZHOThsUGtfSzkwbmVYeVpaRzh0TVpGd3c?oc=5\" target=\"_blank\">LG CNS 신입채용에 '생성",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI",
+        "구글뉴스:생성형 AI 업무 도입"
+      ]
+    },
+    {
+      "title": "[이슈&논란] 챗GPT로 살인준비? CCTV·위치추적 묻고 흉기 든 스토커 …\"AI 기록이 살인인정 근거됐다\"",
+      "media": "뉴스스페이스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zRUxzb2lrc0xtRTB3YXJlTEtBRGlTV0pLWlBQaWJua2hhNjBab1ZsR0RBeUp2YVhHX2Fzek1mWV9NM0phRXZMTXViZnBUTVAxRUdsN0VsbWF1VG1uNlVadA?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "AX 기술 동향",
+      "group": "산업",
+      "level": "warning",
+      "why": "논란",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zRUxzb2lrc0xtRTB3YXJlTEtBRGlTV0pLWlBQaWJua2hhNjBab1ZsR0RBeUp2YVhHX2Fzek1mWV9NM0phRXZMTXViZnBUTVAxRUdsN0VsbWF1VG1uNlVadA?oc=5\" target=\"_blan",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "교육부 ‘꿈길’ 한국미래진로센터, 진로교육·대학 탐방 운영 학교·기관 누적 6400곳 달성",
+      "media": "엔지오프레스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pM2hNS3VHOHZ5dHZGYTRIME9neG90RjhvTkFnQlNGUkVPTWF6RGVLYVF3cENZbHBoWk9uZzBkejg3LVNKMmVFM3l6dGx6R1NCSUs3WG5uSTQ4SUVmT3ZjRWRfdllXTjJG0gFsQVVfeXFMTjNGaEEyRG9nd05BTV9ZcjNLOHJIRDlVZWN1VmhpYlRYY1BlcUI5c3Rzb0NocEt5XzJ3MmdfZjkxd21nZndmdEpMQ0FaNmJIU3dvUEpVRlNSQnJhbTBhTUE0Mm0zenVNNXdRdzhZ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pM2hNS3VHOHZ5dHZGYTRIME9neG90RjhvTkFnQlNGUkVPTWF6RGVLYVF3cENZbHBoWk9uZzBkejg3LVNKMmVFM3l6dGx6R1NCSUs3WG5uSTQ4SUVmT3ZjRWRfdllXTjJG0gFsQVVfeX",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "강원도립대, 지역자원 창업부터 AI·DX 교육까지…지역혁신 선도",
+      "media": "강원신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Tb1czSE95U1pTSjlhNk1TUFFQSm0wendxdUYtU1pPZWt3a0ZBU2pucXE3Y2RLRVFXT3JzRm9paVZoVlBOM0ZjOUFkaWViVGkzdEZkN0JpckxKdFU5Z1dwT2F5bzRNcElW?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Tb1czSE95U1pTSjlhNk1TUFFQSm0wendxdUYtU1pPZWt3a0ZBU2pucXE3Y2RLRVFXT3JzRm9paVZoVlBOM0ZjOUFkaWViVGkzdEZkN0JpckxKdFU5Z1dwT2F5bzRNcElW?oc=5\" tar",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "[AI돋보기] 해킹에 커닝까지…AI의 역습에 한국 사회 비상",
+      "media": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWmN4akN1Njd5OWtUUEk2UllGYzhPbUJ2Ri15Tmw0LXQ3ZThtaDUwaTgydmRNdlFCTHluZEtrREk1TDdHUGp3Z21fWVdCMHRGbFE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWmN4akN1Njd5OWtUUEk2UllGYzhPbUJ2Ri15Tmw0LXQ3ZThtaDUwaTgydmRNdlFCTHluZEtrREk1TDdHUGp3Z21fWVdCMHRGbFE?oc=5\" target=\"_blank\">[AI돋보기] 해킹에 커닝까지",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "원광대, 6개 언어 생명융합 온라인 강의 12편 제작…총 350분 분량",
+      "media": "한국대학신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjV1FhdkFNci11bEY4NE5saF95U2ZINWVuSUhpREM0eHFQcjBGUkpadzExRk1WREJURmFlemJsOXJtZVpsTV9ZQ19ISGx6TnJFMzU0cGEtSXA3a0VXNEZCeWlTeVR6Zw?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjV1FhdkFNci11bEY4NE5saF95U2ZINWVuSUhpREM0eHFQcjBGUkpadzExRk1WREJURmFlemJsOXJtZVpsTV9ZQ19ISGx6TnJFMzU0cGEtSXA3a0VXNEZCeWlTeVR6Zw?oc=5\" targe",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "고용노동부, 국민내일배움카드 AI 훈련 확대…인구감소지역 수당 월 80만원까지",
+      "media": "오늘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wY0FIeTFXVW94Z24zYVZWQ2JiT1RUNDdGWlpzY09MZUNhQ3AxMktkLUhEcFlsZTZqRFJyaVJ1YXZlX0Rp?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE5wY0FIeTFXVW94Z24zYVZWQ2JiT1RUNDdGWlpzY09MZUNhQ3AxMktkLUhEcFlsZTZqRFJyaVJ1YXZlX0Rp?oc=5\" target=\"_blank\">고용노동부, 국민내일배움카드 AI 훈련 확대…인구감소지역 수당 ",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "고등교육 졸업자 취업률 72.5%…직장건보 취업 줄고 '대기업 취업 12%'",
+      "media": "경북구미신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93ZEozT3pTSXdmakpPX3RyT2gxNFdIcTlVT0JjX2VleDVBdlgzdkcxeFZQLXBGWEh5cTM4eUlvMXdSdEpydVZScXQ1MnYzVS1VOV82V0lQM2hxLVF6T1BYTy1qa0ZtcHk1QkE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE93ZEozT3pTSXdmakpPX3RyT2gxNFdIcTlVT0JjX2VleDVBdlgzdkcxeFZQLXBGWEh5cTM4eUlvMXdSdEpydVZScXQ1MnYzVS1VOV82V0lQM2hxLVF6T1BYTy1qa0ZtcHk1QkE?oc=5\" ",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "[이슈페이퍼 vol.05] 의심을 빠르고 판정은 느리다",
+      "media": "스포트라이트유",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOQ081d0ZNTlRJbldTX1QyQ1ptaFByVDE0dU41blY0QVVaVVhOQjFzcUFZZkhFZmpfQnJHVm9abEZsT08xQVVJdE9ZeHJvdzF4UGx6b21oSllCT0YtSHcwaVI3cWd2clJiZGQwNURWSjY3M1ViclVTV1Y4Y00zUUItb2c4S29PQ1JLVXBlc1c2T2ZjRGMzMXVNS2Y1alhrUERLWjR3ODB5R05xSHpzcGlfbU9takIzckcydTV3eHF4aWtIWlpnUmFCOVN5dW5HLVRfajhNckxUdFJuSlFsNWk2YXZPVUp4dUZOYVhrQklrWHhmWkNQc3ljOEc3ZHlRZkV0VUhrSGViekRMMkRiUV9PcVJVVG8wMEpkVVkyQVV0UXE?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxOQ081d0ZNTlRJbldTX1QyQ1ptaFByVDE0dU41blY0QVVaVVhOQjFzcUFZZkhFZmpfQnJHVm9abEZsT08xQVVJdE9ZeHJvdzF4UGx6b21oSllCT0YtSHcwaVI3cWd2clJiZGQwNURWSj",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "전국 대학가, 대법원장 탄핵 규탄에 115곳 학생총회… '2년 전' 16곳과 딴판",
+      "media": "자치의정브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MkUyZ2w4OHdZTXg0UER5RXY0YmpBTE5sOWFQNGVENUI0eWlJU1kxQnhBTjNxN0hPc09FRU13dDh5LVNkLVZVTlZSalVPeTJjUURNajIycGtJTFJNYWtwWA?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "warning",
+      "why": "규탄",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE80MkUyZ2w4OHdZTXg0UER5RXY0YmpBTE5sOWFQNGVENUI0eWlJU1kxQnhBTjNxN0hPc09FRU13dDh5LVNkLVZVTlZSalVPeTJjUURNajIycGtJTFJNYWtwWA?oc=5\" target=\"_blan",
+      "feeds": [
+        "구글뉴스:대학 생성형 AI"
+      ]
+    },
+    {
+      "title": "조원철 법제처장 “국민 체감 법제 완성…행정형벌 정비·AI 법령검색 본격화”",
+      "media": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHV1VBZ1RwWVZWbVRUSXRQb0ptVWppSTI3amU3Q092SjRlRlBzX19zM0JNbnJXcXNfVjJGQm5Icmd1RVI1c3ZCNzBLTGRBUVc2aXJLOUgzbUxvSV9MOV81aQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHV1VBZ1RwWVZWbVRUSXRQb0ptVWppSTI3amU3Q092SjRlRlBzX19zM0JNbnJXcXNfVjJGQm5Icmd1RVI1c3ZCNzBLTGRBUVc2aXJLOUgzbUxvSV9MOV81aQ?oc=5\" target=\"_blan",
+      "feeds": [
+        "구글뉴스:대학 행정 AI"
+      ]
+    },
+    {
+      "title": "[신년사] 박수현 충남도지사",
+      "media": "글로컬타임스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BR29FTkFGV2FxMWdjTC1FbC1BTTRrRUZwQmFUT1h6YTRGS3lSblNFNWVrSl9WQS1iOFBfSWROQmpQVlpsQjRXUllQVFpOVS0yd1NZMF9BY2RibG5lbnlMTVdwdFVaZXFa0gFsQVVfeXFMTUpaYU83cUhqSE9SOEdRM1VFZ0N3aGxlQ0w0TVVvQnB1bmVnY2ViVUlzWmllQW9UWlVyamZpUl9UMXlsMWgxaXg5ckJTajZDWE4xMWZqMVFaQkJSTmNCdzBJZzVpUjR4VkViS2Zh?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BR29FTkFGV2FxMWdjTC1FbC1BTTRrRUZwQmFUT1h6YTRGS3lSblNFNWVrSl9WQS1iOFBfSWROQmpQVlpsQjRXUllQVFpOVS0yd1NZMF9BY2RibG5lbnlMTVdwdFVaZXFa0gFsQVVfeX",
+      "feeds": [
+        "구글뉴스:대학 행정 AI",
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "“묻기 전 스스로 생각하고, 개인정보 입력 금지”... 학교 생성형 AI 활용 기준 나와",
+      "media": "보안뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUV3pETnpLOENiZF84anF6Z05vSU9CQkdtMUtrUDlGZmcxVW80Q05iZl9TX0pqdHljWHpBaVlaSkwzVDR6ZF93Z2trZ3FUTm1qd0plUmdVT201S2dHM3ZhbElPOWNwcEFtVFc4?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBUV3pETnpLOENiZF84anF6Z05vSU9CQkdtMUtrUDlGZmcxVW80Q05iZl9TX0pqdHljWHpBaVlaSkwzVDR6ZF93Z2trZ3FUTm1qd0plUmdVT201S2dHM3ZhbElPOWNwcEFtVFc4?oc=5\"",
+      "feeds": [
+        "구글뉴스:공공부문 생성형 AI"
+      ]
+    },
+    {
+      "title": "화성도시공사, AI 수영장 안전관리 혁신최우수상 수상",
+      "media": "메트로신문",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ObjZ3RUFSNUZLcnRlNWVPZTlGc0tOQS10WjlmQmI5T3Z1NXNiQmNlUkJpUjFMZ3FiNUQ4VnNZWEVLNjZqUjR0Q0VKaTJueTA5dk9TRVVLUjFQWGJaMGRhNg?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ObjZ3RUFSNUZLcnRlNWVPZTlGc0tOQS10WjlmQmI5T3Z1NXNiQmNlUkJpUjFMZ3FiNUQ4VnNZWEVLNjZqUjR0Q0VKaTJueTA5dk9TRVVLUjFQWGJaMGRhNg?oc=5\" target=\"_blan",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "충청권 4개 지자체 단체장이 신년사로 그린 충청 2027년[충청톡톡]",
+      "media": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DbThqUWVIaGRDQXdNUUhXXzVIWXdYWGRxWmJ1cTltLVNuTlV1b3VrV2pfYzY2WnR6cXJUdGlHektfeEFSc3ZHakF5Yk9md0czUVHSAVNBVV95cUxNMHcxUUFES040NnE5WG8yaUpST2tXWE9kR2IyelFWYkRVVUN3cjlfMnlwN2tfcTVBcnlsaThsYi1xQzFuTVYwaDNjUHVPY01tdVpEcw?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DbThqUWVIaGRDQXdNUUhXXzVIWXdYWGRxWmJ1cTltLVNuTlV1b3VrV2pfYzY2WnR6cXJUdGlHektfeEFSc3ZHakF5Yk9md0czUVHSAVNBVV95cUxNMHcxUUFES040NnE5WG8yaUpST2",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "한국수산자원공단, 2년 연속 공직복무관리 우수기관 선정",
+      "media": "공공기관저널",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rcDFLRXZRUk01SDc2TkhwYzhlT0RFT1AyMjk0MVVweDB3clhYZjlGXzMxZ2VmOWpjTURyQ2I0X0puc2Q4RnVMWlNUTGtBTF9qLVR3b201VDBYa0pCbm45bHdpS1gxTjBsb3RLLXRCZw?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9rcDFLRXZRUk01SDc2TkhwYzhlT0RFT1AyMjk0MVVweDB3clhYZjlGXzMxZ2VmOWpjTURyQ2I0X0puc2Q4RnVMWlNUTGtBTF9qLVR3b201VDBYa0pCbm45bHdpS1gxTjBsb3RLLXRCZw",
+      "feeds": [
+        "구글뉴스:공공기관 AI 행정혁신"
+      ]
+    },
+    {
+      "title": "동명대, 직무재설계 중심 AI 교육과정 운영 사례 발표…유아교육과 AI 에이전트 개발",
+      "media": "한국대학신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JTkVtdjlqUHdNLWlLY2ZUNDVsdk0weWlHMG5LV0dDbkMyZk9qdHNnZTUyUWlBY3BXd1NOMU43MHMxb1dKU3haQmY5clBleU9ZNlVRLXB0Tlg0V0JEdmpNbXFZMTJXUQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "증강인재교육",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JTkVtdjlqUHdNLWlLY2ZUNDVsdk0weWlHMG5LV0dDbkMyZk9qdHNnZTUyUWlBY3BXd1NOMU43MHMxb1dKU3haQmY5clBleU9ZNlVRLXB0Tlg0V0JEdmpNbXFZMTJXUQ?oc=5\" targe",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "‘72시간 내 신고’…뉴욕 AI법에 6대 기업 묶였다",
+      "media": "코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHNW5Fb1hrYmxwR0xUckE2NEMzT25tdnpBRE4xTmwzUjJJZHo2QU9FQVh4TDhyR282WGhvdXRIdU1zcmFRN29DWGVB?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHNW5Fb1hrYmxwR0xUckE2NEMzT25tdnpBRE4xTmwzUjJJZHo2QU9FQVh4TDhyR282WGhvdXRIdU1zcmFRN29DWGVB?oc=5\" target=\"_blank\">‘72시간 내 신고’…뉴욕 AI법에 6대 기업 묶",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "[신년사]김강주 국립군산대 총장 \"80년의 동행, 새만금에서 세계로\"",
+      "media": "전북투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfWjRXU2tmdXg2S0pEVkZsTDNlUzJmTzRUTHZ3MFFGaXpoWUlMQTROSW5YenpaM01RTzV6Tzc5NURZQ1BVTFRqaVdpOXFsQktIQ2pDX1NhYU5ER1FMUmtWanZSTkVoUQ?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfWjRXU2tmdXg2S0pEVkZsTDNlUzJmTzRUTHZ3MFFGaXpoWUlMQTROSW5YenpaM01RTzV6Tzc5NURZQ1BVTFRqaVdpOXFsQktIQ2pDX1NhYU5ER1FMUmtWanZSTkVoUQ?oc=5\" targe",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "AI 해킹엔 AI 방패…정부 보안 AI 1월 조기 투입",
+      "media": "코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tVjZfcjQybEp0UlplZTlMN1V2Z0hQX3JtblNMZGFLMDVxVldZVGRfVXNlNWVmVGZKQ1haUTJfMi1ZaWp5N1VIaEFB?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tVjZfcjQybEp0UlplZTlMN1V2Z0hQX3JtblNMZGFLMDVxVldZVGRfVXNlNWVmVGZKQ1haUTJfMi1ZaWp5N1VIaEFB?oc=5\" target=\"_blank\">AI 해킹엔 AI 방패…정부 보안 AI 1월 조기",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "영남대 김승철 교수, 앵커사업 추진 공로 경상북도지사 표창 수상",
+      "media": "한국대학신문",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5STnZ2aG0yOERWWUJIMTBkZk9yc2NxaGlud0NOWnZxVHFNeXl0b3JReHktN2lzUmo3NHlsZmlEMUxYZzdFZGhHTEowVm9pY1JCei1sX3dZaVhJTWJtNndZLXgyZUN3dw?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "watch",
+      "why": "추진",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5STnZ2aG0yOERWWUJIMTBkZk9yc2NxaGlud0NOWnZxVHFNeXl0b3JReHktN2lzUmo3NHlsZmlEMUxYZzdFZGhHTEowVm9pY1JCei1sX3dZaVhJTWJtNndZLXgyZUN3dw?oc=5\" targe",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "경산 제조기업 AI 전환 속도…아진산업 중심 7개 협력사 혁신 추진",
+      "media": "더쎈뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZR0xVWVZXUldicmNuUW9ydFY0UGhackUtV1BBdVB1Y1FWaTVOR1RYa1ZnZFQ5Tm9hLWQwOEpuVlZBZHdueHM5cTNGNVZ5T2NfT3BkWFFwdUpHY1Nhd1dvYmxQbFpDanc?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "적응형행정",
+      "group": "산업",
+      "level": "watch",
+      "why": "추진",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZR0xVWVZXUldicmNuUW9ydFY0UGhackUtV1BBdVB1Y1FWaTVOR1RYa1ZnZFQ5Tm9hLWQwOEpuVlZBZHdueHM5cTNGNVZ5T2NfT3BkWFFwdUpHY1Nhd1dvYmxQbFpDanc?oc=5\" targ",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "“아이 키우는 부담 줄고, 청년의 기회 넓어진다”…2027년 국민 생활 바꾸는 주요 제도는?",
+      "media": "복지TV부울경방송",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDTlBPUEgzeWptc1RnMlRsdlpKUVVPUTFGOXhfWUhiNGl6dVBXUmlOQUZnZl8tMFh5cXpPNXI2dlFPeFNDYkZRLTRyVmtuV2ZLT2M1SmRrekFkRExZSUJzTHBQdGRONWtL?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "warning",
+      "why": "부담",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDTlBPUEgzeWptc1RnMlRsdlpKUVVPUTFGOXhfWUhiNGl6dVBXUmlOQUZnZl8tMFh5cXpPNXI2dlFPeFNDYkZRLTRyVmtuV2ZLT2M1SmRrekFkRExZSUJzTHBQdGRONWtL?oc=5\" tar",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "충북대 선정기업, 2026년 매출 95억 원…설립 첫해보다 16배 성장",
+      "media": "국제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14ZDBsejFUcEIwSWhQcFpUVm0xOTRMT05Fd1RSQmtRRlcwWmx0QmRNR3NqMVdJWnJSSEVnNDJNS0xneTlXQlhadjJmXzdZZG8xRXR4UlpEVms4b2tENTJjXzVUYllrVGJhWFZjWi1B?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [
+        "충북대"
+      ],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE14ZDBsejFUcEIwSWhQcFpUVm0xOTRMT05Fd1RSQmtRRlcwWmx0QmRNR3NqMVdJWnJSSEVnNDJNS0xneTlXQlhadjJmXzdZZG8xRXR4UlpEVms4b2tENTJjXzVUYllrVGJhWFZjWi1B?o",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "김이강 광주 서구청장 “반도체 산단·도심융합특구 중심 첨단도시 도약”",
+      "media": "Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMEh6Qk4wa3Jjc1l6NDF3N0k2MXR5cmRjS1FOa1JRT3NCRk10eDV6clE0QnZKWGVlT2xYb0t6Umt0MnNScGpaWm53ZG9Mbm9xcHRDaWU5eXQ3YWxrdFA4QW5GNzA?oc=5",
+      "region": "domestic",
+      "date": "2027-01-01",
+      "field": "융합연구",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMEh6Qk4wa3Jjc1l6NDF3N0k2MXR5cmRjS1FOa1JRT3NCRk10eDV6clE0QnZKWGVlT2xYb0t6Umt0MnNScGpaWm53ZG9Mbm9xcHRDaWU5eXQ3YWxrdFA4QW5GNzA?oc=5\" target=\"",
+      "feeds": [
+        "구글뉴스:AI중심대학"
+      ]
+    },
+    {
+      "title": "Balochistan CM Announces Legislation to Curb Political Interference in Public Universities",
+      "media": "UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ280VWxvSnpFQzVTejVPTWJqSGoyYi1zWTh5U1lOd29rUDdMSFJpX3lkUW9RanZyc3JKM0kyRXlhWFVDQ3pfRlZoTFJzbVFOTG1IcGlkZy16M1Z0OXlsaVlrV1VtdWVzeDA4OVgwN1EyN25NWUE5alBneUxpRDEyV0FNUTZNd0Y0emhscGROc3ZSX0ZrWGxnT2tGdm5tZw?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNQ280VWxvSnpFQzVTejVPTWJqSGoyYi1zWTh5U1lOd29rUDdMSFJpX3lkUW9RanZyc3JKM0kyRXlhWFVDQ3pfRlZoTFJzbVFOTG1IcGlkZy16M1Z0OXlsaVlrV1VtdWVzeDA4OVgwN1",
+      "feeds": [
+        "해외:higher education policy reform"
+      ]
+    },
+    {
+      "title": "Budget cuts loom for the Agriculture Ministry",
+      "media": "FBC News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHZGaWFCMWhxYVVreVBkeWU0UGkwT2k1VVZ4bm1qbnctUnQ2MHZ5OWVrbVdlVWR4NHY5ZXdOcHU4LTJORWpsd2E4bzM2R2lrSElaeUlGV3FURG1wdDRrZjM4dWNFTkNldGotUDFoeGh1OFkyb0o3VWZxWEJJZ1ZDS05nMld2Ukx1?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "warning",
+      "why": "cuts",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHZGaWFCMWhxYVVreVBkeWU0UGkwT2k1VVZ4bm1qbnctUnQ2MHZ5OWVrbVdlVWR4NHY5ZXdOcHU4LTJORWpsd2E4bzM2R2lrSElaeUlGV3FURG1wdDRrZjM4dWNFTkNldGotUDFoeG",
+      "feeds": [
+        "해외:university funding cuts government"
+      ]
+    },
+    {
+      "title": "South Korea to offer newlyweds 1 million won, cover university tuition",
+      "media": "Qazinform",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0hHYTBTWnprQUtXM3kyR2IxY1czNGtjZGhEZVFseldBSnVSZkh1VUZ4cHJMQWFJZ2ZsSXBmbEpMdmhQTXhMSUhQM3ZKZDg3MFdkbTNwV1hhd2hlVXNCd1NMbXRDRW04blFyTk1MNmpzTUs3eTd6Ql81ZHFOcmNpd3ZDeTkySklLekh2NkJNd1Q0U21tbkc2X25fTTBrRi1iNG5CckhB0gGmAUFVX3lxTE9mMW1JNVJyelptQ0JZdDFTMlVzeWJWTDdoeXhvNlJtRnRwczZ3U0kyTGtHY0FzTl9WUWo5TFVkZUVYZWhnakFrVlZoS0E1Zm5lQkFqTTZqbWV1cDJoUThfSXlCb0EwblFaTTczQUlKWXFIa09SckpkOFVTdVNUWE5DQVBDUUFkS2VFZlpCMlk5T25FalpiMnlpMXJpdmlHT0hQWTM0bkE?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "정책/철학",
+      "group": "교육",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0hHYTBTWnprQUtXM3kyR2IxY1czNGtjZGhEZVFseldBSnVSZkh1VUZ4cHJMQWFJZ2ZsSXBmbEpMdmhQTXhMSUhQM3ZKZDg3MFdkbTNwV1hhd2hlVXNCd1NMbXRDRW04blFyTk1MNm",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "Don’t Pay Extra for Non-GMO Food – GMO Versions Are as Safe, if Any Exist",
+      "media": "Money Crashers",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSzVIcVJTcE1LU201MV9vdWZNLW5adEpCU0tfWTBETk40enJiRHh0M1JvZFQxSW9VSWhubzNoMTB4U1p1X0Z1M0d4YUdfVzBjUHZ2cW1Halpvalg5aFBXZg?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSzVIcVJTcE1LU201MV9vdWZNLW5adEpCU0tfWTBETk40enJiRHh0M1JvZFQxSW9VSWhubzNoMTB4U1p1X0Z1M0d4YUdfVzBjUHZ2cW1Halpvalg5aFBXZg?oc=5\" target=\"_blan",
+      "feeds": [
+        "해외:university tuition free policy"
+      ]
+    },
+    {
+      "title": "FIA 2027 F1 rules: races cut to just over 290km and appeal fee raised from €5,000 to €30,000",
+      "media": "懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWODNkTmJIbE9XR2RycWF4VGZFbEFKbXlrZzQya0tFbkhXVWRDNVk4V3lWUmY4a3UycXZoVC1Xb3BmMzR1aVU4anAxZkFJeUE?oc=5",
+      "region": "overseas",
+      "date": "2027-01-01",
+      "field": "기타",
+      "group": "기타",
+      "level": "normal",
+      "univ": [],
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWODNkTmJIbE9XR2RycWF4VGZFbEFKbXlrZzQya0tFbkhXVWRDNVk4V3lWUmY4a3UycXZoVC1Xb3BmMzR1aVU4anAxZkFJeUE?oc=5\" target=\"_blank\">FIA 2027 F1 rules: r",
+      "feeds": [
+        "해외:university tuition free policy"
       ]
     }
   ]
